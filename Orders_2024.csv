@@ -1,0 +1,2533 @@
+OrderID,OrderDate,CustomerName,City,Channel,BranchID,PaymentMode
+10001,19/10/2024,Kashvi Varty,Houston,Online,,Apple Pay
+10010,02/12/2024,Lavanya Hayer,Phoenix,Online,,Credit Card
+10012,21/05/2024,Nishith Kumar,Phoenix,Online,,Debit Card
+10013,05/12/2024,Anika Khanna,San Diego,Online,,Apple Pay
+10017,24/05/2024,Ritvik Ramanathan,Miami,Online,,Debit Card
+10019,15/06/2024,Sara Chanda,Los Angeles,Online,,PayPal
+10020,11/01/2024,Gatik Ravi,Chicago,Online,,Credit Card
+10022,16/03/2024,Kashvi Ratti,Miami,Online,,Debit Card
+10026,13/01/2024,Dhanush Vaidya,New York City,Store,61,Credit Card
+10028,12/12/2024,Anika Wable,Atlanta,Online,,Credit Card
+10030,22/04/2024,Adira Seshadri,Phoenix,Store,17,Credit Card
+10033,24/06/2024,Kavya Saran,Chicago,Store,76,Debit Card
+10037,02/12/2024,Prisha Gaba,San Diego,Online,,PayPal
+10041,18/09/2024,Nitara Hayre,Miami,Store,35,Apple Pay
+10043,11/02/2024,Badal Dada,Chicago,Online,,Apple Pay
+10044,23/10/2024,Bhamini Sane,Los Angeles,Store,1,PayPal
+10050,28/04/2024,Shlok Dayal,Chicago,Online,,PayPal
+10051,04/05/2024,Vritika Cherian,Atlanta,Store,40,Credit Card
+10054,15/04/2024,Jayant Kala,San Diego,Online,,PayPal
+10056,19/05/2024,Alisha Sampath,San Diego,Online,,PayPal
+10058,16/10/2024,Samarth Chatterjee,San Diego,Store,2,Cash
+10059,09/10/2024,Ojas Konda,New York City,Store,59,Debit Card
+10062,09/04/2024,Azad Kunda,New York City,Store,61,Credit Card
+10065,23/06/2024,Ritvik Madan,Dallas,Online,,Credit Card
+10066,22/06/2024,Purab Batta,Chicago,Store,76,Cash
+10068,23/02/2024,Manikya Srinivasan,Los Angeles,Store,1,Credit Card
+10071,31/08/2024,Tanya Vora,Chicago,Online,,PayPal
+10074,14/03/2024,Vritika Gade,Miami,Store,35,PayPal
+10075,09/12/2024,Neysa Ganguly,Boston,Online,,Credit Card
+10078,10/04/2024,Chirag Hans,Columbus,Online,,PayPal
+10079,05/07/2024,Saanvi Deshmukh,Columbus,Online,,Credit Card
+10082,13/12/2024,Kashvi Bakshi,Columbus,Store,78,PayPal
+10084,20/07/2024,Jayesh Ramachandran,Columbus,Online,,Apple Pay
+10085,01/11/2024,Hazel Reddy,Los Angeles,Online,,Credit Card
+10087,29/03/2024,Saira Trivedi,Columbus,Online,,Apple Pay
+10089,25/12/2024,Ehsaan Butala,Los Angeles,Online,,Apple Pay
+10095,12/01/2024,Kiaan Ranganathan,New York City,Store,59,Debit Card
+10096,31/05/2024,Riya Varughese,Dallas,Online,,Debit Card
+10097,17/10/2024,Yasmin Warrior,Boston,Online,,Debit Card
+10099,12/02/2024,Eshani Sani,Columbus,Online,,PayPal
+10102,04/11/2024,Ira Soni,Chicago,Online,,Debit Card
+10106,19/05/2024,Elakshi Sachdev,Phoenix,Store,17,Credit Card
+10107,27/10/2024,Emir Ramanathan,New York City,Store,61,Credit Card
+10108,08/06/2024,Prisha Shenoy,Columbus,Online,,Apple Pay
+10109,07/09/2024,Parinaaz Luthra,Atlanta,Online,,Credit Card
+10111,22/10/2024,Rasha Bansal,San Diego,Online,,PayPal
+10112,12/04/2024,Alisha Amble,Columbus,Store,78,PayPal
+10115,23/11/2024,Farhan Sarkar,Miami,Online,,Apple Pay
+10117,10/05/2024,Samar Kumar,Seattle,Store,10,Apple Pay
+10119,26/09/2024,Aniruddh Wagle,Dallas,Store,29,Cash
+10124,02/12/2024,Jiya Tandon,Seattle,Online,,Debit Card
+10125,22/11/2024,Divyansh Kale,Seattle,Online,,Debit Card
+10126,03/06/2024,Raunak Raj,Miami,Online,,Apple Pay
+10128,12/11/2024,Gatik Sharma,Columbus,Online,,Apple Pay
+10130,07/03/2024,Kavya Varty,Miami,Online,,PayPal
+10131,03/07/2024,Ishaan Walia,Los Angeles,Online,,Credit Card
+10132,22/08/2024,Oorja Sur,Houston,Online,,PayPal
+10133,01/08/2024,Dharmajan Lall,Phoenix,Online,,Debit Card
+10134,23/01/2024,Shanaya Kala,Atlanta,Store,40,Credit Card
+10135,06/08/2024,Rati Goel,Dallas,Online,,Debit Card
+10136,24/03/2024,Ivan Sarna,Los Angeles,Store,1,Credit Card
+10138,18/10/2024,Hrishita Bajaj,Seattle,Store,10,Cash
+10141,29/09/2024,Riya Brahmbhatt,Dallas,Store,29,Cash
+10143,20/04/2024,Shamik Buch,San Diego,Online,,PayPal
+10144,02/04/2024,Divij Dara,Phoenix,Store,17,PayPal
+10145,14/08/2024,Jivin Hans,Phoenix,Online,,Debit Card
+10146,13/11/2024,Vaibhav Rattan,Columbus,Store,78,Apple Pay
+10147,01/01/2024,Nayantara Kalita,Chicago,Online,,Credit Card
+10148,14/01/2024,Shaan Sehgal,Seattle,Online,,PayPal
+10149,14/06/2024,Dhruv Garg,Columbus,Online,,PayPal
+10150,04/03/2024,Kavya Lanka,New York City,Store,61,Credit Card
+10156,22/12/2024,Ivana Hegde,Houston,Store,28,Debit Card
+10157,07/04/2024,Vardaniya Ramaswamy,Miami,Online,,Credit Card
+10160,31/07/2024,Hrishita Chanda,Dallas,Online,,Apple Pay
+10162,22/07/2024,Anvi Mammen,New York City,Store,59,Credit Card
+10163,14/09/2024,Shamik Walla,Boston,Store,63,Cash
+10164,21/06/2024,Inaaya  Tandon,Los Angeles,Store,1,Apple Pay
+10168,07/04/2024,Kiara Saha,New York City,Store,61,Credit Card
+10169,21/03/2024,Yasmin Kamdar,New York City,Store,59,Debit Card
+10171,29/06/2024,Saira Kapoor,Miami,Online,,Debit Card
+10172,29/10/2024,Uthkarsh Grewal,Los Angeles,Store,1,Credit Card
+10175,28/09/2024,Saanvi Vasa,Columbus,Online,,PayPal
+10177,17/06/2024,Yasmin Sachdeva,Miami,Online,,Credit Card
+10178,13/11/2024,Sara Chaudry,Columbus,Online,,PayPal
+10179,21/10/2024,Aarush Vig,Boston,Online,,Credit Card
+10181,03/08/2024,Jayan Sidhu,Phoenix,Online,,Credit Card
+10182,02/08/2024,Jivin Kaul,Atlanta,Online,,Apple Pay
+10185,09/10/2024,Jivin Cheema,Seattle,Store,10,PayPal
+10187,03/08/2024,Samiha Halder,Boston,Online,,Debit Card
+10188,23/06/2024,Emir Subramaniam,Los Angeles,Online,,Debit Card
+10191,22/08/2024,Prerak Chakrabarti,San Diego,Online,,Credit Card
+10194,16/08/2024,Mehul Lala,Seattle,Online,,PayPal
+10196,24/08/2024,Manikya Wali,San Diego,Online,,Apple Pay
+10197,17/04/2024,Hunar Sastry,Los Angeles,Online,,PayPal
+10198,22/01/2024,Tarini Talwar,Seattle,Store,10,Credit Card
+10199,20/06/2024,Dharmajan Sampath,Boston,Online,,PayPal
+10200,30/10/2024,Yakshit Tank,New York City,Store,61,Apple Pay
+10201,11/07/2024,Nishith Bora,Seattle,Store,10,Credit Card
+10202,03/05/2024,Riya Thaker,San Diego,Online,,PayPal
+10203,10/02/2024,Baiju Barman,Atlanta,Online,,Apple Pay
+10207,13/05/2024,Devansh Bhatti,Los Angeles,Store,1,PayPal
+10208,14/09/2024,Devansh Bains,Chicago,Online,,Apple Pay
+10209,27/12/2024,Dhruv Srinivasan,Houston,Online,,Apple Pay
+10211,16/03/2024,Kimaya Mallick,Seattle,Store,10,PayPal
+10212,06/05/2024,Purab Boase,Houston,Online,,Apple Pay
+10214,11/01/2024,Samarth Sibal,Miami,Online,,Credit Card
+10215,03/03/2024,Ranbir Randhawa,Boston,Online,,PayPal
+10218,01/12/2024,Fateh Shroff,Seattle,Online,,PayPal
+10220,22/11/2024,Dishani Ranganathan,San Diego,Online,,Debit Card
+10222,03/03/2024,Devansh Karnik,Columbus,Online,,Debit Card
+10223,02/10/2024,Misha Setty,Los Angeles,Online,,Debit Card
+10226,14/05/2024,Madhav Jaggi,Boston,Online,,Credit Card
+10227,18/07/2024,Priyansh Gour,Miami,Store,35,Apple Pay
+10229,04/05/2024,Rhea Ratti,Los Angeles,Store,1,Apple Pay
+10230,07/08/2024,Akarsh Kala,Seattle,Online,,PayPal
+10231,06/11/2024,Neysa Kothari,Phoenix,Store,17,Apple Pay
+10232,16/02/2024,Shaan Seth,Dallas,Online,,Credit Card
+10233,28/11/2024,Adira Dar,Columbus,Online,,PayPal
+10237,14/12/2024,Advika Ramakrishnan,Miami,Online,,Debit Card
+10238,01/02/2024,Eshani Anand,Boston,Online,,PayPal
+10240,26/10/2024,Misha Batra,Phoenix,Online,,PayPal
+10244,19/09/2024,Shanaya Bhat,Boston,Store,63,Debit Card
+10246,31/03/2024,Zain Sen,Atlanta,Store,40,Credit Card
+10249,13/06/2024,Yasmin Sekhon,Atlanta,Online,,Debit Card
+10251,24/09/2024,Darshit Hans,Los Angeles,Online,,Apple Pay
+10252,02/03/2024,Charvi Shenoy,New York City,Store,59,Credit Card
+10253,21/05/2024,Khushi Bhalla,Houston,Online,,PayPal
+10257,28/03/2024,Gatik Comar,San Diego,Online,,Apple Pay
+10258,21/10/2024,Hazel Hayre,Dallas,Online,,Debit Card
+10259,15/12/2024,Ritvik Mangat,San Diego,Online,,Apple Pay
+10260,03/06/2024,Damini Kapur,Chicago,Store,76,PayPal
+10262,25/10/2024,Rohan Iyengar,Los Angeles,Store,1,Debit Card
+10264,05/02/2024,Drishya Mangal,Seattle,Online,,Debit Card
+10265,07/03/2024,Divyansh Bhavsar,Los Angeles,Store,1,Cash
+10266,26/10/2024,Anay Warrior,Houston,Online,,PayPal
+10270,09/06/2024,Nitya Gopal,Houston,Online,,Credit Card
+10271,29/09/2024,Dishani Chaudhry,Columbus,Store,78,PayPal
+10273,27/08/2024,Suhana Rastogi,Chicago,Online,,PayPal
+10274,16/02/2024,Onkar Rajagopal,Boston,Store,63,Apple Pay
+10276,14/04/2024,Anya Sha,Chicago,Online,,Debit Card
+10277,10/04/2024,Alia Ravi,Boston,Online,,Credit Card
+10279,27/09/2024,Aarush Kaur,San Diego,Store,2,Credit Card
+10280,06/02/2024,Uthkarsh Dara,Chicago,Online,,Apple Pay
+10282,25/08/2024,Mahika Divan,New York City,Store,61,Apple Pay
+10286,14/02/2024,Rati Goyal,Seattle,Online,,Apple Pay
+10289,30/03/2024,Sahil Saxena,Seattle,Store,10,Cash
+10292,16/07/2024,Ishita Shroff,Seattle,Online,,Apple Pay
+10296,03/06/2024,Kaira Sinha,Chicago,Online,,Debit Card
+10297,09/06/2024,Aaina Gala,Seattle,Store,10,Debit Card
+10299,03/01/2024,Lagan Kala,Houston,Store,28,Debit Card
+10300,14/09/2024,Keya Borah,Columbus,Online,,Debit Card
+10301,29/08/2024,Hiran Balakrishnan,Columbus,Online,,Credit Card
+10303,13/05/2024,Stuvan Hayer,Miami,Store,35,PayPal
+10304,18/10/2024,Mishti Lata,New York City,Store,61,PayPal
+10306,26/03/2024,Shalv Ahluwalia,Los Angeles,Store,1,Credit Card
+10308,27/05/2024,Piya Yadav,Boston,Online,,Debit Card
+10310,13/09/2024,Tiya Bedi,Dallas,Store,29,Cash
+10311,17/07/2024,Lavanya Cherian,Seattle,Store,10,Debit Card
+10315,25/05/2024,Saira Chacko,Los Angeles,Online,,Debit Card
+10317,11/05/2024,Badal Sanghvi,New York City,Store,59,Debit Card
+10319,27/10/2024,Ritvik Sankar,San Diego,Store,2,Cash
+10321,22/01/2024,Veer Sood,Houston,Online,,Credit Card
+10323,18/03/2024,Mamooty Jhaveri,Atlanta,Online,,Credit Card
+10325,10/07/2024,Aniruddh Batra,Dallas,Store,29,Credit Card
+10328,19/09/2024,Taran Ganesan,Boston,Online,,Credit Card
+10329,24/11/2024,Dhanuk Ramachandran,Columbus,Online,,Apple Pay
+10330,16/10/2024,Tarini Walia,San Diego,Online,,Credit Card
+10331,25/10/2024,Ira Walia,Miami,Online,,PayPal
+10332,08/03/2024,Fateh Dhar,Phoenix,Store,17,Apple Pay
+10333,23/03/2024,Indrajit Kaul,Columbus,Online,,Debit Card
+10338,19/07/2024,Veer Goel,Dallas,Online,,PayPal
+10340,27/07/2024,Hrishita Lata,Miami,Store,35,Debit Card
+10341,18/05/2024,Mishti Bhagat,New York City,Store,61,Credit Card
+10342,27/08/2024,Dharmajan Goel,Houston,Online,,PayPal
+10344,19/10/2024,Divij Bose,Atlanta,Store,40,Cash
+10347,01/07/2024,Badal Balan,Los Angeles,Store,1,Cash
+10348,07/11/2024,Mahika Sachdeva,Dallas,Online,,PayPal
+10351,05/08/2024,Samaira Goel,New York City,Store,61,PayPal
+10352,28/07/2024,Suhana Talwar,New York City,Store,61,Credit Card
+10353,07/09/2024,Tara Chaudhry,Boston,Online,,Credit Card
+10354,22/01/2024,Shanaya Roy,Miami,Store,35,Debit Card
+10359,14/01/2024,Riaan Sura,San Diego,Online,,Credit Card
+10360,28/07/2024,Aarna Ramesh,Miami,Online,,Debit Card
+10362,14/11/2024,Riya Hari,Chicago,Store,76,Credit Card
+10363,20/10/2024,Lavanya Anne,New York City,Store,61,Debit Card
+10370,08/04/2024,Tara Hari,Phoenix,Online,,Credit Card
+10371,25/04/2024,Sumer Mann,San Diego,Online,,Debit Card
+10373,25/10/2024,Anay Mandal,Seattle,Online,,Credit Card
+10377,03/10/2024,Taimur Bahl,San Diego,Online,,Debit Card
+10378,23/06/2024,Mahika Kothari,Columbus,Online,,Apple Pay
+10382,09/04/2024,Ayesha Sarna,Houston,Store,28,PayPal
+10384,30/06/2024,Samar Jayaraman,Columbus,Store,78,Apple Pay
+10386,23/11/2024,Anahita Hegde,Phoenix,Store,17,PayPal
+10388,18/08/2024,Myra Sarkar,Atlanta,Online,,Debit Card
+10389,11/06/2024,Nitara Char,Houston,Store,28,Cash
+10391,29/12/2024,Anvi Jayaraman,Columbus,Online,,PayPal
+10393,20/08/2024,Alia Borde,Phoenix,Online,,Debit Card
+10394,01/02/2024,Kanav Shan,Boston,Store,63,PayPal
+10395,22/05/2024,Suhana Ram,Miami,Store,35,PayPal
+10396,10/09/2024,Ivana Sen,Chicago,Store,76,Apple Pay
+10400,14/07/2024,Elakshi Barman,Dallas,Online,,Debit Card
+10401,22/05/2024,Eshani Kala,Phoenix,Online,,Debit Card
+10402,14/06/2024,Mahika Tiwari,Dallas,Store,29,Apple Pay
+10403,02/02/2024,Neysa Chacko,Los Angeles,Store,1,Debit Card
+10404,18/06/2024,Kabir Koshy,Chicago,Store,76,PayPal
+10406,28/01/2024,Indrans Wable,San Diego,Store,2,Apple Pay
+10411,12/07/2024,Eva Dar,Atlanta,Store,40,Apple Pay
+10412,15/05/2024,Sumer Bhandari,Atlanta,Online,,Apple Pay
+10413,14/03/2024,Vihaan Majumdar,Houston,Online,,PayPal
+10414,07/03/2024,Nakul Maharaj,Seattle,Online,,PayPal
+10415,07/02/2024,Darshit Tripathi,Columbus,Store,78,Cash
+10417,11/05/2024,Azad Bhardwaj,Seattle,Online,,Apple Pay
+10419,31/07/2024,Sana Borde,Chicago,Online,,Apple Pay
+10420,23/09/2024,Trisha Lad,Miami,Online,,Apple Pay
+10422,03/11/2024,Hansh Dara,New York City,Store,61,Apple Pay
+10423,09/01/2024,Hazel Chakrabarti,Miami,Online,,Apple Pay
+10424,02/05/2024,Kismat Rajan,Seattle,Store,10,Credit Card
+10426,12/11/2024,Ivana Kadakia,Atlanta,Online,,PayPal
+10427,17/08/2024,Adira Issac,Boston,Online,,Debit Card
+10428,16/10/2024,Chirag Ramanathan,Boston,Online,,PayPal
+10429,24/02/2024,Priyansh Khurana,Houston,Online,,Debit Card
+10432,16/04/2024,Zara Ramachandran,Boston,Online,,Apple Pay
+10436,17/07/2024,Hazel Kade,Los Angeles,Store,1,Debit Card
+10438,19/06/2024,Rasha Tank,New York City,Store,61,PayPal
+10439,14/10/2024,Rasha Bose,Columbus,Online,,Credit Card
+10440,20/05/2024,Anvi Raju,Boston,Store,63,PayPal
+10441,22/08/2024,Sara Chowdhury,New York City,Store,61,Debit Card
+10444,10/02/2024,Hunar Bedi,Boston,Online,,Apple Pay
+10448,05/10/2024,Miraan Khanna,Atlanta,Store,40,Apple Pay
+10451,29/11/2024,Aniruddh Doctor,New York City,Store,59,PayPal
+10455,06/07/2024,Sumer Vasa,New York City,Store,59,Credit Card
+10456,02/05/2024,Krish Kannan,Miami,Online,,PayPal
+10458,03/10/2024,Reyansh Handa,Houston,Online,,Apple Pay
+10461,08/07/2024,Ivana Sahota,San Diego,Store,2,Credit Card
+10464,25/02/2024,Shalv Mallick,Miami,Online,,Credit Card
+10466,09/03/2024,Heer Varghese,Miami,Online,,Debit Card
+10467,31/01/2024,Kiaan Bhat,Atlanta,Online,,PayPal
+10468,22/03/2024,Urvi Vora,Atlanta,Online,,Credit Card
+10471,01/10/2024,Aayush Boase,New York City,Store,59,Debit Card
+10473,26/11/2024,Charvi Gulati,Columbus,Store,78,Debit Card
+10474,19/10/2024,Kavya Chokshi,San Diego,Online,,PayPal
+10475,18/06/2024,Amani Sanghvi,Seattle,Store,10,PayPal
+10477,19/08/2024,Kavya Kade,Miami,Online,,Apple Pay
+10479,20/05/2024,Mamooty Boase,Seattle,Online,,Apple Pay
+10480,14/08/2024,Zain Hari,San Diego,Online,,Credit Card
+10481,26/02/2024,Raghav Hegde,San Diego,Store,2,Cash
+10482,08/05/2024,Piya Bhattacharyya,Seattle,Online,,Credit Card
+10484,04/04/2024,Lagan Thakur,Phoenix,Store,17,PayPal
+10485,17/02/2024,Kiara Chahal,Phoenix,Online,,Debit Card
+10487,19/08/2024,Suhana Sheth,Seattle,Online,,Debit Card
+10488,04/01/2024,Ritvik Dara,Seattle,Online,,PayPal
+10492,30/01/2024,Neelofar Hans,San Diego,Store,2,Credit Card
+10493,23/12/2024,Suhana Mann,Dallas,Online,,PayPal
+10494,05/01/2024,Vidur Bahl,Chicago,Online,,Debit Card
+10495,05/05/2024,Kiaan Gour,Columbus,Online,,Credit Card
+10497,07/07/2024,Heer Kuruvilla,Houston,Online,,Apple Pay
+10498,22/06/2024,Aniruddh Dhingra,Columbus,Online,,Credit Card
+10499,15/02/2024,Yashvi Sarraf,Chicago,Online,,Credit Card
+10500,11/10/2024,Purab Kulkarni,New York City,Store,59,PayPal
+10501,29/08/2024,Anahi Rattan,San Diego,Online,,Apple Pay
+10502,20/01/2024,Taimur Krishnamurthy,Los Angeles,Online,,Credit Card
+10504,24/04/2024,Dhruv Aurora,Columbus,Store,78,Debit Card
+10505,11/07/2024,Mahika Bail,Chicago,Online,,Apple Pay
+10506,02/03/2024,Aarav Bakshi,Chicago,Online,,PayPal
+10507,19/07/2024,Parinaaz Bhandari,Los Angeles,Online,,Credit Card
+10509,25/07/2024,Shaan Master,Dallas,Online,,Debit Card
+10512,02/09/2024,Trisha Dutt,Los Angeles,Online,,Credit Card
+10515,24/02/2024,Raunak Mane,Chicago,Online,,PayPal
+10519,26/06/2024,Samaira Dugar,Phoenix,Online,,Credit Card
+10520,27/08/2024,Sumer Goda,San Diego,Online,,Credit Card
+10521,25/07/2024,Akarsh Balan,Chicago,Online,,Credit Card
+10523,23/04/2024,Bhamini Gulati,Phoenix,Store,17,Credit Card
+10524,14/09/2024,Nishith Sankar,Miami,Online,,PayPal
+10525,15/02/2024,Alia Suri,Houston,Online,,Apple Pay
+10526,22/03/2024,Raghav Sachdeva,Boston,Store,63,Credit Card
+10531,19/08/2024,Shamik Ahluwalia,Columbus,Store,78,Cash
+10533,11/12/2024,Seher Dhar,San Diego,Online,,PayPal
+10534,27/12/2024,Ishita De,Atlanta,Store,40,Apple Pay
+10535,21/03/2024,Miraya Aurora,New York City,Store,59,Debit Card
+10536,07/06/2024,Indranil Lall,Boston,Online,,Apple Pay
+10540,07/04/2024,Pari Agate,San Diego,Store,2,Credit Card
+10541,22/11/2024,Shanaya Gokhale,Houston,Online,,Credit Card
+10544,27/11/2024,Akarsh Chacko,Columbus,Store,78,Credit Card
+10545,13/05/2024,Faiyaz Srinivas,Columbus,Online,,Apple Pay
+10546,04/03/2024,Yasmin Vala,Phoenix,Store,17,Credit Card
+10547,05/09/2024,Parinaaz Swaminathan,Seattle,Store,10,Cash
+10555,26/02/2024,Shlok Master,Phoenix,Online,,Credit Card
+10558,22/01/2024,Shayak Mane,Miami,Store,35,Credit Card
+10559,08/02/2024,Ehsaan Majumdar,Houston,Online,,Debit Card
+10560,27/07/2024,Bhavin Venkatesh,Miami,Online,,Apple Pay
+10561,25/12/2024,Pranay Chauhan,New York City,Store,59,Credit Card
+10562,23/09/2024,Kiaan Saini,Phoenix,Store,17,Apple Pay
+10565,28/07/2024,Riaan Srivastava,Chicago,Store,76,Apple Pay
+10566,03/01/2024,Armaan Kara,Columbus,Store,78,Cash
+10568,08/11/2024,Aaina Chopra,Seattle,Online,,Debit Card
+10570,05/02/2024,Vivaan Gole,Boston,Online,,Credit Card
+10571,19/07/2024,Rasha Rana,New York City,Store,59,Cash
+10574,01/07/2024,Jayan Doshi,Los Angeles,Online,,Apple Pay
+10579,24/02/2024,Amira Kala,Boston,Online,,Credit Card
+10581,26/06/2024,Kiaan Khosla,New York City,Store,59,Debit Card
+10582,17/04/2024,Charvi Raman,Atlanta,Online,,Debit Card
+10584,09/07/2024,Neysa Saraf,Phoenix,Online,,Credit Card
+10587,08/06/2024,Azad Anne,Los Angeles,Online,,PayPal
+10588,17/06/2024,Mishti Grover,Seattle,Online,,PayPal
+10589,23/12/2024,Shaan Sharaf,Boston,Store,63,PayPal
+10590,22/01/2024,Amira Ganesh,Los Angeles,Online,,Debit Card
+10591,06/01/2024,Pari Mane,Houston,Online,,PayPal
+10592,18/02/2024,Vardaniya Date,Los Angeles,Store,1,Credit Card
+10593,28/05/2024,Mamooty Kapur,Houston,Online,,Apple Pay
+10594,09/12/2024,Ritvik Majumdar,Seattle,Store,10,Cash
+10599,13/02/2024,Aaina Raval,Atlanta,Online,,Credit Card
+10605,20/04/2024,Miraya Ravi,Dallas,Online,,PayPal
+10608,16/06/2024,Ela Lanka,Seattle,Store,10,Debit Card
+10609,16/07/2024,Hansh Bobal,San Diego,Online,,Apple Pay
+10611,05/07/2024,Sahil Chandran,Atlanta,Online,,Credit Card
+10612,17/04/2024,Fateh Iyengar,New York City,Store,59,Apple Pay
+10613,22/01/2024,Riya Magar,Miami,Online,,Apple Pay
+10614,17/02/2024,Urvi Krishnan,Chicago,Store,76,Debit Card
+10617,27/11/2024,Manjari Gera,Columbus,Online,,Credit Card
+10618,09/03/2024,Kismat Mand,San Diego,Online,,Apple Pay
+10619,26/10/2024,Divij Gulati,Los Angeles,Online,,Debit Card
+10620,14/07/2024,Shlok Keer,San Diego,Store,2,Debit Card
+10621,08/06/2024,Alisha Rajagopalan,Miami,Store,35,Debit Card
+10622,03/08/2024,Taran Iyengar,Chicago,Store,76,Cash
+10623,10/03/2024,Zaina Chanda,Boston,Online,,PayPal
+10624,06/01/2024,Aarna Khare,Atlanta,Online,,Apple Pay
+10625,30/10/2024,Abram Date,Houston,Online,,PayPal
+10627,04/11/2024,Lakshit Wagle,New York City,Store,59,Apple Pay
+10628,03/07/2024,Sara Kannan,Seattle,Online,,PayPal
+10629,18/03/2024,Indranil Kakar,Atlanta,Online,,Credit Card
+10631,07/10/2024,Madhav Jani,Miami,Store,35,Apple Pay
+10635,14/03/2024,Nishith Kara,Chicago,Store,76,PayPal
+10637,24/01/2024,Kiara Keer,Chicago,Online,,Apple Pay
+10639,20/10/2024,Oorja Sandal,Chicago,Store,76,Cash
+10640,28/02/2024,Kanav Sanghvi,Seattle,Online,,PayPal
+10642,27/05/2024,Hazel Varma,New York City,Store,59,Cash
+10644,07/05/2024,Diya Sagar,Phoenix,Online,,PayPal
+10647,03/12/2024,Rhea Sabharwal,Chicago,Store,76,Debit Card
+10649,29/10/2024,Ivan Shenoy,New York City,Store,59,Credit Card
+10650,04/05/2024,Kismat Bhatti,New York City,Store,59,Apple Pay
+10651,14/11/2024,Anahi Sharaf,Dallas,Online,,Apple Pay
+10652,31/08/2024,Vedika Johal,Houston,Online,,Credit Card
+10653,17/10/2024,Abram Baral,Miami,Online,,PayPal
+10654,25/08/2024,Jivika Sani,Dallas,Store,29,PayPal
+10658,12/11/2024,Nehmat Rattan,Dallas,Online,,Debit Card
+10660,21/08/2024,Fateh Sahota,Phoenix,Store,17,PayPal
+10661,11/09/2024,Saanvi Solanki,Dallas,Online,,Debit Card
+10662,12/07/2024,Bhavin Date,Seattle,Online,,Apple Pay
+10664,10/06/2024,Zain Mani,Seattle,Store,10,Credit Card
+10666,13/01/2024,Ojas Bhalla,Phoenix,Store,17,Cash
+10667,09/03/2024,Riaan Char,Dallas,Store,29,Credit Card
+10669,08/03/2024,Eshani Chana,Los Angeles,Online,,Debit Card
+10673,03/06/2024,Indrans Venkatesh,Houston,Online,,Apple Pay
+10674,17/07/2024,Nakul Bahri,Phoenix,Online,,PayPal
+10677,18/01/2024,Yasmin Johal,Miami,Store,35,Debit Card
+10678,20/06/2024,Keya Kalla,San Diego,Online,,Debit Card
+10683,20/04/2024,Tara Walia,Atlanta,Online,,PayPal
+10684,22/06/2024,Rohan Sachar,Los Angeles,Online,,Debit Card
+10688,09/09/2024,Kiaan Desai,Miami,Online,,PayPal
+10689,23/02/2024,Krish Subramanian,San Diego,Online,,Credit Card
+10690,21/09/2024,Kanav Anne,Miami,Store,35,Credit Card
+10693,06/09/2024,Umang Shanker,Atlanta,Online,,Credit Card
+10694,25/05/2024,Devansh Ram,San Diego,Online,,Apple Pay
+10697,09/07/2024,Saira Bumb,Seattle,Online,,Apple Pay
+10698,28/07/2024,Dhanush Bora,Chicago,Online,,Debit Card
+10700,15/12/2024,Devansh Swaminathan,Los Angeles,Store,1,Cash
+10704,01/12/2024,Mehul Kuruvilla,Dallas,Store,29,Debit Card
+10710,22/09/2024,Ayesha Sampath,Seattle,Online,,Debit Card
+10714,25/02/2024,Ayesha Ray,Boston,Online,,Apple Pay
+10715,07/03/2024,Vritika Sachar,Miami,Store,35,PayPal
+10717,26/04/2024,Dhruv Shroff,Miami,Online,,PayPal
+10718,12/09/2024,Krish Maharaj,Chicago,Store,76,Debit Card
+10719,11/02/2024,Sahil Bakshi,Los Angeles,Online,,Apple Pay
+10722,05/08/2024,Parinaaz Gola,Miami,Online,,PayPal
+10723,31/01/2024,Diya Borah,Atlanta,Online,,Apple Pay
+10727,08/06/2024,Seher Chana,Columbus,Online,,PayPal
+10728,27/11/2024,Nirvaan Dhillon,San Diego,Store,2,Cash
+10730,09/12/2024,Jiya Dhar,NYC,Store,59,Credit Card
+10732,24/04/2024,Romil Basak,Seattle,Online,,PayPal
+10737,27/08/2024,Arhaan Bansal,Phoenix,Store,17,PayPal
+10740,02/02/2024,Shaan Bhasin,Atlanta,Online,,Credit Card
+10741,25/03/2024,Onkar Desai,San Diego,Online,,Credit Card
+10744,13/09/2024,Aarush Salvi,Miami,Store,35,Credit Card
+10745,19/07/2024,Jayant Gill,Houston,Online,,PayPal
+10746,04/08/2024,Tejas Hayre,NYC,Store,59,Cash
+10747,28/09/2024,Divyansh Bajwa,Dallas,Store,29,Credit Card
+10749,22/07/2024,Sumer Lal,Dallas,Online,,Apple Pay
+10752,31/05/2024,Aniruddh Lal,Los Angeles,Online,,Apple Pay
+10753,24/09/2024,Baiju Bains,Dallas,Online,,PayPal
+10755,28/01/2024,Hansh Warrior,Dallas,Online,,Debit Card
+10757,01/05/2024,Diya Edwin,Dallas,Online,,Credit Card
+10758,09/06/2024,Rati Aggarwal,Boston,Online,,Debit Card
+10759,13/04/2024,Veer Barad,Boston,Online,,PayPal
+10760,27/01/2024,Zeeshan Kaur,Houston,Online,,Apple Pay
+10768,19/11/2024,Inaaya  Bajaj,Seattle,Store,10,Apple Pay
+10769,09/03/2024,Manjari Chokshi,Chicago,Online,,Credit Card
+10773,29/06/2024,Madhup Sahni,Boston,Online,,PayPal
+10775,04/02/2024,Eva Jhaveri,Seattle,Online,,Credit Card
+10777,01/07/2024,Yuvraj  Chandra,San Diego,Store,2,Credit Card
+10781,29/05/2024,Nishith Saha,Boston,Online,,PayPal
+10788,08/12/2024,Shamik Grewal,Miami,Store,35,Apple Pay
+10791,13/01/2024,Eva Lalla,Chicago,Store,76,PayPal
+10792,02/04/2024,Anay Rau,Boston,Online,,Credit Card
+10793,06/04/2024,Lagan Sood,Houston,Online,,Debit Card
+10796,11/12/2024,Rasha Yadav,Columbus,Store,78,Credit Card
+10798,12/10/2024,Kiara Bhatia,Houston,Online,,Apple Pay
+10801,15/12/2024,Neelofar Gill,Miami,Store,35,PayPal
+10806,18/01/2024,Dhruv Arya,Seattle,Online,,Debit Card
+10807,02/10/2024,Tushar Gara,Phoenix,Online,,PayPal
+10808,07/05/2024,Eva Sarma,NYC,Online,,Credit Card
+10810,03/07/2024,Aarna Tailor,Dallas,Store,29,Credit Card
+10811,29/03/2024,Adah Kibe,Seattle,Store,10,Debit Card
+10813,27/04/2024,Saanvi Soman,Boston,Online,,PayPal
+10814,29/08/2024,Uthkarsh Bora,Columbus,Store,78,Apple Pay
+10817,28/10/2024,Ryan Raj,Chicago,Online,,Apple Pay
+10818,07/08/2024,Neysa Kala,Seattle,Online,,PayPal
+10819,25/03/2024,Shayak Ramesh,NYC,Online,,Apple Pay
+10823,05/12/2024,Adira Contractor,Houston,Online,,Credit Card
+10824,08/06/2024,Bhamini Bumb,NYC,Store,59,PayPal
+10826,09/12/2024,Tanya Ramanathan,Miami,Store,35,Credit Card
+10827,29/04/2024,Tara Chaudhary,NYC,Online,,Apple Pay
+10829,10/03/2024,Zaina Dass,Phoenix,Store,17,Debit Card
+10830,27/12/2024,Yashvi Gade,NYC,Online,,Credit Card
+10832,25/08/2024,Pari Gera,NYC,Online,,Apple Pay
+10835,12/05/2024,Dhanush Jayaraman,NYC,Store,59,Apple Pay
+10836,22/03/2024,Tarini Ravi,Seattle,Online,,Apple Pay
+10838,14/05/2024,Prisha Guha,Los Angeles,Online,,Debit Card
+10839,15/06/2024,Kiaan Batra,Boston,Online,,Debit Card
+10842,08/06/2024,Yakshit Contractor,Miami,Store,35,PayPal
+10846,23/05/2024,Onkar Sahota,NYC,Online,,PayPal
+10847,17/06/2024,Mishti Mahajan,Chicago,Online,,Apple Pay
+10853,02/11/2024,Shalv Trivedi,Seattle,Store,10,Credit Card
+10855,15/10/2024,Rasha Halder,Boston,Online,,Debit Card
+10857,24/02/2024,Miraan Sibal,Seattle,Store,10,PayPal
+10858,09/06/2024,Indranil Mahal,Miami,Store,35,Cash
+10859,22/07/2024,Indrajit Butala,Houston,Online,,Apple Pay
+10861,15/02/2024,Pari Kurian,Atlanta,Online,,PayPal
+10862,08/11/2024,Saanvi Vora,Atlanta,Online,,Apple Pay
+10863,01/06/2024,Dishani Baral,Seattle,Online,,Credit Card
+10865,01/12/2024,Adah Tandon,Boston,Online,,Debit Card
+10869,19/12/2024,Aradhya Bansal,Boston,Online,,Apple Pay
+10871,28/01/2024,Ritvik Ramakrishnan,Houston,Store,28,PayPal
+10875,19/04/2024,Ivan Acharya,Houston,Online,,Credit Card
+10878,10/05/2024,Aniruddh Sarin,Los Angeles,Store,1,Cash
+10879,24/12/2024,Arhaan Khatri,Columbus,Online,,Apple Pay
+10883,12/05/2024,Damini Gupta,Chicago,Online,,Credit Card
+10884,06/09/2024,Anahi Sarin,Chicago,Online,,PayPal
+10885,05/11/2024,Jayant Chada,Atlanta,Store,40,Debit Card
+10886,27/06/2024,Vaibhav Bhalla,San Diego,Online,,Apple Pay
+10887,03/11/2024,Anya Lata,Chicago,Store,76,Credit Card
+10897,05/11/2024,Manjari Sane,Los Angeles,Online,,PayPal
+10899,04/09/2024,Madhup Dhar,Dallas,Store,29,Credit Card
+10901,05/01/2024,Mohanlal Deshmukh,Chicago,Store,76,Cash
+10902,27/05/2024,Saira Balay,Los Angeles,Online,,Credit Card
+10903,05/06/2024,Divij Bawa,Columbus,Online,,Debit Card
+10905,18/02/2024,Arhaan Raja,Phoenix,Store,17,Cash
+10907,22/07/2024,Arhaan Basu,Houston,Store,28,Credit Card
+10908,27/05/2024,Dhanuk Talwar,Miami,Online,,Credit Card
+10909,30/10/2024,Jivin Sarkar,Phoenix,Online,,Credit Card
+10910,25/03/2024,Riya Ghose,Chicago,Online,,Credit Card
+10913,29/09/2024,Armaan Shukla,NYC,Online,,Debit Card
+10914,08/06/2024,Ojas D’Alia,Boston,Online,,Debit Card
+10915,24/11/2024,Riya Dada,Boston,Online,,Debit Card
+10917,08/03/2024,Indrans Bakshi,Columbus,Store,78,PayPal
+10919,31/08/2024,Arnav Sidhu,Boston,Online,,Credit Card
+10923,21/06/2024,Hiran Buch,Atlanta,Store,40,Apple Pay
+10925,30/12/2024,Eshani Sahota,Phoenix,Online,,PayPal
+10930,17/06/2024,Taran Karan,Dallas,Store,29,Credit Card
+10931,20/04/2024,Taran Goyal,Miami,Online,,Debit Card
+10933,05/03/2024,Yasmin Shroff,Phoenix,Online,,Credit Card
+10937,10/02/2024,Jayesh Thakkar,Boston,Store,63,Cash
+10938,25/10/2024,Hrishita Chana,Dallas,Online,,Debit Card
+10940,09/08/2024,Lavanya Yogi,Los Angeles,Online,,Apple Pay
+10941,01/01/2024,Indranil Char,NYC,Online,,Credit Card
+10942,28/05/2024,Gokul Chacko,Atlanta,Online,,Credit Card
+10945,23/10/2024,Rati Dayal,Seattle,Online,,Debit Card
+10946,02/01/2024,Ranbir Cheema,Houston,Online,,Credit Card
+10947,04/04/2024,Dhanuk Chawla,Atlanta,Store,40,Apple Pay
+10948,20/11/2024,Jivika Vohra,Houston,Store,28,PayPal
+10951,17/04/2024,Shanaya Raja,Houston,Online,,Apple Pay
+10954,15/10/2024,Eshani Dora,NYC,Store,59,Cash
+10955,15/01/2024,Lavanya Ahuja,Seattle,Online,,Debit Card
+10956,11/11/2024,Kabir Bajwa,Dallas,Online,,PayPal
+10957,12/03/2024,Anahi Upadhyay,San Diego,Online,,PayPal
+10958,16/02/2024,Alisha Balakrishnan,Phoenix,Online,,Debit Card
+10959,15/04/2024,Trisha Tiwari,Columbus,Store,78,Credit Card
+10960,20/08/2024,Aaina Ramaswamy,Dallas,Store,29,Apple Pay
+10963,17/06/2024,Ehsaan Shanker,NYC,Online,,Credit Card
+10964,18/10/2024,Dhanuk Ratti,Boston,Online,,Credit Card
+10965,15/06/2024,Saira Sastry,NYC,Online,,Apple Pay
+10969,28/01/2024,Shlok Gade,San Diego,Store,2,Debit Card
+10970,27/11/2024,Indrajit Reddy,Dallas,Online,,PayPal
+10972,28/12/2024,Jhanvi Subramaniam,Miami,Online,,PayPal
+10974,06/01/2024,Taran Chahal,San Diego,Online,,Apple Pay
+10975,23/11/2024,Vritika Dube,Phoenix,Online,,PayPal
+10977,06/03/2024,Vaibhav Dhar,Los Angeles,Store,1,Apple Pay
+10981,06/01/2024,Ryan Mand,Houston,Online,,PayPal
+10982,20/04/2024,Devansh Sethi,Seattle,Online,,Credit Card
+10983,10/12/2024,Tejas Ramachandran,Miami,Store,35,Apple Pay
+10985,26/01/2024,Ira Andra,Houston,Online,,Debit Card
+10988,18/02/2024,Vihaan Varty,Seattle,Online,,PayPal
+10990,10/08/2024,Hansh Chaudhuri,Miami,Online,,Debit Card
+10991,04/01/2024,Aarush Bahl,San Diego,Store,2,PayPal
+10992,06/12/2024,Rati Bhatti,Chicago,Online,,Debit Card
+10995,14/09/2024,Darshit Keer,Dallas,Online,,PayPal
+10996,29/05/2024,Umang Iyengar,Dallas,Store,29,PayPal
+10998,09/08/2024,Saira Ratti,NYC,Store,59,Credit Card
+11001,04/02/2024,Miraya Jha,Miami,Store,35,Debit Card
+11003,16/02/2024,Mehul Suri,Dallas,Store,29,Credit Card
+11004,29/01/2024,Tarini Ganesan,Boston,Store,63,Cash
+11005,20/12/2024,Nitya Dayal,Los Angeles,Online,,Credit Card
+11006,16/05/2024,Inaaya  Sinha,Columbus,Online,,Apple Pay
+11007,08/12/2024,Eva Deshpande,Houston,Store,28,PayPal
+11008,10/03/2024,Shanaya Gill,Seattle,Online,,Apple Pay
+11010,22/06/2024,Raghav Gala,Los Angeles,Online,,Apple Pay
+11012,03/02/2024,Chirag Banik,Seattle,Online,,Credit Card
+11014,14/02/2024,Ayesha Dani,Boston,Store,63,Apple Pay
+11015,01/10/2024,Adira Tank,Los Angeles,Store,1,Debit Card
+11018,09/09/2024,Stuvan Saxena,Atlanta,Store,40,Credit Card
+11019,30/04/2024,Aarna Anand,Columbus,Store,78,Apple Pay
+11020,03/12/2024,Elakshi Mall,Seattle,Store,10,Debit Card
+11021,07/05/2024,Taimur Kapoor,Houston,Store,28,Credit Card
+11022,30/06/2024,Tejas Jayaraman,NYC,Online,,Credit Card
+11025,20/02/2024,Mohanlal Kar,Atlanta,Store,40,Debit Card
+11027,11/12/2024,Romil Ghose,Columbus,Store,78,Debit Card
+11028,12/03/2024,Prisha Gopal,Chicago,Store,76,PayPal
+11030,28/07/2024,Samar Bhalla,Boston,Store,63,Credit Card
+11036,09/09/2024,Khushi Dugal,Chicago,Online,,Credit Card
+11037,06/02/2024,Sahil Kale,Miami,Store,35,PayPal
+11038,29/08/2024,Kimaya Issac,Boston,Store,63,Credit Card
+11040,06/09/2024,Devansh Walia,Houston,Store,28,Apple Pay
+11044,13/06/2024,Mamooty Shankar,Seattle,Store,10,Credit Card
+11047,15/03/2024,Parinaaz Datta,NYC,Store,59,Cash
+11048,12/05/2024,Rania Mand,NYC,Online,,PayPal
+11052,11/11/2024,Hunar Seth,Atlanta,Store,40,PayPal
+11054,28/02/2024,Farhan Dave,Phoenix,Store,17,Debit Card
+11055,02/10/2024,Myra Dua,Chicago,Online,,Debit Card
+11056,13/04/2024,Suhana Mani,San Diego,Online,,Debit Card
+11057,11/12/2024,Shanaya Devan,Phoenix,Store,17,PayPal
+11060,24/07/2024,Kismat Chowdhury,San Diego,Online,,Apple Pay
+11063,24/11/2024,Prerak Shan,Miami,Store,35,Cash
+11064,06/12/2024,Kashvi Raja,Chicago,Online,,Credit Card
+11068,15/10/2024,Baiju Jaggi,Columbus,Online,,Debit Card
+11070,20/02/2024,Ivana Sandal,Chicago,Online,,Credit Card
+11073,11/03/2024,Jivika Wali,San Diego,Online,,PayPal
+11074,09/08/2024,Aradhya Bassi,NYC,Online,,PayPal
+11075,31/08/2024,Jivin Lal,San Diego,Online,,Credit Card
+11076,03/09/2024,Charvi Dora,Houston,Online,,Debit Card
+11079,08/05/2024,Prerak Dani,Columbus,Store,78,Debit Card
+11080,14/02/2024,Drishya Amble,Houston,Online,,Credit Card
+11081,31/08/2024,Bhavin Chowdhury,Phoenix,Online,,Apple Pay
+11082,05/09/2024,Adah Jhaveri,Houston,Online,,Credit Card
+11084,13/03/2024,Dhanush Samra,Chicago,Store,76,Apple Pay
+11090,18/12/2024,Kismat Tara,Los Angeles,Online,,Credit Card
+11091,30/03/2024,Vanya Mallick,Seattle,Online,,PayPal
+11092,22/07/2024,Kaira Solanki,Miami,Online,,Debit Card
+11093,05/09/2024,Jivika Andra,Miami,Online,,Credit Card
+11096,30/08/2024,Bhamini Karan,San Diego,Online,,Debit Card
+11105,14/12/2024,Abram Shanker,Boston,Online,,Credit Card
+11106,29/05/2024,Vanya Sangha,Dallas,Online,,PayPal
+11107,26/03/2024,Miraan Iyer,Seattle,Online,,Apple Pay
+11108,16/08/2024,Krish Kaul,Seattle,Store,10,Cash
+11110,02/12/2024,Darshit Barman,Miami,Store,35,PayPal
+11112,26/06/2024,Abram Ram,Chicago,Online,,Debit Card
+11113,14/03/2024,Baiju Kalla,Phoenix,Online,,Debit Card
+11114,27/05/2024,Mannat Devan,Atlanta,Store,40,Debit Card
+11118,19/04/2024,Baiju Amble,Boston,Online,,PayPal
+11121,24/05/2024,Piya Bhandari,Los Angeles,Online,,Credit Card
+11122,14/01/2024,Ayesha Jain,Phoenix,Store,17,PayPal
+11124,23/09/2024,Biju Madan,Chicago,Store,76,Debit Card
+11126,15/09/2024,Yakshit Venkataraman,Miami,Online,,Apple Pay
+11129,01/12/2024,Anay Mander,Houston,Online,,Debit Card
+11130,23/01/2024,Ira Babu,Dallas,Online,,Apple Pay
+11132,22/08/2024,Lavanya Gour,Phoenix,Online,,Credit Card
+11133,23/08/2024,Ahana  Rastogi,Houston,Online,,PayPal
+11137,16/05/2024,Indrajit Chawla,Columbus,Online,,Debit Card
+11140,12/02/2024,Ishaan Gopal,Columbus,Store,78,Credit Card
+11144,29/04/2024,Prisha Hayre,Los Angeles,Online,,Debit Card
+11145,16/10/2024,Gokul Bhatnagar,NYC,Online,,Credit Card
+11148,09/03/2024,Renee Wali,Miami,Online,,Credit Card
+11150,30/11/2024,Ahana  Chaudhry,Chicago,Online,,PayPal
+11153,15/02/2024,Yuvraj  Virk,Chicago,Online,,PayPal
+11154,02/03/2024,Aarav Bahri,San Diego,Store,2,Credit Card
+11155,16/08/2024,Prerak Sahni,Chicago,Online,,Apple Pay
+11159,17/08/2024,Samarth Reddy,Houston,Online,,Apple Pay
+11161,11/12/2024,Fateh Rama,Phoenix,Online,,Apple Pay
+11164,26/11/2024,Riya Dalal,Boston,Store,63,Cash
+11169,01/06/2024,Amira Varghese,San Diego,Online,,Apple Pay
+11172,21/08/2024,Taimur Sachdeva,Chicago,Online,,Apple Pay
+11173,13/08/2024,Aarush Thakkar,San Diego,Online,,Apple Pay
+11176,14/12/2024,Shaan Edwin,Dallas,Online,,PayPal
+11178,05/07/2024,Shalv Gupta,Columbus,Store,78,Cash
+11179,13/12/2024,Aniruddh Bhat,Miami,Online,,Apple Pay
+11181,03/12/2024,Dharmajan Swaminathan,Columbus,Store,78,Credit Card
+11182,16/07/2024,Baiju Sunder,Houston,Online,,Apple Pay
+11183,24/03/2024,Divij Mallick,Seattle,Store,10,Credit Card
+11185,12/12/2024,Neelofar Walia,Chicago,Online,,Apple Pay
+11187,07/09/2024,Rati Tailor,Dallas,Store,29,Apple Pay
+11188,07/01/2024,Amani Sabharwal,Houston,Online,,Apple Pay
+11189,26/02/2024,Manikya Tella,Boston,Store,63,Apple Pay
+11190,05/03/2024,Tarini Kuruvilla,Atlanta,Store,40,Apple Pay
+11191,19/11/2024,Zoya Aurora,San Diego,Store,2,Apple Pay
+11192,22/09/2024,Tara Chanda,Dallas,Store,29,Apple Pay
+11194,05/09/2024,Mohanlal Roy,Los Angeles,Online,,Debit Card
+11197,23/05/2024,Ehsaan Talwar,Atlanta,Store,40,Apple Pay
+11198,10/02/2024,Sara Sanghvi,Chicago,Online,,Debit Card
+11199,05/07/2024,Sana Raju,Los Angeles,Online,,Apple Pay
+11201,17/08/2024,Anahita Dasgupta,NYC,Online,,Credit Card
+11203,28/12/2024,Kabir Srinivasan,Los Angeles,Store,1,Debit Card
+11205,08/10/2024,Miraan Chokshi,Boston,Online,,Debit Card
+11206,11/03/2024,Aaina Chandran,Seattle,Online,,Debit Card
+11208,02/05/2024,Ojas Konda,NYC,Online,,Debit Card
+11211,24/12/2024,Suhana Bala,Atlanta,Online,,Apple Pay
+11212,22/04/2024,Riaan Rajagopal,San Diego,Online,,Credit Card
+11213,20/05/2024,Aradhya Sane,Miami,Online,,Apple Pay
+11214,09/09/2024,Badal Banik,San Diego,Online,,Credit Card
+11215,22/01/2024,Alisha Tata,Boston,Online,,PayPal
+11219,16/02/2024,Biju Sur,Phoenix,Online,,Apple Pay
+11220,31/12/2024,Renee Gole,Los Angeles,Online,,Apple Pay
+11221,07/10/2024,Shanaya Kant,Chicago,Online,,Credit Card
+11223,13/01/2024,Jiya Mammen,NYC,Online,,PayPal
+11224,17/02/2024,Darshit Wali,Phoenix,Store,17,Cash
+11225,14/04/2024,Kartik Dayal,Los Angeles,Store,1,Debit Card
+11226,21/01/2024,Rohan Karnik,San Diego,Online,,Credit Card
+11228,16/08/2024,Rohan Dayal,Atlanta,Online,,Credit Card
+11229,29/06/2024,Jiya Agarwal,NYC,Online,,Debit Card
+11230,05/07/2024,Divit Date,NYC,Store,59,Cash
+11232,12/10/2024,Nirvi Sharma,Los Angeles,Online,,PayPal
+11233,06/12/2024,Krish Ghosh,Seattle,Online,,Apple Pay
+11236,27/08/2024,Nayantara Sura,Houston,Online,,Debit Card
+11238,15/09/2024,Ayesha Sibal,Dallas,Online,,PayPal
+11239,11/05/2024,Shray Amble,Los Angeles,Online,,Debit Card
+11242,04/09/2024,Nitya Chowdhury,Chicago,Store,76,Apple Pay
+11243,08/07/2024,Kabir Sastry,San Diego,Online,,PayPal
+11244,22/05/2024,Vivaan Kumer,Miami,Online,,Credit Card
+11245,28/08/2024,Vedika Tank,Boston,Store,63,Credit Card
+11248,27/11/2024,Abram Mani,Los Angeles,Online,,Credit Card
+11249,26/06/2024,Rasha Dar,Miami,Online,,Debit Card
+11250,08/04/2024,Krish Gulati,Atlanta,Store,40,PayPal
+11255,24/08/2024,Ritvik Kapadia,Phoenix,Store,17,Apple Pay
+11256,23/09/2024,Anya Dua,Los Angeles,Store,1,Cash
+11257,15/04/2024,Charvi Gokhale,Los Angeles,Online,,Apple Pay
+11258,13/06/2024,Nakul Sura,Phoenix,Online,,PayPal
+11260,15/06/2024,Jhanvi Chaudhuri,Atlanta,Online,,Debit Card
+11261,06/08/2024,Samaira Gara,Dallas,Online,,Debit Card
+11263,31/08/2024,Jiya Tella,San Diego,Store,2,Credit Card
+11264,10/11/2024,Piya Sura,Chicago,Online,,PayPal
+11266,13/11/2024,Pihu Chana,San Diego,Online,,PayPal
+11267,04/02/2024,Saira Dara,Seattle,Online,,Apple Pay
+11269,27/09/2024,Kashvi Kapoor,NYC,Store,59,Apple Pay
+11270,03/07/2024,Shaan Dube,Atlanta,Online,,PayPal
+11271,01/01/2024,Jayant Dugar,Houston,Online,,Credit Card
+11272,30/05/2024,Vihaan Salvi,Seattle,Store,10,Apple Pay
+11278,25/02/2024,Aradhya Rout,Houston,Online,,Apple Pay
+11279,18/09/2024,Madhup Sem,Atlanta,Store,40,Cash
+11280,20/03/2024,Inaaya  Mannan,Boston,Online,,Debit Card
+11281,13/06/2024,Indranil Suresh,Miami,Store,35,Apple Pay
+11282,20/12/2024,Madhup Banerjee,Phoenix,Online,,Debit Card
+11284,25/11/2024,Ehsaan Mahal,Columbus,Online,,Debit Card
+11285,01/10/2024,Taimur Dewan,Boston,Online,,PayPal
+11289,11/05/2024,Raghav Yogi,Chicago,Online,,Credit Card
+11290,06/11/2024,Abram Sura,Houston,Online,,Apple Pay
+11293,26/05/2024,Divij Kamdar,Miami,Online,,Credit Card
+11294,29/12/2024,Dishani Sane,Columbus,Online,,Debit Card
+11295,22/03/2024,Nitya Chatterjee,Atlanta,Store,40,Apple Pay
+11296,07/08/2024,Zaina Sastry,NYC,Online,,PayPal
+11299,01/01/2024,Ela Wadhwa,Seattle,Online,,Credit Card
+11305,20/01/2024,Kavya Sangha,Houston,Online,,Apple Pay
+11306,27/07/2024,Arhaan Dalal,Houston,Online,,Debit Card
+11308,23/04/2024,Vanya Choudhury,Atlanta,Online,,PayPal
+11310,21/09/2024,Kartik Goyal,Houston,Online,,Apple Pay
+11311,20/08/2024,Emir Tak,Boston,Online,,PayPal
+11316,07/12/2024,Piya Rout,Seattle,Store,10,Debit Card
+11317,11/05/2024,Anvi Sehgal,Seattle,Online,,Debit Card
+11319,14/10/2024,Himmat Ratta,Columbus,Online,,Apple Pay
+11321,02/02/2024,Drishya Bahl,Boston,Store,63,PayPal
+11322,21/03/2024,Heer Cheema,Seattle,Online,,Debit Card
+11323,14/04/2024,Siya Ahuja,NYC,Online,,Debit Card
+11326,02/12/2024,Sahil Deshpande,Dallas,Online,,Apple Pay
+11327,22/05/2024,Vanya Sekhon,Columbus,Online,,Apple Pay
+11328,14/05/2024,Prerak Sarkar,Seattle,Store,10,Credit Card
+11329,06/09/2024,Trisha Dugar,Chicago,Online,,PayPal
+11330,05/02/2024,Rati Karan,Seattle,Online,,PayPal
+11331,15/08/2024,Renee Dhar,Miami,Store,35,Debit Card
+11332,17/11/2024,Krish Subramaniam,Houston,Store,28,Apple Pay
+11335,05/10/2024,Sahil Srivastava,Chicago,Store,76,Apple Pay
+11336,03/07/2024,Inaaya  Zacharia,San Diego,Online,,Credit Card
+11340,29/12/2024,Anya Sagar,Chicago,Online,,Credit Card
+11341,02/01/2024,Arhaan Bhatnagar,Chicago,Online,,Apple Pay
+11342,02/06/2024,Fateh Khanna,Seattle,Online,,Credit Card
+11343,26/11/2024,Yuvraj  Madan,Atlanta,Online,,PayPal
+11344,11/09/2024,Kartik Bedi,Phoenix,Store,17,PayPal
+11346,03/05/2024,Zaina Kadakia,NYC,Online,,Credit Card
+11347,17/08/2024,Vardaniya Sethi,Phoenix,Store,17,Debit Card
+11348,28/10/2024,Siya Hora,Houston,Store,28,Debit Card
+11352,30/12/2024,Stuvan Apte,NYC,Online,,PayPal
+11353,26/02/2024,Ranbir Kara,Houston,Store,28,Debit Card
+11356,26/10/2024,Taimur Mann,Houston,Online,,Debit Card
+11357,24/07/2024,Kiaan Wable,Atlanta,Online,,Credit Card
+11359,03/07/2024,Abram Chaudhary,Seattle,Online,,PayPal
+11360,13/11/2024,Yakshit Singh,Atlanta,Online,,Debit Card
+11362,11/07/2024,Jayan Walla,Miami,Store,35,Cash
+11363,18/12/2024,Azad Issac,San Diego,Store,2,Apple Pay
+11366,02/10/2024,Nirvi Kunda,Chicago,Store,76,Debit Card
+11372,24/03/2024,Mannat Barad,Miami,Online,,PayPal
+11373,12/11/2024,Bhavin Gill,Dallas,Online,,Credit Card
+11374,24/09/2024,Jivin Sarkar,Phoenix,Online,,Credit Card
+11377,06/05/2024,Prisha Chand,Boston,Online,,Credit Card
+11378,12/11/2024,Pranay Dash,Chicago,Store,76,Debit Card
+11381,08/04/2024,Eva Devan,Boston,Store,63,Apple Pay
+11384,09/03/2024,Darshit Kamdar,Seattle,Store,10,Cash
+11385,01/06/2024,Bhavin Ray,Boston,Online,,Debit Card
+11386,18/06/2024,Bhavin Mani,Atlanta,Online,,Apple Pay
+11387,02/07/2024,Madhup Hayer,Boston,Store,63,Cash
+11388,14/05/2024,Abram Datta,Phoenix,Online,,PayPal
+11390,12/11/2024,Dishani Luthra,Phoenix,Store,17,Debit Card
+11391,10/10/2024,Vanya Bose,Atlanta,Store,40,PayPal
+11394,12/04/2024,Lagan Kothari,Boston,Online,,Debit Card
+11395,17/01/2024,Elakshi Koshy,Phoenix,Store,17,Credit Card
+11396,12/12/2024,Pihu Gaba,Phoenix,Online,,PayPal
+11397,18/03/2024,Krish Gole,NYC,Online,,Credit Card
+11399,23/09/2024,Hazel Kulkarni,Columbus,Online,,PayPal
+11400,10/02/2024,Bhavin Dasgupta,Seattle,Store,10,Debit Card
+11401,25/09/2024,Biju Chada,Houston,Online,,PayPal
+11406,16/11/2024,Faiyaz Borde,Phoenix,Store,17,Credit Card
+11407,13/12/2024,Arhaan Dhillon,Atlanta,Online,,PayPal
+11410,28/07/2024,Seher Agate,Boston,Store,63,Credit Card
+11411,11/12/2024,Samarth Chand,San Diego,Online,,Credit Card
+11412,05/11/2024,Kavya Manne,Dallas,Store,29,Apple Pay
+11414,20/02/2024,Kartik Bahl,Houston,Store,28,PayPal
+11417,02/01/2024,Jivika Dua,Seattle,Store,10,Credit Card
+11418,08/09/2024,Saksham Rana,Phoenix,Online,,PayPal
+11422,20/07/2024,Diya Char,Los Angeles,Online,,Debit Card
+11423,18/08/2024,Mishti Yogi,Seattle,Online,,Apple Pay
+11424,01/07/2024,Mishti Keer,San Diego,Store,2,Cash
+11427,15/03/2024,Azad Kota,San Diego,Online,,Credit Card
+11428,24/05/2024,Sahil Raj,Miami,Store,35,Apple Pay
+11429,09/11/2024,Aayush Toor,San Diego,Online,,Apple Pay
+11430,15/01/2024,Nayantara Sandhu,Houston,Store,28,Cash
+11432,29/05/2024,Shaan Dua,Columbus,Store,78,Debit Card
+11435,18/09/2024,Tarini Doctor,Dallas,Online,,PayPal
+11436,02/06/2024,Krish Solanki,NYC,Online,,PayPal
+11438,14/07/2024,Hunar Goda,Los Angeles,Online,,Debit Card
+11439,19/02/2024,Uthkarsh Bhat,NYC,Online,,Apple Pay
+11442,19/09/2024,Jivika Badami,NYC,Store,59,Cash
+11444,14/09/2024,Alia Chacko,Boston,Online,,Credit Card
+11445,18/04/2024,Mamooty Kari,Chicago,Online,,Debit Card
+11446,14/08/2024,Vaibhav Sheth,Los Angeles,Store,1,Cash
+11449,21/06/2024,Himmat Tak,Atlanta,Store,40,PayPal
+11452,29/03/2024,Manjari Ahuja,Boston,Online,,PayPal
+11454,28/08/2024,Farhan Chhabra,Phoenix,Online,,Apple Pay
+11455,09/11/2024,Anahi Vala,Dallas,Online,,Debit Card
+11457,22/08/2024,Mannat Sani,Houston,Online,,Apple Pay
+11459,22/03/2024,Shanaya Bains,NYC,Online,,Apple Pay
+11460,29/09/2024,Nitara Chatterjee,Houston,Online,,PayPal
+11463,30/11/2024,Heer Dar,Phoenix,Store,17,Debit Card
+11464,11/06/2024,Shayak Agrawal,NYC,Online,,Debit Card
+11466,23/09/2024,Faiyaz Gole,San Diego,Online,,PayPal
+11467,30/04/2024,Sumer Doshi,Seattle,Online,,Credit Card
+11468,08/09/2024,Pranay Goel,Miami,Store,35,Apple Pay
+11469,11/04/2024,Jivin Dutt,Dallas,Online,,Credit Card
+11470,03/11/2024,Ira Loke,Columbus,Online,,Apple Pay
+11471,13/10/2024,Kartik Batta,Chicago,Store,76,Cash
+11472,24/12/2024,Parinaaz Sankaran,Columbus,Store,78,Apple Pay
+11473,27/10/2024,Aradhya Setty,Seattle,Online,,Credit Card
+11475,03/01/2024,Ishita Trivedi,Phoenix,Online,,PayPal
+11477,28/07/2024,Parinaaz Sodhi,Dallas,Online,,PayPal
+11478,01/02/2024,Eshani Kari,Phoenix,Store,17,Cash
+11489,02/01/2024,Zeeshan Dubey,Miami,Store,35,Debit Card
+11493,10/02/2024,Anay Kamdar,Columbus,Online,,Apple Pay
+11495,16/02/2024,Ayesha Sant,Columbus,Online,,PayPal
+11496,01/05/2024,Mohanlal Suresh,Phoenix,Online,,Debit Card
+11497,07/06/2024,Misha Gulati,NYC,Store,59,PayPal
+11498,26/03/2024,Misha Sem,Miami,Store,35,Apple Pay
+11500,06/03/2024,Aarav Batra,Dallas,Online,,Credit Card
+11502,16/11/2024,Damini Loke,Columbus,Online,,PayPal
+11504,07/06/2024,Jayesh Ganguly,Chicago,Online,,Credit Card
+11505,06/11/2024,Taimur Anand,Miami,Online,,Credit Card
+11506,02/03/2024,Dhanush Khanna,Atlanta,Online,,Debit Card
+11508,10/06/2024,Urvi Chad,Phoenix,Online,,Debit Card
+11511,29/01/2024,Anaya Singh,Phoenix,Store,17,PayPal
+11513,01/12/2024,Krish Chada,Columbus,Online,,Credit Card
+11515,15/12/2024,Taran Lad,Boston,Online,,Apple Pay
+11516,02/11/2024,Miraya Hans,Los Angeles,Store,1,Cash
+11517,18/01/2024,Kavya Sastry,Dallas,Store,29,Debit Card
+11518,18/09/2024,Kabir Sandal,Dallas,Online,,Credit Card
+11520,17/08/2024,Madhup Tiwari,NYC,Store,59,Debit Card
+11521,20/10/2024,Samar Sachdeva,Houston,Online,,Apple Pay
+11523,01/02/2024,Manikya Kannan,Los Angeles,Online,,Credit Card
+11525,31/07/2024,Anika Bansal,Los Angeles,Online,,Credit Card
+11526,05/01/2024,Yakshit Dara,Los Angeles,Store,1,Cash
+11530,14/04/2024,Heer Raj,Dallas,Store,29,Cash
+11536,17/03/2024,Anahi Dixit,Dallas,Store,29,Apple Pay
+11539,12/06/2024,Jayant Sood,Phoenix,Store,17,PayPal
+11541,17/07/2024,Romil Sani,Los Angeles,Online,,Credit Card
+11543,14/04/2024,Saanvi Seth,Dallas,Online,,Credit Card
+11551,17/07/2024,Nehmat Tiwari,Seattle,Store,10,Debit Card
+11553,06/05/2024,Charvi Rama,San Diego,Online,,PayPal
+11554,19/03/2024,Lagan Sidhu,Atlanta,Online,,Credit Card
+11555,05/02/2024,Nehmat Batra,Dallas,Online,,Credit Card
+11557,18/12/2024,Devansh Kakar,Seattle,Store,10,Debit Card
+11558,26/03/2024,Lakshay Kurian,Los Angeles,Store,1,Apple Pay
+11559,03/08/2024,Arhaan Loyal,San Diego,Online,,Credit Card
+11561,28/06/2024,Trisha Dewan,Chicago,Online,,Debit Card
+11564,22/03/2024,Tara Sanghvi,Boston,Store,63,Debit Card
+11565,24/12/2024,Ishaan Dhaliwal,NYC,Online,,Debit Card
+11566,31/03/2024,Yashvi Dewan,Boston,Store,63,Debit Card
+11567,12/12/2024,Purab Kari,Los Angeles,Online,,PayPal
+11572,05/05/2024,Indrans Reddy,Dallas,Store,29,Apple Pay
+11573,25/07/2024,Riaan Choudhry,San Diego,Online,,Debit Card
+11576,20/10/2024,Navya Sampath,Columbus,Online,,PayPal
+11578,05/02/2024,Dhanuk Shukla,Boston,Store,63,Apple Pay
+11583,31/07/2024,Priyansh Sidhu,Miami,Store,35,Cash
+11584,02/03/2024,Bhamini Subramaniam,Dallas,Online,,PayPal
+11585,28/12/2024,Indrajit Grewal,Columbus,Store,78,Credit Card
+11588,11/08/2024,Shlok Bhatia,Boston,Store,63,Credit Card
+11591,23/09/2024,Kanav Hayer,Seattle,Store,10,Cash
+11592,19/10/2024,Samaira Jain,Chicago,Store,76,PayPal
+11593,16/08/2024,Mehul Johal,San Diego,Store,2,Apple Pay
+11598,19/12/2024,Jiya Sem,Atlanta,Store,40,PayPal
+11600,11/04/2024,Mishti Sha,Atlanta,Online,,Credit Card
+11603,08/02/2024,Veer Dara,Boston,Store,63,PayPal
+11604,19/02/2024,Rohan Lad,Boston,Store,63,Cash
+11605,01/07/2024,Shlok Singhal,Los Angeles,Store,1,Debit Card
+11606,22/02/2024,Kiaan Saini,Phoenix,Online,,PayPal
+11607,27/10/2024,Kanav Kale,Houston,Online,,Credit Card
+11608,11/11/2024,Ojas Jaggi,Dallas,Online,,Credit Card
+11610,15/09/2024,Pihu Shan,Columbus,Online,,Debit Card
+11611,10/09/2024,Saira Salvi,Boston,Online,,Apple Pay
+11614,23/06/2024,Parinaaz Sule,Seattle,Store,10,Cash
+11618,21/05/2024,Krish Randhawa,Seattle,Online,,Apple Pay
+11623,07/08/2024,Yasmin Borde,Chicago,Online,,Apple Pay
+11624,26/05/2024,Riya Manda,Miami,Online,,PayPal
+11626,09/01/2024,Dharmajan Bhandari,Columbus,Online,,Credit Card
+11627,07/09/2024,Rasha Dhingra,Seattle,Store,10,PayPal
+11628,27/08/2024,Kabir Chauhan,Houston,Online,,Credit Card
+11630,30/03/2024,Hiran Rama,NYC,Online,,Credit Card
+11635,01/09/2024,Prisha Chaudhary,Chicago,Online,,Apple Pay
+11637,16/03/2024,Advik Jha,Chicago,Online,,Debit Card
+11640,31/08/2024,Jayant Karnik,Houston,Store,28,Apple Pay
+11641,06/06/2024,Gokul Dixit,Boston,Store,63,Credit Card
+11642,15/12/2024,Romil Sankar,Miami,Online,,Credit Card
+11643,25/02/2024,Saksham Balan,Atlanta,Online,,PayPal
+11651,23/10/2024,Myra Chaudhuri,NYC,Store,59,Debit Card
+11652,11/04/2024,Kaira Goswami,Seattle,Store,10,PayPal
+11653,26/01/2024,Nayantara Sunder,NYC,Online,,Credit Card
+11661,14/03/2024,Faiyaz Garde,Atlanta,Online,,PayPal
+11662,10/06/2024,Shanaya Ranganathan,Phoenix,Store,17,Apple Pay
+11664,19/12/2024,Riya Sankaran,Chicago,Store,76,Cash
+11667,07/07/2024,Anvi Kalita,NYC,Online,,Credit Card
+11668,02/02/2024,Baiju Sandhu,Houston,Store,28,Credit Card
+11670,15/07/2024,Rasha Buch,Chicago,Store,76,PayPal
+11671,12/01/2024,Prisha Kala,Los Angeles,Online,,Debit Card
+11674,04/03/2024,Vedika Khalsa,Seattle,Store,10,Cash
+11676,29/02/2024,Prerak Magar,Atlanta,Online,,Credit Card
+11677,27/10/2024,Aaryahi Madan,San Diego,Store,2,PayPal
+11679,07/11/2024,Biju Uppal,Dallas,Online,,Credit Card
+11680,11/05/2024,Priyansh Srinivas,Dallas,Online,,PayPal
+11681,02/12/2024,Shanaya Sidhu,San Diego,Store,2,Credit Card
+11682,01/03/2024,Miraya Bhalla,Boston,Online,,PayPal
+11686,03/04/2024,Prerak Arora,Houston,Online,,PayPal
+11687,27/09/2024,Vivaan Bobal,Houston,Online,,PayPal
+11688,09/04/2024,Zeeshan Bail,Houston,Online,,Debit Card
+11693,30/03/2024,Purab Dixit,Miami,Online,,Apple Pay
+11696,22/11/2024,Ishaan Singhal,Seattle,Online,,Debit Card
+11700,19/08/2024,Hansh Ram,Atlanta,Online,,Credit Card
+11701,29/10/2024,Mohanlal Sampath,Los Angeles,Store,1,Credit Card
+11702,29/08/2024,Pari Anand,Columbus,Online,,Credit Card
+11707,26/04/2024,Shray Salvi,Chicago,Online,,PayPal
+11708,31/12/2024,Pihu Gopal,Miami,Online,,Apple Pay
+11710,17/10/2024,Umang Saran,NYC,Online,,Credit Card
+11711,12/04/2024,Dhanush Kaul,Los Angeles,Online,,PayPal
+11712,03/06/2024,Heer Saini,Houston,Online,,Apple Pay
+11716,07/06/2024,Anahi Bail,Los Angeles,Store,1,Credit Card
+11720,17/04/2024,Ranbir Tailor,Dallas,Online,,Apple Pay
+11721,05/08/2024,Dhanush Kothari,Boston,Online,,Apple Pay
+11723,12/06/2024,Samarth Raval,Columbus,Store,78,Debit Card
+11728,10/01/2024,Mannat Dugar,Los Angeles,Store,1,Credit Card
+11729,11/07/2024,Myra Sharaf,Seattle,Store,10,PayPal
+11730,02/10/2024,Dhanush Sandal,Boston,Online,,Debit Card
+11731,23/09/2024,Lagan Bora,Seattle,Online,,Credit Card
+11732,04/12/2024,Samar Sant,Miami,Online,,PayPal
+11733,17/05/2024,Anya Dyal,Los Angeles,Online,,Apple Pay
+11736,01/08/2024,Gokul Bava,San Diego,Store,2,PayPal
+11737,11/06/2024,Madhav Gandhi,Houston,Online,,Apple Pay
+11738,23/05/2024,Jivin Shah,Boston,Online,,Credit Card
+11740,25/11/2024,Parinaaz Dhingra,San Diego,Online,,Apple Pay
+11742,06/03/2024,Emir Vasa,Miami,Online,,Credit Card
+11743,21/07/2024,Saksham Lal,Chicago,Online,,Credit Card
+11744,18/02/2024,Kimaya Aurora,Miami,Online,,Credit Card
+11747,27/02/2024,Onkar Bandi,Chicago,Online,,Apple Pay
+11749,17/07/2024,Ehsaan Karpe,Columbus,Online,,Apple Pay
+11752,04/03/2024,Vedika Sridhar,Seattle,Online,,Debit Card
+11754,21/02/2024,Kashvi Sabharwal,Atlanta,Store,40,PayPal
+11756,10/12/2024,Shanaya Sura,Columbus,Store,78,Debit Card
+11762,24/10/2024,Dharmajan Doctor,Houston,Online,,Credit Card
+11763,09/06/2024,Kiara Bhandari,Boston,Online,,Debit Card
+11764,01/10/2024,Mishti Halder,Houston,Store,28,PayPal
+11766,16/03/2024,Hansh Randhawa,Boston,Online,,Debit Card
+11768,27/07/2024,Dhanuk Rama,Seattle,Online,,Credit Card
+11769,30/09/2024,Ranbir Jain,Dallas,Store,29,Apple Pay
+11770,28/08/2024,Kashvi Zachariah,Columbus,Store,78,Apple Pay
+11771,22/04/2024,Faiyaz Saha,NYC,Store,59,Debit Card
+11772,23/09/2024,Hazel Choudhury,Boston,Online,,Debit Card
+11773,02/10/2024,Vidur Zacharia,Boston,Online,,Apple Pay
+11778,28/11/2024,Nitya Amble,Miami,Store,35,Credit Card
+11779,20/03/2024,Nehmat Jhaveri,Seattle,Online,,PayPal
+11784,06/05/2024,Anvi Sridhar,Atlanta,Online,,PayPal
+11786,21/04/2024,Jayant Khatri,Columbus,Store,78,Cash
+11787,06/09/2024,Yasmin Sur,Houston,Online,,Credit Card
+11788,20/01/2024,Lavanya Bora,Chicago,Online,,Credit Card
+11789,09/09/2024,Kabir Hans,San Diego,Store,2,PayPal
+11792,11/05/2024,Yakshit Lall,Chicago,Store,76,PayPal
+11796,26/12/2024,Tushar Behl,Atlanta,Store,40,Cash
+11797,12/01/2024,Aarna Shah,Miami,Online,,Debit Card
+11798,28/04/2024,Manikya Gupta,Miami,Online,,Credit Card
+11799,12/01/2024,Rati Kapadia,Columbus,Online,,Credit Card
+11803,23/12/2024,Dhruv Sen,Boston,Online,,Apple Pay
+11804,17/10/2024,Lakshay Salvi,Dallas,Store,29,Apple Pay
+11806,03/08/2024,Adira Bir,Seattle,Online,,PayPal
+11808,17/03/2024,Samaira Vaidya,San Diego,Store,2,PayPal
+11809,09/07/2024,Neysa Baral,Seattle,Store,10,Apple Pay
+11813,23/08/2024,Lavanya Mammen,Boston,Online,,Debit Card
+11814,06/06/2024,Saanvi Chacko,Phoenix,Store,17,PayPal
+11818,26/12/2024,Nirvaan Krishnan,Miami,Store,35,Debit Card
+11820,18/10/2024,Neelofar Goswami,NYC,Online,,Apple Pay
+11821,09/06/2024,Khushi Boase,Dallas,Store,29,Cash
+11829,11/04/2024,Akarsh Viswanathan,Atlanta,Store,40,Credit Card
+11831,21/08/2024,Samarth Thakur,Columbus,Online,,Credit Card
+11835,05/09/2024,Inaaya  Borah,Columbus,Online,,Credit Card
+11838,09/02/2024,Onkar Keer,Phoenix,Store,17,Debit Card
+11848,21/03/2024,Zoya Reddy,Phoenix,Store,17,Apple Pay
+11849,10/04/2024,Charvi Balasubramanian,Los Angeles,Store,1,Debit Card
+11850,21/06/2024,Dhanuk Raja,Dallas,Online,,Debit Card
+11851,23/11/2024,Anaya Sridhar,Los Angeles,Online,,Credit Card
+11852,05/06/2024,Raghav Chada,Columbus,Online,,Debit Card
+11853,08/01/2024,Trisha Gandhi,Columbus,Store,78,Apple Pay
+11855,26/04/2024,Sahil Hegde,Chicago,Store,76,Cash
+11856,08/01/2024,Aarush Gupta,Los Angeles,Online,,PayPal
+11857,05/12/2024,Veer Sharaf,Boston,Online,,PayPal
+11860,27/07/2024,Nakul Agarwal,Boston,Store,63,Credit Card
+11861,15/07/2024,Miraan Goda,Seattle,Online,,PayPal
+11862,05/07/2024,Aayush Dass,San Diego,Store,2,PayPal
+11863,14/03/2024,Vritika Bhalla,Los Angeles,Store,1,PayPal
+11865,23/09/2024,Vedika Dave,Los Angeles,Online,,Debit Card
+11866,24/01/2024,Krish Deshpande,Dallas,Store,29,Credit Card
+11867,24/07/2024,Uthkarsh Batta,Columbus,Store,78,Cash
+11868,07/02/2024,Azad Baral,Chicago,Online,,PayPal
+11872,20/07/2024,Shray Sastry,Phoenix,Online,,Credit Card
+11874,22/11/2024,Indranil Batta,Columbus,Online,,Credit Card
+11876,11/12/2024,Rasha Seshadri,Los Angeles,Online,,Credit Card
+11879,02/12/2024,Drishya Cheema,Houston,Store,28,Credit Card
+11880,03/08/2024,Emir Sastry,NYC,Online,,Credit Card
+11884,08/10/2024,Purab Batta,Chicago,Store,76,Cash
+11888,05/04/2024,Pari Kalita,Columbus,Online,,Debit Card
+11889,17/07/2024,Zain Brar,Chicago,Online,,Debit Card
+11895,17/11/2024,Fateh Dhar,Phoenix,Store,17,Debit Card
+11899,12/06/2024,Azad Comar,San Diego,Online,,Debit Card
+11903,06/06/2024,Tiya Kannan,Atlanta,Online,,Debit Card
+11904,19/07/2024,Aaina Vasa,Los Angeles,Online,,Apple Pay
+11905,28/02/2024,Anya Goyal,Miami,Store,35,Cash
+11907,26/08/2024,Onkar Bail,NYC,Store,59,Debit Card
+11908,11/03/2024,Adah Basak,NYC,Online,,PayPal
+11909,04/01/2024,Ira Ray,Atlanta,Store,40,Debit Card
+11910,16/02/2024,Kimaya Ratta,Seattle,Online,,PayPal
+11911,21/04/2024,Eshani Kala,Phoenix,Online,,PayPal
+11913,15/08/2024,Ritvik Bajaj,Phoenix,Online,,Credit Card
+11914,09/08/2024,Zoya Kashyap,Boston,Online,,Debit Card
+11915,03/05/2024,Pranay Sarma,Dallas,Online,,Credit Card
+11917,27/09/2024,Jayant Khurana,Chicago,Online,,Credit Card
+11921,08/04/2024,Kiaan Luthra,Boston,Online,,Apple Pay
+11925,18/10/2024,Shray Hora,Boston,Online,,PayPal
+11926,03/03/2024,Divij Bawa,Columbus,Store,78,Credit Card
+11927,08/08/2024,Hansh Bal,Miami,Online,,PayPal
+11928,16/04/2024,Hazel Shanker,Dallas,Online,,PayPal
+11929,04/12/2024,Farhan Bhatti,Dallas,Online,,Credit Card
+11931,03/09/2024,Purab Chaudhari,Los Angeles,Store,1,Cash
+11938,08/01/2024,Kismat Tara,Los Angeles,Online,,Apple Pay
+11939,19/12/2024,Ranbir Dada,Los Angeles,Store,1,Debit Card
+11941,25/01/2024,Vanya Bhavsar,Phoenix,Store,17,PayPal
+11943,03/12/2024,Keya Biswas,Los Angeles,Store,1,PayPal
+11944,11/04/2024,Aradhya Borah,NYC,Online,,PayPal
+11945,26/12/2024,Taran Anand,San Diego,Store,2,PayPal
+11950,16/03/2024,Mamooty Bhat,Los Angeles,Store,1,Cash
+11951,28/08/2024,Devansh Lad,Atlanta,Store,40,Debit Card
+11953,18/11/2024,Rasha Bora,Seattle,Store,10,Debit Card
+11955,02/04/2024,Hiran Gole,Dallas,Store,29,Apple Pay
+11956,31/08/2024,Hridaan Dugal,Dallas,Store,29,PayPal
+11957,06/09/2024,Seher Lall,Phoenix,Online,,PayPal
+11960,28/02/2024,Kanav Srinivas,Seattle,Store,10,Apple Pay
+11963,10/02/2024,Zaina Sibal,Phoenix,Online,,PayPal
+11967,18/04/2024,Nitya Amble,Miami,Online,,Credit Card
+11968,30/05/2024,Biju Kadakia,Boston,Store,63,Cash
+11972,27/02/2024,Amira Dayal,Dallas,Online,,Apple Pay
+11973,10/07/2024,Rhea Loke,Boston,Online,,Credit Card
+11974,21/09/2024,Nirvi Lata,Houston,Online,,Apple Pay
+11975,18/12/2024,Tarini Sura,Miami,Store,35,PayPal
+11976,11/07/2024,Pihu Tiwari,Houston,Online,,Debit Card
+11977,20/07/2024,Ryan Bhalla,Miami,Online,,PayPal
+11979,02/03/2024,Shayak Hans,Seattle,Online,,PayPal
+11981,22/01/2024,Riya Acharya,Columbus,Store,78,Cash
+11983,18/07/2024,Lagan Lata,Columbus,Online,,Apple Pay
+11984,25/10/2024,Devansh Krish,Seattle,Online,,PayPal
+11986,30/12/2024,Mamooty Tata,Seattle,Online,,Apple Pay
+11991,13/02/2024,Yuvraj  Behl,Phoenix,Online,,PayPal
+11992,17/01/2024,Alisha Mann,Phoenix,Online,,Debit Card
+11993,19/03/2024,Vardaniya Bhalla,Chicago,Store,76,Debit Card
+11994,27/03/2024,Diya Dhillon,Houston,Online,,Credit Card
+11995,11/09/2024,Divij Vyas,Seattle,Online,,Apple Pay
+11998,24/04/2024,Saksham Bhakta,Boston,Online,,Apple Pay
+11999,11/06/2024,Armaan Kale,San Diego,Online,,Credit Card
+12001,21/07/2024,Alisha Bahri,Houston,Store,28,Debit Card
+12002,11/07/2024,Raghav Biswas,Miami,Online,,Debit Card
+12003,23/09/2024,Sara Majumdar,Atlanta,Online,,Credit Card
+12006,02/11/2024,Lakshit Varma,Los Angeles,Online,,Apple Pay
+12010,09/02/2024,Vedika Wagle,Columbus,Online,,PayPal
+12011,07/11/2024,Lakshit Bala,Houston,Online,,Apple Pay
+12012,17/05/2024,Shaan Bera,Columbus,Online,,PayPal
+12014,08/04/2024,Jivika Shukla,Phoenix,Online,,Credit Card
+12015,17/04/2024,Ela Dua,Phoenix,Online,,Credit Card
+12017,31/08/2024,Dharmajan Hayer,Chicago,Store,76,Cash
+12018,27/01/2024,Anay Sastry,San Diego,Online,,PayPal
+12019,17/06/2024,Ira Varkey,Atlanta,Online,,Credit Card
+12026,16/11/2024,Vidur Khanna,Miami,Online,,Debit Card
+12027,29/10/2024,Gokul Baral,Phoenix,Online,,Credit Card
+12029,05/01/2024,Raunak Kar,NYC,Online,,PayPal
+12031,20/09/2024,Aarna Sha,Miami,Online,,PayPal
+12033,27/10/2024,Pari Basak,Los Angeles,Store,1,Apple Pay
+12035,29/08/2024,Purab Bala,San Diego,Store,2,Apple Pay
+12036,21/01/2024,Pari Sundaram,Chicago,Online,,Apple Pay
+12038,23/01/2024,Purab Yohannan,NYC,Online,,Credit Card
+12042,13/04/2024,Baiju Madan,Los Angeles,Store,1,Debit Card
+12043,02/07/2024,Aayush Bassi,Houston,Online,,PayPal
+12045,30/12/2024,Priyansh Kade,Atlanta,Online,,PayPal
+12048,09/05/2024,Anahita Jaggi,Boston,Online,,PayPal
+12051,23/07/2024,Ritvik Dugal,San Diego,Store,2,Debit Card
+12054,05/06/2024,Indrajit Ramaswamy,Dallas,Store,29,Credit Card
+12055,26/07/2024,Neysa Bassi,Phoenix,Online,,PayPal
+12056,06/12/2024,Ayesha Kar,Columbus,Online,,Apple Pay
+12057,17/08/2024,Damini Kumar,Atlanta,Store,40,Apple Pay
+12059,05/04/2024,Zeeshan Roy,Los Angeles,Store,1,Debit Card
+12060,14/01/2024,Nitya Kale,Chicago,Store,76,Debit Card
+12064,30/01/2024,Vritika Gala,Boston,Store,63,Debit Card
+12065,26/03/2024,Shamik Acharya,Los Angeles,Online,,Debit Card
+12067,18/10/2024,Dhanuk Bhatnagar,Dallas,Online,,Credit Card
+12070,27/04/2024,Rania Vala,Houston,Online,,PayPal
+12071,29/01/2024,Madhav Jha,San Diego,Store,2,Cash
+12072,24/07/2024,Lakshit Sarma,Seattle,Online,,PayPal
+12073,15/05/2024,Aradhya Sethi,Phoenix,Online,,Debit Card
+12076,16/07/2024,Hrishita Mangal,Miami,Online,,Apple Pay
+12077,20/05/2024,Eshani Chopra,Columbus,Online,,Credit Card
+12078,29/04/2024,Dhanush Agate,Miami,Online,,Debit Card
+12080,13/12/2024,Rati Mangal,San Diego,Online,,Credit Card
+12081,07/06/2024,Shray Karnik,Miami,Online,,PayPal
+12083,18/06/2024,Yakshit Garg,San Diego,Online,,Credit Card
+12088,19/06/2024,Shalv Saha,Columbus,Online,,Credit Card
+12091,31/05/2024,Badal Dhar,San Diego,Online,,Debit Card
+12094,26/01/2024,Lakshit Kuruvilla,Seattle,Online,,Apple Pay
+12095,11/11/2024,Neysa Bhasin,Miami,Store,35,PayPal
+12096,05/05/2024,Eva Gopal,Chicago,Online,,PayPal
+12100,01/09/2024,Tushar Dutt,Phoenix,Online,,PayPal
+12101,30/10/2024,Advika Borra,San Diego,Online,,Apple Pay
+12102,01/03/2024,Reyansh Singh,Los Angeles,Online,,Credit Card
+12104,30/04/2024,Shlok Venkataraman,Dallas,Store,29,PayPal
+12105,05/02/2024,Lakshit D’Alia,Phoenix,Online,,Apple Pay
+12108,29/07/2024,Anya Korpal,Chicago,Online,,PayPal
+12110,11/10/2024,Elakshi Dugar,Phoenix,Online,,PayPal
+12115,11/03/2024,Kanav Badal,Phoenix,Store,17,Debit Card
+12121,12/10/2024,Aarna Kota,Miami,Store,35,Apple Pay
+12122,28/01/2024,Charvi Amble,Boston,Store,63,Credit Card
+12126,13/04/2024,Raghav Grewal,Seattle,Online,,Apple Pay
+12127,10/01/2024,Bhamini Doshi,Seattle,Online,,PayPal
+12130,12/08/2024,Drishya Gill,San Diego,Online,,Credit Card
+12132,05/09/2024,Nehmat Tiwari,Seattle,Store,10,Debit Card
+12133,15/09/2024,Aarush Doshi,Columbus,Store,78,PayPal
+12134,19/12/2024,Ivana Vasa,Dallas,Online,,PayPal
+12136,15/03/2024,Adira Chacko,Miami,Online,,Credit Card
+12137,20/10/2024,Anay Chad,Phoenix,Online,,Credit Card
+12138,30/01/2024,Adah Shroff,Atlanta,Store,40,PayPal
+12141,17/07/2024,Saanvi Wali,Phoenix,Online,,PayPal
+12142,15/12/2024,Amira Chakraborty,Chicago,Online,,PayPal
+12144,22/03/2024,Chirag Char,Houston,Store,28,Cash
+12147,22/07/2024,Jayesh Bajaj,San Diego,Online,,Debit Card
+12148,14/03/2024,Vanya Bir,Atlanta,Online,,Credit Card
+12149,03/12/2024,Jayan Bhakta,Columbus,Online,,Credit Card
+12151,01/05/2024,Rati Raju,Boston,Online,,Apple Pay
+12154,24/01/2024,Shalv Dutta,Seattle,Store,10,Credit Card
+12155,08/03/2024,Dharmajan Setty,Dallas,Online,,PayPal
+12156,01/05/2024,Madhav Deo,Atlanta,Online,,Apple Pay
+12157,13/09/2024,Ranbir Babu,Los Angeles,Store,1,Debit Card
+12158,08/10/2024,Lakshit Walia,Los Angeles,Store,1,Debit Card
+12160,24/10/2024,Kaira Acharya,Chicago,Online,,Credit Card
+12161,18/10/2024,Armaan Bora,Phoenix,Online,,PayPal
+12163,02/07/2024,Hridaan Bhatia,Columbus,Online,,PayPal
+12165,04/04/2024,Neelofar Ray,Boston,Store,63,Credit Card
+12166,28/08/2024,Nitara Upadhyay,Seattle,Online,,Apple Pay
+12168,31/03/2024,Ishita Vyas,Houston,Online,,PayPal
+12171,21/01/2024,Damini Vala,San Diego,Online,,Apple Pay
+12173,24/05/2024,Vidur Tripathi,Dallas,Online,,Debit Card
+12174,29/03/2024,Alia Ray,Boston,Online,,PayPal
+12176,10/08/2024,Ryan Choudhry,Atlanta,Online,,Apple Pay
+12177,09/12/2024,Indrans Konda,Miami,Online,,Apple Pay
+12178,23/02/2024,Faiyaz Dayal,Houston,Online,,Debit Card
+12181,09/12/2024,Nishith Tara,Boston,Store,63,Debit Card
+12182,03/02/2024,Yuvaan Raman,Phoenix,Store,17,Debit Card
+12185,30/03/2024,Aarav Randhawa,Boston,Online,,Apple Pay
+12186,03/03/2024,Pranay Dey,Columbus,Online,,Debit Card
+12187,22/12/2024,Pari Saini,Columbus,Store,78,Apple Pay
+12188,28/01/2024,Arnav Arya,Phoenix,Online,,Debit Card
+12189,14/08/2024,Dhanush Vyas,NYC,Store,59,Apple Pay
+12193,06/02/2024,Lakshay Raj,Boston,Online,,Debit Card
+12195,26/09/2024,Advika Dhar,Dallas,Online,,Debit Card
+12196,23/11/2024,Hrishita Tailor,Phoenix,Online,,PayPal
+12198,15/12/2024,Ishaan Rege,Seattle,Online,,Debit Card
+12201,23/04/2024,Darshit Mand,San Diego,Store,2,Cash
+12203,10/12/2024,Adira Choudhry,Houston,Store,28,Apple Pay
+12205,27/02/2024,Mohanlal Rout,Atlanta,Online,,Apple Pay
+12208,05/11/2024,Tiya Sarna,Miami,Online,,PayPal
+12209,22/03/2024,Manjari Agarwal,Phoenix,Online,,Apple Pay
+12211,23/01/2024,Myra Rout,Houston,Online,,Debit Card
+12214,23/01/2024,Tanya Gala,Los Angeles,Store,1,Cash
+12216,03/09/2024,Umang Bail,Seattle,Online,,Credit Card
+12219,06/08/2024,Zaina Soman,Boston,Store,63,PayPal
+12221,14/06/2024,Aayush Krish,Columbus,Store,78,PayPal
+12222,11/12/2024,Badal Rajan,Dallas,Store,29,Cash
+12226,31/07/2024,Ehsaan Dugar,Columbus,Online,,Apple Pay
+12229,22/07/2024,Yasmin Kaul,Phoenix,Online,,Debit Card
+12234,15/03/2024,Priyansh Badal,Phoenix,Store,17,Cash
+12235,24/11/2024,Bhavin Agate,Phoenix,Online,,PayPal
+12237,26/06/2024,Inaaya  Doshi,Phoenix,Online,,Credit Card
+12238,05/02/2024,Aniruddh Mangat,NYC,Online,,PayPal
+12240,26/09/2024,Navya Kibe,Dallas,Store,29,Credit Card
+12241,28/01/2024,Pranay Andra,Boston,Online,,Debit Card
+12250,07/08/2024,Alia Datta,Miami,Online,,Credit Card
+12252,08/04/2024,Stuvan Dash,Columbus,Store,78,PayPal
+12256,07/01/2024,Sumer Sanghvi,Atlanta,Online,,Debit Card
+12258,10/05/2024,Vritika Dugal,Columbus,Online,,PayPal
+12259,21/11/2024,Jayan Bhatnagar,Seattle,Online,,Debit Card
+12260,20/08/2024,Faiyaz Gour,Atlanta,Online,,Apple Pay
+12262,05/12/2024,Yuvraj  Varma,Columbus,Store,78,PayPal
+12263,01/05/2024,Anaya Dara,Columbus,Store,78,Apple Pay
+12269,24/03/2024,Samaira Krishnan,Columbus,Online,,PayPal
+12270,10/03/2024,Shalv Bava,Dallas,Online,,Credit Card
+12271,15/10/2024,Bhamini Deo,Chicago,Online,,Credit Card
+12272,26/04/2024,Neysa Verma,Houston,Online,,Debit Card
+12277,20/04/2024,Abram Brar,San Diego,Online,,Credit Card
+12278,01/07/2024,Armaan Krishna,Columbus,Store,78,Cash
+12282,24/08/2024,Miraya Majumdar,Columbus,Online,,Apple Pay
+12284,28/05/2024,Divij Bajaj,San Diego,Store,2,Apple Pay
+12286,11/11/2024,Hridaan Shroff,Los Angeles,Store,1,PayPal
+12289,30/03/2024,Mohanlal Ratti,Phoenix,Online,,PayPal
+12290,27/09/2024,Krish Chaudry,Dallas,Store,29,Cash
+12291,01/04/2024,Dhruv Deo,Boston,Store,63,Apple Pay
+12293,28/08/2024,Eshani Vohra,Los Angeles,Store,1,PayPal
+12295,15/05/2024,Kaira Sane,Columbus,Online,,PayPal
+12296,21/05/2024,Nehmat Gill,Houston,Online,,Apple Pay
+12297,18/03/2024,Saira Comar,Los Angeles,Store,1,PayPal
+12299,12/05/2024,Rati Mall,Atlanta,Store,40,Credit Card
+12303,31/05/2024,Bhamini Balakrishnan,NYC,Online,,PayPal
+12304,08/09/2024,Myra Baria,Miami,Online,,Credit Card
+12306,04/01/2024,Shaan Korpal,Boston,Online,,PayPal
+12311,02/07/2024,Sana Borra,Houston,Store,28,Credit Card
+12312,31/08/2024,Indrajit Majumdar,Miami,Online,,PayPal
+12315,19/10/2024,Shamik Rout,Phoenix,Online,,PayPal
+12320,20/10/2024,Madhav De,San Diego,Online,,Debit Card
+12321,02/12/2024,Damini Grover,NYC,Online,,Credit Card
+12324,09/02/2024,Eshani Balay,NYC,Online,,Apple Pay
+12325,07/04/2024,Dhanuk Aggarwal,Houston,Store,28,Debit Card
+12330,25/06/2024,Aniruddh Savant,Dallas,Store,29,PayPal
+12331,06/09/2024,Vardaniya Tella,Miami,Online,,Credit Card
+12334,11/02/2024,Shaan Bose,San Diego,Online,,PayPal
+12335,28/09/2024,Mahika Sen,Seattle,Online,,PayPal
+12337,15/07/2024,Neysa Magar,San Diego,Online,,Credit Card
+12340,20/02/2024,Aaina Shukla,Dallas,Store,29,Cash
+12343,06/05/2024,Anaya D’Alia,Columbus,Online,,Apple Pay
+12345,20/03/2024,Mahika Zacharia,Atlanta,Online,,Credit Card
+12346,02/04/2024,Manikya Shukla,Houston,Store,28,Apple Pay
+12348,03/09/2024,Rasha Buch,Chicago,Store,76,Apple Pay
+12349,12/04/2024,Adira Mahal,Seattle,Online,,Apple Pay
+12351,13/07/2024,Ritvik Varma,Los Angeles,Online,,PayPal
+12352,30/01/2024,Jiya Swaminathan,Houston,Store,28,Apple Pay
+12354,10/07/2024,Vedika Krishnan,Houston,Store,28,Credit Card
+12355,09/11/2024,Rohan Dada,San Diego,Online,,Debit Card
+12356,18/05/2024,Devansh Kanda,Boston,Store,63,PayPal
+12358,06/09/2024,Anvi Din,Phoenix,Online,,PayPal
+12360,19/10/2024,Manjari Doshi,Columbus,Online,,PayPal
+12363,08/08/2024,Saira Kakar,Seattle,Online,,Apple Pay
+12364,14/01/2024,Yashvi Chandran,Houston,Online,,Debit Card
+12365,04/04/2024,Vedika Dugal,San Diego,Online,,PayPal
+12366,17/01/2024,Vivaan Bassi,Miami,Online,,PayPal
+12367,21/01/2024,Armaan Taneja,Chicago,Online,,Debit Card
+12368,27/10/2024,Ritvik Mangat,San Diego,Online,,Credit Card
+12370,21/12/2024,Advika Kala,Columbus,Store,78,Apple Pay
+12373,12/03/2024,Samaira Buch,Dallas,Online,,Debit Card
+12374,13/03/2024,Shlok Singhal,Los Angeles,Online,,Debit Card
+12375,30/01/2024,Dishani Ramaswamy,Boston,Online,,PayPal
+12376,28/09/2024,Hrishita Dugal,Atlanta,Online,,PayPal
+12377,09/11/2024,Hazel Kibe,Los Angeles,Store,1,Debit Card
+12380,31/01/2024,Shlok Ratta,Atlanta,Online,,Apple Pay
+12381,24/12/2024,Ela Tak,Boston,Online,,PayPal
+12387,16/09/2024,Piya Borde,Boston,Online,,Debit Card
+12389,07/05/2024,Shayak Handa,Miami,Online,,Apple Pay
+12393,11/08/2024,Hunar Krishnan,Phoenix,Store,17,PayPal
+12394,31/05/2024,Anahi Choudhry,San Diego,Online,,Debit Card
+12395,23/05/2024,Yuvaan Aurora,Boston,Online,,Debit Card
+12398,26/09/2024,Samaira Vala,San Diego,Online,,Debit Card
+12399,17/04/2024,Miraan Roy,Dallas,Store,29,Credit Card
+12400,17/08/2024,Pari Shukla,Seattle,Store,10,Apple Pay
+12404,05/05/2024,Ritvik Upadhyay,San Diego,Online,,Apple Pay
+12406,22/02/2024,Tushar Arya,Los Angeles,Store,1,Apple Pay
+12407,30/10/2024,Vivaan Dhingra,Chicago,Store,76,PayPal
+12410,25/10/2024,Ahana  Deep,Los Angeles,Store,1,Apple Pay
+12411,17/04/2024,Mishti Singh,NYC,Store,59,Credit Card
+12413,05/04/2024,Piya Saxena,NYC,Online,,Credit Card
+12415,05/05/2024,Veer Mander,Seattle,Online,,Debit Card
+12418,02/11/2024,Ishita Gour,Columbus,Online,,Debit Card
+12419,10/05/2024,Eshani Kashyap,Dallas,Store,29,Cash
+12420,04/04/2024,Renee Borah,Seattle,Online,,PayPal
+12424,05/12/2024,Fateh Rajagopal,Phoenix,Online,,Apple Pay
+12426,03/12/2024,Saksham Goyal,Columbus,Store,78,Debit Card
+12428,29/06/2024,Sara Kalita,NYC,Online,,Credit Card
+12429,15/02/2024,Yasmin Bhandari,Houston,Online,,Debit Card
+12430,28/04/2024,Tushar Iyengar,Atlanta,Online,,Credit Card
+12434,07/01/2024,Purab Chadha,Los Angeles,Store,1,Debit Card
+12439,01/02/2024,Tiya Balan,Atlanta,Online,,Credit Card
+12440,22/11/2024,Samaira Saxena,Houston,Store,28,Apple Pay
+12442,13/09/2024,Yasmin Raval,Boston,Online,,PayPal
+12443,06/05/2024,Alisha Sankaran,Columbus,Online,,Debit Card
+12444,30/06/2024,Lakshit Korpal,Dallas,Online,,Credit Card
+12446,18/11/2024,Trisha Raman,Dallas,Store,29,Apple Pay
+12447,26/09/2024,Nayantara Goel,NYC,Online,,Apple Pay
+12448,21/12/2024,Shlok Dewan,Dallas,Store,29,Credit Card
+12452,03/07/2024,Anahi Sahni,Houston,Store,28,PayPal
+12457,20/10/2024,Neysa Sura,San Diego,Store,2,Cash
+12458,23/02/2024,Raghav Ramaswamy,Chicago,Store,76,Debit Card
+12459,26/01/2024,Kiara Krishnamurthy,Dallas,Store,29,Credit Card
+12462,08/03/2024,Misha Singh,Houston,Online,,Credit Card
+12466,24/12/2024,Aniruddh Kade,NYC,Online,,Debit Card
+12470,02/05/2024,Madhup Kuruvilla,Columbus,Store,78,Debit Card
+12471,15/01/2024,Ishaan Manne,Seattle,Store,10,Credit Card
+12473,30/06/2024,Adah Bhatnagar,Houston,Online,,Debit Card
+12474,02/03/2024,Lakshay Arya,NYC,Online,,PayPal
+12477,13/10/2024,Advik Barman,Atlanta,Store,40,Apple Pay
+12478,18/11/2024,Mohanlal Deshmukh,Chicago,Store,76,Credit Card
+12482,31/12/2024,Eshani Swaminathan,Dallas,Store,29,Cash
+12484,18/08/2024,Ishita Guha,Seattle,Online,,Apple Pay
+12485,13/05/2024,Gatik Choudhury,Boston,Online,,Apple Pay
+12489,22/04/2024,Hansh Bhandari,Los Angeles,Store,1,Debit Card
+12490,01/08/2024,Lakshay Kara,Columbus,Online,,Debit Card
+12492,06/10/2024,Farhan Mallick,Dallas,Store,29,Credit Card
+12494,26/04/2024,Lavanya Lad,Los Angeles,Store,1,Apple Pay
+12495,20/05/2024,Hazel Dyal,Seattle,Online,,PayPal
+12496,12/08/2024,Reyansh Goel,NYC,Online,,Credit Card
+12499,21/05/2024,Tushar Aurora,Seattle,Online,,Credit Card
+12500,27/03/2024,Lagan Som,Dallas,Online,,Apple Pay
+12502,24/10/2024,Amani Keer,Houston,Online,,Apple Pay
+12503,27/01/2024,Yakshit Chakraborty,Los Angeles,Store,1,Cash
+12504,17/12/2024,Riya Mander,Seattle,Online,,Debit Card
+12509,05/12/2024,Vanya Saha,Dallas,Store,29,PayPal
+12510,15/01/2024,Anvi Behl,Seattle,Online,,Apple Pay
+12511,09/05/2024,Charvi Desai,Columbus,Online,,Credit Card
+12512,27/05/2024,Oorja Kapoor,Houston,Store,28,Cash
+12513,29/02/2024,Anahita Krishna,Houston,Online,,Apple Pay
+12514,02/08/2024,Ojas Srinivasan,San Diego,Online,,Debit Card
+12515,08/08/2024,Shray Sarma,Chicago,Online,,Debit Card
+12517,17/08/2024,Bhamini Rama,Los Angeles,Online,,Apple Pay
+12520,06/07/2024,Tushar Jain,Miami,Online,,Apple Pay
+12521,31/07/2024,Samiha Tata,Los Angeles,Online,,PayPal
+12522,15/07/2024,Oorja Arora,Miami,Online,,Apple Pay
+12523,23/10/2024,Riaan Rattan,Boston,Store,63,Debit Card
+12524,23/02/2024,Mamooty Dube,Phoenix,Online,,Debit Card
+12525,07/05/2024,Mamooty Raman,Columbus,Online,,Credit Card
+12526,07/08/2024,Samiha Badami,Chicago,Online,,Apple Pay
+12529,30/05/2024,Raghav Rege,Houston,Online,,Apple Pay
+12531,01/09/2024,Samar Kaur,Los Angeles,Online,,Debit Card
+12536,16/03/2024,Fateh Edwin,Columbus,Store,78,PayPal
+12539,01/02/2024,Ojas Viswanathan,Boston,Online,,Apple Pay
+12541,21/02/2024,Taimur Doshi,NYC,Online,,PayPal
+12542,05/10/2024,Myra Wason,Atlanta,Store,40,Credit Card
+12543,23/04/2024,Krish Bhagat,San Diego,Online,,PayPal
+12545,27/05/2024,Trisha Sharaf,Seattle,Online,,Apple Pay
+12550,08/11/2024,Romil Bala,Boston,Online,,Credit Card
+12552,11/02/2024,Mamooty Dewan,NYC,Online,,PayPal
+12553,23/01/2024,Divyansh Sarraf,Chicago,Online,,Credit Card
+12557,06/12/2024,Nitara Kibe,Houston,Online,,Debit Card
+12558,30/08/2024,Bhamini Chatterjee,Houston,Store,28,Cash
+12562,15/08/2024,Saanvi Samra,Atlanta,Store,40,PayPal
+12563,19/10/2024,Siya Mammen,Phoenix,Store,17,Debit Card
+12564,02/12/2024,Raghav Kala,Los Angeles,Online,,Apple Pay
+12568,12/02/2024,Rhea Lall,San Diego,Store,2,Cash
+12571,19/04/2024,Navya Thaker,Miami,Online,,PayPal
+12572,23/07/2024,Lavanya Rajagopalan,Chicago,Store,76,Debit Card
+12575,25/07/2024,Ishita Kuruvilla,Dallas,Online,,Credit Card
+12576,27/06/2024,Purab Khalsa,Houston,Store,28,Credit Card
+12579,12/10/2024,Suhana Doshi,Dallas,Online,,Apple Pay
+12582,21/02/2024,Kiara Vasa,Boston,Online,,PayPal
+12584,18/03/2024,Ayesha Wable,Houston,Online,,Apple Pay
+12585,15/03/2024,Rohan Walia,San Diego,Store,2,Apple Pay
+12586,11/07/2024,Adah Rajagopal,NYC,Online,,PayPal
+12589,25/04/2024,Rohan Vala,Boston,Store,63,Cash
+12590,06/02/2024,Azad Khatri,Chicago,Store,76,Credit Card
+12591,07/01/2024,Indranil Kar,Atlanta,Online,,Credit Card
+12593,07/04/2024,Rhea Salvi,Miami,Online,,Credit Card
+12598,19/06/2024,Arnav Deo,Chicago,Online,,Apple Pay
+12599,19/01/2024,Alisha Chakrabarti,Houston,Online,,Credit Card
+12601,11/02/2024,Sara Bath,Phoenix,Online,,Credit Card
+12602,04/06/2024,Abram Bhalla,San Diego,Store,2,Credit Card
+12604,29/08/2024,Indranil Toor,Miami,Store,35,Cash
+12607,26/07/2024,Seher Dey,San Diego,Online,,Credit Card
+12609,22/05/2024,Neelofar Saraf,Boston,Online,,Apple Pay
+12610,12/04/2024,Khushi Rajagopal,NYC,Store,59,Credit Card
+12611,16/09/2024,Ivan Lata,Los Angeles,Online,,Debit Card
+12616,07/05/2024,Yuvaan Kade,San Diego,Online,,Debit Card
+12619,10/04/2024,Rati Tank,Miami,Online,,Debit Card
+12620,29/12/2024,Myra Sehgal,Columbus,Store,78,Debit Card
+12621,19/01/2024,Sana Sule,Boston,Store,63,Cash
+12626,11/09/2024,Hunar Lalla,NYC,Store,59,Debit Card
+12633,10/09/2024,Vanya Srinivasan,Chicago,Store,76,Apple Pay
+12635,01/08/2024,Reyansh Mall,NYC,Online,,PayPal
+12639,14/02/2024,Mohanlal Bhattacharyya,Los Angeles,Online,,Apple Pay
+12640,14/02/2024,Biju Dar,Chicago,Store,76,Cash
+12641,29/09/2024,Taimur Arora,Houston,Online,,Credit Card
+12642,10/12/2024,Shlok Kapadia,Seattle,Online,,PayPal
+12646,25/11/2024,Samar Sathe,Columbus,Online,,PayPal
+12647,14/11/2024,Vivaan Tella,Houston,Online,,PayPal
+12648,02/09/2024,Devansh Hari,Phoenix,Store,17,Cash
+12653,17/07/2024,Rati Dugar,San Diego,Online,,PayPal
+12654,11/12/2024,Tejas Borra,Columbus,Online,,Debit Card
+12655,11/09/2024,Ivan Varughese,San Diego,Online,,Debit Card
+12656,02/04/2024,Indranil Raj,Dallas,Store,29,Debit Card
+12657,21/09/2024,Rhea Kurian,Phoenix,Store,17,Apple Pay
+12658,03/07/2024,Nehmat Khare,NYC,Store,59,Cash
+12661,15/12/2024,Hansh Kurian,Phoenix,Store,17,Credit Card
+12664,18/10/2024,Rasha Sur,Dallas,Store,29,Cash
+12666,18/11/2024,Kismat Chand,Boston,Store,63,Apple Pay
+12667,30/04/2024,Saksham Garg,Chicago,Online,,Credit Card
+12668,18/12/2024,Mahika Ganesh,NYC,Online,,PayPal
+12671,11/07/2024,Kiara Bahl,Houston,Online,,Credit Card
+12673,23/02/2024,Jhanvi Rout,San Diego,Online,,Apple Pay
+12674,02/06/2024,Mannat Sharma,Houston,Online,,Debit Card
+12682,08/03/2024,Ritvik Sandhu,Chicago,Online,,Debit Card
+12686,19/11/2024,Amira Jain,Seattle,Store,10,Credit Card
+12687,27/06/2024,Renee Sabharwal,Phoenix,Store,17,PayPal
+12690,07/11/2024,Priyansh Raman,Phoenix,Store,17,PayPal
+12693,03/03/2024,Raghav D’Alia,Seattle,Online,,PayPal
+12696,18/07/2024,Aarav Gupta,Phoenix,Online,,Apple Pay
+12699,02/06/2024,Taimur Bala,Los Angeles,Online,,PayPal
+12702,05/10/2024,Aniruddh Seshadri,Columbus,Store,78,PayPal
+12704,20/11/2024,Tanya Thakur,Phoenix,Store,17,Credit Card
+12707,17/10/2024,Kashvi Sunder,Houston,Online,,Credit Card
+12708,15/08/2024,Adira Gokhale,San Diego,Online,,PayPal
+12714,03/02/2024,Seher Sami,Houston,Online,,Credit Card
+12716,01/01/2024,Sana Trivedi,Atlanta,Store,40,Debit Card
+12717,29/03/2024,Biju Chandra,Boston,Online,,Apple Pay
+12718,02/02/2024,Miraan Chacko,Chicago,Online,,Apple Pay
+12721,20/09/2024,Lavanya Gara,NYC,Online,,Credit Card
+12725,19/11/2024,Nishith Sandal,San Diego,Online,,PayPal
+12726,31/07/2024,Biju Shanker,Columbus,Online,,Apple Pay
+12728,01/12/2024,Shaan Doshi,Houston,Store,28,Cash
+12729,06/08/2024,Divyansh Bajwa,Dallas,Online,,Apple Pay
+12730,11/02/2024,Tanya Krishna,Seattle,Online,,PayPal
+12732,10/08/2024,Alia Gour,Seattle,Store,10,Credit Card
+12733,19/08/2024,Gatik Sodhi,Chicago,Store,76,Debit Card
+12735,16/05/2024,Alisha Bhagat,Columbus,Online,,Apple Pay
+12736,20/01/2024,Samiha Hegde,NYC,Online,,Credit Card
+12737,05/07/2024,Kashvi Khatri,Atlanta,Online,,Credit Card
+12738,14/02/2024,Ivana Tripathi,Los Angeles,Store,1,Debit Card
+12739,17/08/2024,Rhea Shankar,Chicago,Online,,Apple Pay
+12740,24/03/2024,Dhanush Toor,Boston,Online,,Credit Card
+12741,11/07/2024,Kaira Ratta,Los Angeles,Store,1,Debit Card
+12743,24/01/2024,Vedika Jain,Chicago,Online,,Credit Card
+12744,05/10/2024,Anahi Chandran,Phoenix,Store,17,PayPal
+12748,13/06/2024,Lakshay Bhatt,Houston,Online,,Apple Pay
+12751,29/03/2024,Kashvi Tata,Miami,Store,35,Apple Pay
+12752,29/07/2024,Bhamini Mann,Seattle,Online,,Credit Card
+12753,11/12/2024,Siya Dutta,Houston,Store,28,PayPal
+12754,12/03/2024,Nirvi Dube,Dallas,Store,29,Debit Card
+12755,26/08/2024,Jivin Sood,Los Angeles,Online,,Apple Pay
+12756,22/04/2024,Himmat Kashyap,Atlanta,Online,,Debit Card
+12758,22/07/2024,Samaira Suri,Houston,Store,28,Apple Pay
+12759,24/04/2024,Lagan Sridhar,Boston,Store,63,Apple Pay
+12760,15/06/2024,Priyansh Mander,Seattle,Store,10,Debit Card
+12761,23/02/2024,Nitya Soman,Boston,Online,,PayPal
+12763,29/01/2024,Urvi Dayal,Phoenix,Online,,Apple Pay
+12764,01/02/2024,Arnav Bava,Dallas,Online,,Debit Card
+12765,29/09/2024,Prisha Ganesh,NYC,Online,,Apple Pay
+12766,27/11/2024,Vedika Thakur,Chicago,Online,,Debit Card
+12768,29/10/2024,Taran Rajagopalan,Los Angeles,Online,,Debit Card
+12771,19/06/2024,Mannat Vaidya,Houston,Online,,Debit Card
+12774,16/10/2024,Shaan Dhar,Boston,Online,,Credit Card
+12777,13/03/2024,Hiran Agrawal,Columbus,Store,78,Credit Card
+12779,22/08/2024,Hrishita Reddy,Chicago,Store,76,Cash
+12781,10/03/2024,Eshani Thaman,Boston,Store,63,PayPal
+12782,11/01/2024,Mishti Bala,Columbus,Online,,Apple Pay
+12783,28/03/2024,Zeeshan Dhar,NYC,Online,,Credit Card
+12784,03/11/2024,Vaibhav Manda,San Diego,Online,,PayPal
+12785,26/10/2024,Mannat Bhavsar,Atlanta,Online,,Apple Pay
+12788,08/07/2024,Mamooty Dara,Columbus,Online,,Apple Pay
+12789,01/09/2024,Vidur Sanghvi,Columbus,Online,,Debit Card
+12792,18/11/2024,Kaira Bhakta,Seattle,Online,,Credit Card
+12793,19/12/2024,Samaira Kata,NYC,Online,,Credit Card
+12794,05/04/2024,Shayak Saxena,NYC,Store,59,Apple Pay
+12796,13/04/2024,Badal Rama,NYC,Online,,Debit Card
+12798,25/10/2024,Fateh Jha,Seattle,Store,10,Credit Card
+12801,02/08/2024,Kismat Chandran,Boston,Online,,Apple Pay
+12802,26/08/2024,Madhav Bhatti,Chicago,Store,76,Credit Card
+12804,05/12/2024,Rohan Gole,Miami,Online,,PayPal
+12805,09/08/2024,Rhea Bath,Phoenix,Online,,Credit Card
+12807,25/05/2024,Nishith Jha,Houston,Store,28,PayPal
+12808,06/12/2024,Farhan Rajagopalan,Columbus,Online,,PayPal
+12809,09/02/2024,Elakshi Chandran,Atlanta,Online,,Debit Card
+12810,15/07/2024,Amani Verma,Chicago,Online,,PayPal
+12811,09/03/2024,Aayush Setty,Atlanta,Online,,Apple Pay
+12813,15/05/2024,Umang Gola,Houston,Online,,Credit Card
+12814,14/09/2024,Chirag Boase,Columbus,Store,78,Credit Card
+12816,30/05/2024,Gatik Guha,Houston,Store,28,Apple Pay
+12818,03/07/2024,Pranay Roy,Seattle,Online,,Apple Pay
+12821,10/05/2024,Yasmin Goswami,Boston,Online,,Apple Pay
+12822,19/04/2024,Ojas Datta,Columbus,Online,,Credit Card
+12823,22/07/2024,Zaina Chokshi,Boston,Online,,Debit Card
+12824,22/07/2024,Jayan Bawa,Columbus,Online,,Credit Card
+12826,04/09/2024,Sumer Savant,Miami,Store,35,Debit Card
+12828,04/07/2024,Oorja Gupta,Dallas,Online,,Debit Card
+12829,28/01/2024,Darshit Srinivas,NYC,Online,,Debit Card
+12830,29/01/2024,Sana Srinivas,Boston,Online,,Debit Card
+12831,13/04/2024,Aarush Raja,Los Angeles,Online,,Credit Card
+12832,11/03/2024,Oorja Sur,Houston,Online,,Debit Card
+12835,19/11/2024,Anya Goyal,Miami,Online,,Debit Card
+12836,05/04/2024,Kimaya Tara,NYC,Store,59,Debit Card
+12837,05/02/2024,Mahika Tak,Los Angeles,Store,1,Apple Pay
+12838,20/02/2024,Raghav Master,Atlanta,Store,40,Credit Card
+12839,09/09/2024,Saira Baral,Miami,Online,,PayPal
+12841,16/12/2024,Riaan Mahal,Columbus,Store,78,Apple Pay
+12844,19/04/2024,Divyansh Thakkar,Atlanta,Online,,Apple Pay
+12845,07/10/2024,Nakul Choudhury,NYC,Store,59,Cash
+12846,31/08/2024,Jivin Varughese,Columbus,Online,,Credit Card
+12850,26/11/2024,Amira Chander,Chicago,Online,,Credit Card
+12856,29/09/2024,Akarsh Korpal,Miami,Online,,Credit Card
+12860,11/05/2024,Misha Venkatesh,Dallas,Store,29,Debit Card
+12863,30/09/2024,Khushi Baral,Boston,Store,63,Debit Card
+12864,13/02/2024,Umang Ghose,Chicago,Store,76,Credit Card
+12867,03/07/2024,Madhup Borde,Chicago,Online,,PayPal
+12870,07/10/2024,Mamooty Chana,Miami,Online,,Credit Card
+12871,17/11/2024,Rhea Sura,Chicago,Store,76,Debit Card
+12875,06/10/2024,Kimaya Iyengar,Atlanta,Online,,PayPal
+12880,20/04/2024,Anya Dass,Phoenix,Store,17,Cash
+12882,23/08/2024,Umang Dutt,Chicago,Online,,Credit Card
+12883,24/01/2024,Yashvi Lad,NYC,Online,,Debit Card
+12884,18/05/2024,Devansh Kaul,Boston,Online,,Credit Card
+12885,24/10/2024,Tejas Bal,San Diego,Online,,Apple Pay
+12887,21/12/2024,Shanaya Raju,Boston,Online,,PayPal
+12888,02/10/2024,Tushar Krish,Atlanta,Online,,Apple Pay
+12889,13/04/2024,Sara Hayre,Seattle,Store,10,Debit Card
+12890,05/03/2024,Kiaan Ratta,Atlanta,Store,40,Credit Card
+12891,02/04/2024,Madhav Kota,Dallas,Store,29,Cash
+12892,07/10/2024,Ritvik Bhatnagar,NYC,Online,,Apple Pay
+12894,05/10/2024,Khushi Bhasin,San Diego,Store,2,Debit Card
+12895,04/03/2024,Zain Sahni,Los Angeles,Store,1,Debit Card
+12900,19/06/2024,Shlok Mannan,Phoenix,Online,,Apple Pay
+12901,24/09/2024,Veer Kohli,Phoenix,Store,17,PayPal
+12902,16/05/2024,Pihu Kari,Dallas,Online,,Credit Card
+12904,07/04/2024,Umang Goswami,Houston,Online,,Credit Card
+12905,28/01/2024,Ela Singhal,NYC,Online,,Debit Card
+12906,26/10/2024,Nitya Saxena,Phoenix,Store,17,PayPal
+12908,05/01/2024,Misha Shan,Seattle,Store,10,Apple Pay
+12912,16/08/2024,Hiran Gola,Dallas,Online,,Debit Card
+12913,23/02/2024,Neelofar Goswami,NYC,Store,59,Cash
+12914,15/07/2024,Heer Varty,NYC,Online,,Apple Pay
+12917,20/01/2024,Kiara Chatterjee,Atlanta,Online,,Debit Card
+12921,01/07/2024,Inaaya  Karpe,NYC,Online,,Debit Card
+12924,09/10/2024,Heer Dara,Phoenix,Store,17,Debit Card
+12927,23/06/2024,Ahana  Borah,Atlanta,Online,,Credit Card
+12931,22/04/2024,Khushi Sant,Boston,Online,,Credit Card
+12932,19/01/2024,Eshani Anand,Boston,Online,,Debit Card
+12933,27/01/2024,Bhavin Dora,Atlanta,Store,40,PayPal
+12936,02/09/2024,Hiran Sundaram,Boston,Online,,Credit Card
+12937,22/08/2024,Uthkarsh Bahl,Seattle,Store,10,Credit Card
+12942,13/08/2024,Zain Sule,Seattle,Store,10,PayPal
+12945,14/05/2024,Sumer Lal,Dallas,Online,,Apple Pay
+12947,18/01/2024,Diya Sura,Phoenix,Store,17,Cash
+12948,16/12/2024,Raunak Buch,Miami,Store,35,Debit Card
+12949,14/08/2024,Rania Bhatnagar,Phoenix,Store,17,PayPal
+12954,18/10/2024,Inaaya  Sen,Chicago,Store,76,Cash
+12959,30/10/2024,Dharmajan Varkey,Los Angeles,Store,1,Cash
+12960,01/01/2024,Ivana Sagar,NYC,Online,,Apple Pay
+12964,22/04/2024,Aarna Yadav,Boston,Online,,PayPal
+12966,10/06/2024,Divij Dhingra,NYC,Store,59,Debit Card
+12967,30/12/2024,Kimaya Dua,NYC,Online,,PayPal
+12968,18/11/2024,Rania Aurora,Columbus,Online,,PayPal
+12971,05/03/2024,Taran Talwar,Atlanta,Online,,Debit Card
+12973,06/02/2024,Shlok Venkataraman,Dallas,Online,,PayPal
+12976,22/06/2024,Zain Kanda,Boston,Online,,Debit Card
+12978,08/09/2024,Umang Thaman,Columbus,Online,,Credit Card
+12979,16/08/2024,Lagan Jhaveri,Chicago,Store,76,Cash
+12980,03/03/2024,Saksham Toor,Houston,Online,,Apple Pay
+12982,30/08/2024,Advika Bal,Miami,Online,,Apple Pay
+12984,23/12/2024,Amani Jaggi,Columbus,Online,,Debit Card
+12985,22/12/2024,Kimaya Garg,Los Angeles,Online,,Credit Card
+12988,15/11/2024,Diya Bir,Atlanta,Store,40,Credit Card
+12989,16/01/2024,Nehmat Dugal,San Diego,Online,,Apple Pay
+12990,04/09/2024,Samiha Raval,Columbus,Online,,PayPal
+12991,16/03/2024,Rania Bal,Dallas,Online,,Credit Card
+12993,02/04/2024,Yashvi Khurana,Los Angeles,Online,,PayPal
+12994,02/01/2024,Vedika Ramachandran,NYC,Online,,Debit Card
+12995,29/03/2024,Bhamini Chatterjee,Houston,Online,,Debit Card
+12996,15/06/2024,Alisha Char,Seattle,Online,,Credit Card
+12997,22/04/2024,Myra Ramaswamy,Columbus,Store,78,Credit Card
+12998,22/12/2024,Yasmin Arya,Los Angeles,Online,,Debit Card
+12999,08/12/2024,Piya Wable,San Diego,Online,,PayPal
+13000,05/05/2024,Hansh Ray,Phoenix,Online,,Apple Pay
+13001,02/04/2024,Jayan Toor,Seattle,Online,,Apple Pay
+13005,22/07/2024,Shanaya Sani,Houston,Online,,Debit Card
+13007,01/11/2024,Zara Din,Los Angeles,Store,1,Debit Card
+13010,03/06/2024,Adira Kale,Columbus,Online,,PayPal
+13011,22/09/2024,Stuvan Kata,Dallas,Online,,Debit Card
+13012,21/07/2024,Jiya Rastogi,San Diego,Online,,Debit Card
+13013,17/07/2024,Madhav Ramakrishnan,Houston,Store,28,Cash
+13016,11/08/2024,Kaira Andra,Dallas,Store,29,Apple Pay
+13017,10/06/2024,Nehmat Bakshi,Chicago,Online,,Debit Card
+13018,22/07/2024,Yasmin Choudhary,Boston,Online,,Apple Pay
+13021,10/08/2024,Abram Mahajan,Boston,Online,,Credit Card
+13023,07/07/2024,Prerak Brahmbhatt,Los Angeles,Online,,Debit Card
+13026,18/12/2024,Dhanush Loke,Los Angeles,Online,,Apple Pay
+13027,13/02/2024,Rohan Vora,Phoenix,Online,,Apple Pay
+13029,12/02/2024,Shray Dewan,Chicago,Store,76,PayPal
+13030,15/06/2024,Vidur Dutta,Boston,Store,63,Cash
+13031,22/12/2024,Hunar Varty,Miami,Online,,PayPal
+13033,09/12/2024,Vaibhav Singhal,Miami,Online,,Debit Card
+13035,15/01/2024,Divyansh Varma,Chicago,Online,,Apple Pay
+13037,14/05/2024,Elakshi Sangha,Miami,Online,,Apple Pay
+13039,08/12/2024,Damini Hora,Atlanta,Store,40,Credit Card
+13041,18/10/2024,Himmat Warrior,Miami,Online,,PayPal
+13043,17/03/2024,Shaan Sunder,Miami,Online,,Apple Pay
+13045,26/02/2024,Divit Koshy,Dallas,Store,29,Debit Card
+13047,23/10/2024,Lagan Sarna,NYC,Online,,Debit Card
+13048,16/10/2024,Heer Dugal,Seattle,Online,,Debit Card
+13051,25/06/2024,Kashvi Sandhu,Phoenix,Online,,PayPal
+13054,11/12/2024,Divyansh Bumb,San Diego,Store,2,Cash
+13059,31/05/2024,Raghav Hari,Chicago,Online,,Apple Pay
+13060,16/03/2024,Jiya Chaudhary,San Diego,Online,,Debit Card
+13062,16/01/2024,Samarth Gera,Seattle,Online,,Apple Pay
+13063,14/05/2024,Samarth Dar,Chicago,Online,,Apple Pay
+13064,11/02/2024,Trisha Sodhi,Atlanta,Store,40,PayPal
+13066,04/11/2024,Gatik Chaudhary,NYC,Online,,Apple Pay
+13067,02/05/2024,Diya Buch,Atlanta,Online,,Credit Card
+13068,14/10/2024,Dhanuk Bava,NYC,Store,59,Debit Card
+13070,07/05/2024,Aarav Rastogi,Miami,Online,,Credit Card
+13071,16/04/2024,Keya Edwin,Atlanta,Store,40,Debit Card
+13072,12/04/2024,Rania Raman,Seattle,Store,10,Debit Card
+13074,23/10/2024,Samiha Sachar,Chicago,Online,,Apple Pay
+13080,01/11/2024,Mehul Hayre,San Diego,Online,,PayPal
+13085,06/08/2024,Suhana Raval,Atlanta,Online,,Apple Pay
+13086,09/10/2024,Ira Date,Columbus,Store,78,Debit Card
+13087,04/11/2024,Anahita Verma,NYC,Store,59,Apple Pay
+13088,02/04/2024,Charvi Ganesh,Miami,Online,,PayPal
+13089,28/09/2024,Mishti Gupta,Miami,Online,,Debit Card
+13090,20/07/2024,Ishaan Madan,Phoenix,Online,,Credit Card
+13091,13/03/2024,Madhav Kashyap,Columbus,Online,,Debit Card
+13092,09/08/2024,Ryan Tank,Seattle,Online,,Credit Card
+13093,06/04/2024,Advik Contractor,NYC,Store,59,Debit Card
+13095,13/08/2024,Kabir Sunder,Miami,Store,35,Apple Pay
+13096,24/05/2024,Nitara Contractor,Seattle,Online,,PayPal
+13097,08/12/2024,Lagan Hans,Seattle,Online,,Apple Pay
+13098,27/06/2024,Adira Bala,Chicago,Online,,PayPal
+13099,11/09/2024,Riaan Dutta,Boston,Online,,Apple Pay
+13100,07/07/2024,Tanya Goel,Houston,Online,,Apple Pay
+13102,06/09/2024,Madhup Bumb,Boston,Online,,Debit Card
+13104,05/01/2024,Nitya Saini,Phoenix,Store,17,Apple Pay
+13109,06/12/2024,Aarna Chakrabarti,Los Angeles,Store,1,Cash
+13111,13/08/2024,Siya Subramaniam,Los Angeles,Store,1,Apple Pay
+13113,25/05/2024,Tarini Manne,Phoenix,Online,,Credit Card
+13114,17/03/2024,Dharmajan Kapadia,Boston,Store,63,PayPal
+13119,03/07/2024,Shanaya Desai,Miami,Online,,PayPal
+13120,02/05/2024,Ishita Khosla,Dallas,Online,,Credit Card
+13121,24/07/2024,Navya Dora,NYC,Online,,PayPal
+13122,09/12/2024,Aarush Bains,San Diego,Store,2,PayPal
+13125,08/03/2024,Yashvi Banik,NYC,Online,,Credit Card
+13126,03/09/2024,Dhanush Vig,Atlanta,Online,,Debit Card
+13128,02/01/2024,Dhanush Dhingra,Los Angeles,Online,,Credit Card
+13129,21/03/2024,Kabir Golla,Dallas,Store,29,Cash
+13130,26/06/2024,Sumer Ramachandran,Chicago,Store,76,Debit Card
+13131,27/02/2024,Myra Chatterjee,Miami,Store,35,Apple Pay
+13134,12/01/2024,Kartik Sagar,Los Angeles,Online,,PayPal
+13136,27/03/2024,Seher Din,Dallas,Online,,Apple Pay
+13139,08/04/2024,Saanvi Sawhney,Miami,Online,,Credit Card
+13144,14/11/2024,Nakul Varghese,San Diego,Online,,Credit Card
+13145,02/03/2024,Amira Bora,Boston,Store,63,PayPal
+13148,27/11/2024,Yasmin Sood,Seattle,Store,10,Cash
+13149,22/08/2024,Indrajit Mall,Atlanta,Online,,PayPal
+13150,08/09/2024,Krish Dar,Phoenix,Online,,PayPal
+13152,30/12/2024,Hazel Dhar,Columbus,Online,,Credit Card
+13154,22/11/2024,Nayantara Majumdar,Miami,Store,35,Debit Card
+13155,06/09/2024,Shanaya Kapoor,Miami,Online,,Apple Pay
+13156,25/05/2024,Zara Varghese,San Diego,Online,,PayPal
+13157,22/02/2024,Inaaya  Dara,San Diego,Online,,Debit Card
+13158,19/11/2024,Stuvan Sangha,Miami,Online,,Credit Card
+13159,29/04/2024,Tara Gill,Houston,Online,,Debit Card
+13164,22/11/2024,Kavya Bajaj,Miami,Online,,Debit Card
+13165,24/10/2024,Yasmin Uppal,San Diego,Online,,Credit Card
+13166,03/08/2024,Vedika Yadav,Los Angeles,Online,,PayPal
+13169,26/08/2024,Zain Guha,San Diego,Online,,Apple Pay
+13178,30/11/2024,Vaibhav Bora,NYC,Store,59,Cash
+13179,27/06/2024,Sumer Thakkar,Los Angeles,Online,,PayPal
+13181,11/05/2024,Saanvi Yogi,San Diego,Online,,Debit Card
+13182,06/11/2024,Dhruv Divan,Dallas,Online,,Apple Pay
+13183,08/02/2024,Zoya Sami,Miami,Online,,Debit Card
+13184,16/07/2024,Mishti Manne,Dallas,Online,,PayPal
+13186,23/01/2024,Hridaan Shan,Houston,Store,28,PayPal
+13189,07/12/2024,Dharmajan Ratti,Seattle,Online,,Debit Card
+13194,22/11/2024,Shlok Bakshi,Boston,Store,63,Credit Card
+13195,06/07/2024,Urvi Ganesh,Los Angeles,Online,,Debit Card
+13196,19/07/2024,Pranay Gola,Miami,Store,35,PayPal
+13201,06/10/2024,Nayantara Hegde,Columbus,Online,,Credit Card
+13203,20/11/2024,Darshit Borra,NYC,Store,59,Cash
+13205,23/06/2024,Onkar Rajagopalan,Los Angeles,Online,,Credit Card
+13207,24/11/2024,Mehul Bhatti,Miami,Online,,PayPal
+13209,20/08/2024,Yuvraj  Garde,NYC,Online,,Debit Card
+13210,23/10/2024,Jayant Atwal,Chicago,Online,,Debit Card
+13215,09/08/2024,Jiya Chacko,Boston,Online,,Apple Pay
+13216,05/06/2024,Sahil Srinivasan,Los Angeles,Online,,PayPal
+13220,24/06/2024,Yuvraj  Deo,Phoenix,Online,,Debit Card
+13222,01/01/2024,Kashvi Sekhon,NYC,Online,,Apple Pay
+13223,10/03/2024,Jayesh Ratti,Houston,Store,28,Debit Card
+13224,07/06/2024,Samaira Mane,Chicago,Online,,Apple Pay
+13225,06/08/2024,Indrajit Rao,Houston,Store,28,PayPal
+13227,13/04/2024,Saanvi Sankar,Los Angeles,Online,,Apple Pay
+13228,17/09/2024,Nirvaan Rama,San Diego,Online,,PayPal
+13230,22/07/2024,Prerak Dora,Dallas,Online,,Credit Card
+13232,04/07/2024,Ishaan Sagar,Los Angeles,Store,1,Credit Card
+13233,27/10/2024,Trisha Kari,Phoenix,Online,,Credit Card
+13235,29/02/2024,Jivin Chakrabarti,NYC,Online,,Apple Pay
+13237,22/04/2024,Sumer Basu,Dallas,Store,29,Apple Pay
+13238,27/05/2024,Vardaniya Barad,Chicago,Store,76,Credit Card
+13239,20/10/2024,Vihaan Aurora,Columbus,Store,78,Credit Card
+13240,09/06/2024,Heer Subramaniam,San Diego,Online,,Apple Pay
+13248,09/11/2024,Anahi Balakrishnan,Chicago,Online,,PayPal
+13250,10/04/2024,Pihu Kalla,NYC,Online,,PayPal
+13251,01/06/2024,Tiya Mall,Columbus,Online,,Debit Card
+13254,25/07/2024,Kismat Kalita,Chicago,Store,76,PayPal
+13255,04/10/2024,Gatik Singh,Los Angeles,Store,1,PayPal
+13256,20/10/2024,Ela Chanda,NYC,Store,59,Apple Pay
+13257,16/12/2024,Manjari Dixit,Boston,Online,,Credit Card
+13258,03/04/2024,Kavya Luthra,Columbus,Online,,Credit Card
+13261,26/02/2024,Jivin Ben,Chicago,Online,,Apple Pay
+13263,02/01/2024,Aarav Loke,Miami,Store,35,Cash
+13265,06/04/2024,Nirvi Kadakia,Phoenix,Store,17,Cash
+13266,29/08/2024,Miraya Lad,Columbus,Online,,Apple Pay
+13267,30/04/2024,Divyansh Rastogi,Boston,Online,,Credit Card
+13270,06/01/2024,Aaryahi Kari,NYC,Online,,PayPal
+13272,06/07/2024,Aayush Sengupta,Phoenix,Online,,PayPal
+13273,05/01/2024,Darshit Agrawal,Miami,Store,35,Cash
+13276,06/12/2024,Tushar Sachdev,Atlanta,Store,40,Apple Pay
+13278,19/11/2024,Nishith Bir,Houston,Store,28,Cash
+13284,23/04/2024,Tejas Sastry,San Diego,Online,,Apple Pay
+13287,18/06/2024,Jayesh Chander,Chicago,Online,,Credit Card
+13288,14/10/2024,Yuvraj  Shroff,NYC,Store,59,Apple Pay
+13290,26/10/2024,Madhup Sagar,Boston,Online,,Credit Card
+13294,17/11/2024,Piya Amble,Phoenix,Store,17,Cash
+13295,14/02/2024,Sahil Deshmukh,NYC,Online,,Debit Card
+13298,25/02/2024,Ira Borra,Columbus,Online,,Credit Card
+13300,21/07/2024,Nirvi Sankaran,Boston,Online,,Credit Card
+13301,05/05/2024,Renee Ganesan,Seattle,Store,10,Credit Card
+13306,22/06/2024,Anahita De,NYC,Online,,Debit Card
+13310,10/06/2024,Tanya Sankaran,San Diego,Online,,Debit Card
+13315,23/05/2024,Fateh Tak,Columbus,Online,,Debit Card
+13318,01/07/2024,Badal Karan,Houston,Online,,PayPal
+13319,17/10/2024,Uthkarsh Tara,Chicago,Online,,Debit Card
+13321,30/05/2024,Manikya Kara,Miami,Online,,PayPal
+13323,29/02/2024,Jhanvi Char,Los Angeles,Online,,Apple Pay
+13324,23/07/2024,Dhruv Chakraborty,Los Angeles,Online,,Credit Card
+13325,01/04/2024,Nitya Bajwa,Dallas,Store,29,Cash
+13326,23/05/2024,Ranbir Singhal,NYC,Online,,PayPal
+13327,18/07/2024,Lakshit Mahajan,Houston,Online,,Credit Card
+13329,10/11/2024,Drishya Maharaj,Phoenix,Online,,Credit Card
+13330,01/10/2024,Rasha Saxena,Boston,Online,,Credit Card
+13331,23/05/2024,Mishti Dayal,Miami,Online,,PayPal
+13332,25/09/2024,Tanya Chowdhury,NYC,Store,59,Credit Card
+13335,21/09/2024,Hunar Sachdev,San Diego,Store,2,Cash
+13336,17/12/2024,Vihaan Hora,Atlanta,Store,40,PayPal
+13338,07/07/2024,Parinaaz Gandhi,Houston,Store,28,Cash
+13341,16/12/2024,Eshani Kade,NYC,Online,,Apple Pay
+13342,07/11/2024,Kismat Doshi,Boston,Online,,Apple Pay
+13343,18/09/2024,Eshani Karpe,Boston,Online,,PayPal
+13344,20/08/2024,Dishani Sharaf,Phoenix,Store,17,Cash
+13346,15/07/2024,Riya Kala,Los Angeles,Store,1,Apple Pay
+13348,03/09/2024,Shanaya Ramanathan,Seattle,Online,,PayPal
+13349,03/09/2024,Madhup Karpe,San Diego,Store,2,Debit Card
+13354,15/11/2024,Baiju Vig,Columbus,Store,78,Debit Card
+13356,05/08/2024,Tarini Dada,Atlanta,Online,,Credit Card
+13357,27/05/2024,Himmat Gaba,Seattle,Store,10,Cash
+13361,29/07/2024,Aarush Bahl,San Diego,Store,2,PayPal
+13368,25/11/2024,Diya Shanker,NYC,Online,,PayPal
+13372,20/11/2024,Shayak Karpe,Houston,Store,28,PayPal
+13373,09/02/2024,Onkar Toor,Los Angeles,Store,1,Apple Pay
+13374,14/12/2024,Shayak Mandal,Houston,Store,28,Credit Card
+13375,08/01/2024,Tanya Sabharwal,Columbus,Store,78,PayPal
+13376,20/02/2024,Samar Chandra,Boston,Online,,Debit Card
+13378,10/05/2024,Umang Varghese,Seattle,Online,,Credit Card
+13379,22/02/2024,Anaya Chaudhari,Seattle,Online,,PayPal
+13387,23/02/2024,Yasmin Bir,Los Angeles,Store,1,Cash
+13388,20/05/2024,Ehsaan Ghosh,San Diego,Store,2,PayPal
+13389,15/12/2024,Pihu Jaggi,San Diego,Store,2,Credit Card
+13390,26/08/2024,Lagan Date,Miami,Store,35,Cash
+13392,07/04/2024,Jayant Bose,Phoenix,Online,,Debit Card
+13394,06/10/2024,Jayan Mane,Atlanta,Store,40,Cash
+13397,11/11/2024,Faiyaz Yadav,Seattle,Store,10,PayPal
+13398,13/07/2024,Divij Bir,Dallas,Online,,Credit Card
+13402,26/06/2024,Miraya Iyer,Miami,Store,35,Cash
+13405,24/02/2024,Nishith Krish,Seattle,Online,,PayPal
+13406,04/05/2024,Divij Kamdar,Miami,Online,,PayPal
+13408,31/03/2024,Damini Bir,Columbus,Online,,Apple Pay
+13409,22/07/2024,Anvi Gole,Seattle,Online,,PayPal
+13410,31/01/2024,Purab Verma,Chicago,Store,76,PayPal
+13418,18/02/2024,Hrishita Chahal,Los Angeles,Online,,PayPal
+13419,02/09/2024,Anaya Samra,San Diego,Store,2,Credit Card
+13420,29/09/2024,Trisha Solanki,Los Angeles,Online,,Credit Card
+13422,28/11/2024,Sumer Contractor,Los Angeles,Store,1,PayPal
+13423,13/03/2024,Kismat Bandi,Columbus,Online,,Debit Card
+13424,08/11/2024,Ishita Wagle,Dallas,Online,,Apple Pay
+13425,14/12/2024,Lakshit Singhal,Seattle,Store,10,Debit Card
+13429,16/08/2024,Hrishita Dyal,Atlanta,Online,,Credit Card
+13430,14/05/2024,Seher Raja,Phoenix,Online,,PayPal
+13431,18/11/2024,Shayak Contractor,Phoenix,Online,,PayPal
+13433,03/04/2024,Advika Hora,NYC,Store,59,PayPal
+13439,02/10/2024,Hrishita Bajwa,San Diego,Online,,Apple Pay
+13440,19/11/2024,Nayantara Lala,San Diego,Online,,Credit Card
+13443,08/04/2024,Kismat Gupta,Seattle,Online,,Debit Card
+13447,25/02/2024,Kanav Jhaveri,Atlanta,Online,,Credit Card
+13449,03/03/2024,Priyansh Brar,NYC,Online,,PayPal
+13454,30/05/2024,Rohan Bawa,Dallas,Store,29,Credit Card
+13456,19/07/2024,Dharmajan Gera,Phoenix,Online,,Apple Pay
+13459,17/10/2024,Nirvi Dutta,Chicago,Online,,Credit Card
+13460,07/01/2024,Kartik Mani,Chicago,Store,76,Cash
+13461,09/02/2024,Dhanush Rajan,Houston,Store,28,Credit Card
+13462,10/02/2024,Siya Shroff,Seattle,Online,,Debit Card
+13463,09/03/2024,Jayan Gandhi,San Diego,Online,,PayPal
+13466,13/02/2024,Hrishita Master,San Diego,Online,,Credit Card
+13467,18/01/2024,Shamik Kumar,Columbus,Store,78,Debit Card
+13468,02/04/2024,Aniruddh Rastogi,Miami,Store,35,Credit Card
+13469,18/08/2024,Yasmin Solanki,Atlanta,Online,,Apple Pay
+13470,25/08/2024,Sahil Kuruvilla,Miami,Store,35,Apple Pay
+13471,25/11/2024,Taran Som,Chicago,Online,,Apple Pay
+13472,17/04/2024,Purab Sane,NYC,Store,59,Apple Pay
+13473,17/01/2024,Pihu Sengupta,Miami,Store,35,Cash
+13474,26/03/2024,Neysa Magar,San Diego,Online,,Apple Pay
+13476,02/07/2024,Lakshit Sengupta,Columbus,Online,,Credit Card
+13478,26/01/2024,Heer Bala,Houston,Online,,Debit Card
+13480,25/11/2024,Dishani Dhillon,Atlanta,Online,,PayPal
+13481,27/10/2024,Dhruv Magar,Miami,Store,35,Debit Card
+13482,02/09/2024,Indrans Khurana,Dallas,Store,29,Credit Card
+13487,12/01/2024,Mannat Ram,Miami,Online,,Credit Card
+13488,02/11/2024,Pari Batta,Los Angeles,Online,,PayPal
+13489,28/06/2024,Suhana Loke,Miami,Store,35,Credit Card
+13490,09/03/2024,Reyansh Barad,Atlanta,Store,40,Debit Card
+13491,20/09/2024,Nirvaan Bawa,Los Angeles,Store,1,Cash
+13493,11/06/2024,Aarush Chakrabarti,Houston,Online,,PayPal
+13494,05/12/2024,Tejas Sha,Boston,Store,63,Cash
+13496,03/01/2024,Fateh Karan,Dallas,Store,29,PayPal
+13498,18/11/2024,Tara Sabharwal,Chicago,Store,76,Cash
+13503,16/08/2024,Ritvik Rana,NYC,Online,,Apple Pay
+13504,10/01/2024,Anaya Khatri,Houston,Online,,Credit Card
+13506,24/05/2024,Krish Deo,Phoenix,Online,,PayPal
+13508,19/10/2024,Kashvi Vasa,Columbus,Store,78,Cash
+13509,09/06/2024,Zoya Loyal,Dallas,Online,,Credit Card
+13510,23/07/2024,Rania Dube,Atlanta,Store,40,PayPal
+13511,14/04/2024,Vardaniya Tripathi,Los Angeles,Store,1,Credit Card
+13512,05/12/2024,Yashvi Choudhury,Columbus,Online,,Apple Pay
+13515,06/04/2024,Stuvan Sathe,Dallas,Online,,Apple Pay
+13516,04/06/2024,Miraya Varma,Dallas,Store,29,PayPal
+13518,25/01/2024,Seher Chopra,Boston,Online,,Debit Card
+13520,15/01/2024,Ranbir Upadhyay,Seattle,Online,,Debit Card
+13528,07/05/2024,Bhamini Dugar,Dallas,Online,,Debit Card
+13530,04/02/2024,Taimur Bhandari,Columbus,Online,,PayPal
+13532,04/05/2024,Vedika Borah,Seattle,Online,,PayPal
+13533,18/01/2024,Adira Dubey,Houston,Online,,Credit Card
+13536,03/02/2024,Yasmin Butala,San Diego,Online,,PayPal
+13538,18/06/2024,Vihaan Datta,Chicago,Online,,PayPal
+13539,23/09/2024,Biju Bobal,Columbus,Online,,Apple Pay
+13541,10/12/2024,Raunak Suri,Columbus,Online,,Credit Card
+13542,28/07/2024,Vaibhav Sama,Seattle,Online,,Debit Card
+13543,05/11/2024,Siya Sathe,Columbus,Online,,Debit Card
+13544,06/09/2024,Bhamini Rana,Chicago,Store,76,Credit Card
+13546,16/08/2024,Sana Borra,Houston,Online,,Apple Pay
+13553,13/04/2024,Indrajit Garde,Phoenix,Store,17,Cash
+13554,01/03/2024,Stuvan Kara,Seattle,Online,,PayPal
+13557,16/01/2024,Anahita Bala,Atlanta,Online,,PayPal
+13558,14/07/2024,Amani Shukla,Houston,Online,,Credit Card
+13561,04/01/2024,Ahana  Choudhury,Los Angeles,Online,,Credit Card
+13564,24/03/2024,Adira Dayal,NYC,Store,59,Credit Card
+13567,21/03/2024,Hiran Soman,Phoenix,Store,17,Credit Card
+13569,19/12/2024,Advika Dara,Dallas,Online,,PayPal
+13570,14/12/2024,Vedika Hans,NYC,Online,,Debit Card
+13572,24/09/2024,Fateh Shah,Los Angeles,Store,1,Debit Card
+13574,26/09/2024,Advika Dave,San Diego,Online,,Debit Card
+13576,12/12/2024,Renee Lad,Miami,Store,35,Apple Pay
+13577,28/08/2024,Arnav Lad,Miami,Online,,Debit Card
+13586,25/06/2024,Ritvik Kale,Chicago,Online,,PayPal
+13588,22/02/2024,Badal Malhotra,Boston,Store,63,Apple Pay
+13590,09/08/2024,Lakshit Sethi,Miami,Online,,Apple Pay
+13594,15/11/2024,Abram Roy,Atlanta,Online,,Credit Card
+13595,10/04/2024,Kartik Solanki,San Diego,Online,,Credit Card
+13603,01/03/2024,Hridaan Rout,Houston,Online,,PayPal
+13604,15/06/2024,Bhavin Som,Columbus,Online,,Apple Pay
+13606,17/07/2024,Yasmin Contractor,NYC,Online,,Apple Pay
+13609,29/07/2024,Aarush Buch,Seattle,Online,,Apple Pay
+13614,21/02/2024,Hunar Bahl,Miami,Online,,Credit Card
+13620,06/05/2024,Dhanush Handa,Chicago,Online,,PayPal
+13623,31/05/2024,Samaira Sethi,NYC,Online,,Credit Card
+13624,11/07/2024,Taran Deo,Chicago,Online,,Apple Pay
+13627,25/09/2024,Piya Rajagopalan,Atlanta,Store,40,PayPal
+13628,06/10/2024,Kartik Biswas,Phoenix,Store,17,Apple Pay
+13630,06/08/2024,Saira Gopal,NYC,Store,59,Cash
+13631,07/08/2024,Mohanlal Dada,Atlanta,Store,40,Apple Pay
+13634,13/07/2024,Divyansh Sheth,Los Angeles,Online,,Apple Pay
+13635,31/12/2024,Onkar Sarraf,Dallas,Online,,Apple Pay
+13636,29/11/2024,Anya Jayaraman,NYC,Store,59,Debit Card
+13637,11/04/2024,Kabir Borra,Atlanta,Online,,Apple Pay
+13639,24/11/2024,Tiya Jayaraman,Boston,Store,63,Apple Pay
+13644,16/04/2024,Manjari Ben,Boston,Online,,Debit Card
+13645,06/12/2024,Azad Sunder,Los Angeles,Store,1,Cash
+13648,19/06/2024,Mannat Chad,Houston,Online,,Credit Card
+13649,20/12/2024,Badal Chaudhari,Dallas,Online,,Credit Card
+13650,25/07/2024,Jayant Sane,Chicago,Store,76,Cash
+13655,27/10/2024,Aniruddh Sridhar,NYC,Store,59,PayPal
+13658,27/05/2024,Jayan Chakraborty,Dallas,Store,29,Cash
+13660,21/12/2024,Pari Loyal,Dallas,Online,,Apple Pay
+13661,24/02/2024,Ritvik Sarin,San Diego,Store,2,Apple Pay
+13663,18/05/2024,Aaryahi Lala,Seattle,Store,10,PayPal
+13664,07/09/2024,Anika Walia,Los Angeles,Online,,PayPal
+13666,18/07/2024,Mehul Chana,NYC,Online,,PayPal
+13668,24/11/2024,Kartik Dhar,Atlanta,Online,,PayPal
+13669,14/04/2024,Navya Kapur,Atlanta,Store,40,Cash
+13673,17/01/2024,Trisha Golla,Chicago,Store,76,Debit Card
+13677,27/04/2024,Farhan Kala,Dallas,Online,,Credit Card
+13679,09/12/2024,Anahita Arya,Atlanta,Store,40,PayPal
+13680,18/02/2024,Kimaya Brar,Chicago,Store,76,Apple Pay
+13682,16/11/2024,Armaan Agrawal,Phoenix,Online,,PayPal
+13684,27/06/2024,Urvi Hayre,Atlanta,Store,40,Debit Card
+13685,15/12/2024,Ivan Krishnamurthy,Dallas,Store,29,PayPal
+13686,29/03/2024,Faiyaz Borah,San Diego,Online,,Debit Card
+13687,23/05/2024,Kaira Wadhwa,Seattle,Online,,PayPal
+13690,30/12/2024,Taimur Dash,Atlanta,Online,,Credit Card
+13691,09/05/2024,Kanav Acharya,Seattle,Online,,Apple Pay
+13692,24/09/2024,Keya Salvi,Atlanta,Store,40,PayPal
+13693,22/02/2024,Shlok Karpe,Phoenix,Online,,Apple Pay
+13694,07/01/2024,Purab Suri,Seattle,Online,,PayPal
+13695,16/05/2024,Ryan Dutt,Houston,Online,,Apple Pay
+13696,15/05/2024,Piya Shanker,San Diego,Online,,PayPal
+13697,25/10/2024,Jiya Sharma,Los Angeles,Store,1,Credit Card
+13698,25/02/2024,Indrans Deep,Seattle,Online,,Apple Pay
+13700,29/07/2024,Rasha Handa,Los Angeles,Store,1,Debit Card
+13701,06/01/2024,Saanvi Bala,Dallas,Online,,PayPal
+13702,20/08/2024,Aarush Chakraborty,San Diego,Online,,PayPal
+13703,29/10/2024,Romil Sunder,Chicago,Online,,PayPal
+13705,29/05/2024,Navya Issac,NYC,Online,,Apple Pay
+13706,29/10/2024,Keya Yadav,Phoenix,Online,,PayPal
+13707,23/05/2024,Indrajit Varma,Phoenix,Store,17,Credit Card
+13713,29/08/2024,Chirag Datta,Miami,Store,35,Credit Card
+13717,14/10/2024,Anaya Sangha,Atlanta,Online,,Apple Pay
+13718,15/03/2024,Zeeshan Mandal,Phoenix,Online,,PayPal
+13719,10/11/2024,Kaira Bhagat,Houston,Online,,Debit Card
+13721,20/05/2024,Eshani Ghose,Columbus,Online,,PayPal
+13724,18/02/2024,Sumer Mann,San Diego,Store,2,Apple Pay
+13725,17/10/2024,Kaira Subramaniam,Boston,Online,,Apple Pay
+13728,15/09/2024,Ivana Thakkar,Chicago,Online,,Credit Card
+13730,30/05/2024,Arhaan Saxena,San Diego,Online,,Apple Pay
+13735,30/07/2024,Jayesh Ramachandran,Columbus,Online,,Apple Pay
+13736,04/12/2024,Keya Saha,Phoenix,Online,,Debit Card
+13737,07/05/2024,Arhaan Sinha,San Diego,Online,,Debit Card
+13738,20/09/2024,Pranay Balan,Seattle,Online,,PayPal
+13740,08/10/2024,Madhav Kara,San Diego,Online,,PayPal
+13744,21/08/2024,Jiya Kala,Los Angeles,Online,,Apple Pay
+13745,26/07/2024,Kashvi Chaudry,Phoenix,Store,17,PayPal
+13747,21/04/2024,Aarna Bera,Columbus,Store,78,Debit Card
+13750,24/10/2024,Miraan Soman,Columbus,Online,,Debit Card
+13752,08/02/2024,Gokul Maharaj,Los Angeles,Online,,Credit Card
+13754,25/03/2024,Madhav Malhotra,New York City,Store,59,PayPal
+13755,22/02/2024,Navya Sha,New York City,Store,59,Credit Card
+13756,09/10/2024,Madhup Ray,San Diego,Online,,Apple Pay
+13757,26/04/2024,Umang Sachdeva,Columbus,Online,,PayPal
+13759,11/05/2024,Zeeshan Chander,San Diego,Store,2,Cash
+13760,07/01/2024,Nayantara Tata,Columbus,Store,78,Apple Pay
+13761,09/11/2024,Dhruv Sura,Miami,Online,,Debit Card
+13762,15/11/2024,Shray Khare,San Diego,Online,,Credit Card
+13763,24/06/2024,Nishith Basu,Columbus,Online,,PayPal
+13764,21/01/2024,Kabir Sarma,Dallas,Online,,PayPal
+13766,03/07/2024,Gokul Hayer,San Diego,Online,,Credit Card
+13767,11/10/2024,Amani Sachar,Columbus,Online,,Credit Card
+13768,15/04/2024,Samarth Koshy,Seattle,Store,10,Cash
+13770,19/04/2024,Nitya Rattan,Dallas,Online,,Debit Card
+13772,17/11/2024,Anay Vasa,Seattle,Online,,Apple Pay
+13774,20/02/2024,Tarini Bakshi,San Diego,Online,,Apple Pay
+13775,26/05/2024,Rhea Ratta,Phoenix,Store,17,Credit Card
+13777,26/01/2024,Seher Bhardwaj,Columbus,Store,78,Debit Card
+13778,03/11/2024,Advik Ramanathan,Dallas,Online,,PayPal
+13779,26/04/2024,Emir Dass,Seattle,Online,,Debit Card
+13780,10/01/2024,Sara Keer,Columbus,Online,,Apple Pay
+13781,24/07/2024,Inaaya  Doshi,Phoenix,Online,,Credit Card
+13782,11/10/2024,Rohan Gulati,San Diego,Online,,Debit Card
+13785,03/12/2024,Faiyaz Dasgupta,Houston,Online,,Apple Pay
+13787,15/10/2024,Arnav Viswanathan,Houston,Store,28,Cash
+13788,23/10/2024,Nirvi Samra,Chicago,Store,76,Debit Card
+13789,22/02/2024,Kiara Shankar,New York City,Store,59,PayPal
+13791,18/12/2024,Shray Kuruvilla,San Diego,Online,,Debit Card
+13793,21/08/2024,Manjari Lata,Columbus,Online,,PayPal
+13794,13/08/2024,Anya Ramachandran,Miami,Online,,Debit Card
+13798,01/09/2024,Umang Bora,Atlanta,Store,40,Apple Pay
+13801,10/10/2024,Misha Goyal,Columbus,Online,,Debit Card
+13803,18/07/2024,Yakshit Dey,Houston,Online,,Credit Card
+13804,08/09/2024,Fateh Chana,Columbus,Online,,Apple Pay
+13807,20/10/2024,Aarna Sama,New York City,Store,59,Credit Card
+13809,02/08/2024,Veer Dara,Boston,Store,63,Cash
+13811,20/04/2024,Uthkarsh Solanki,Miami,Store,35,Apple Pay
+13813,15/04/2024,Amira Savant,Los Angeles,Store,1,Debit Card
+13814,10/05/2024,Samaira Barad,Los Angeles,Store,1,Apple Pay
+13816,07/09/2024,Rasha Golla,Dallas,Online,,Debit Card
+13818,08/08/2024,Tejas Dalal,New York City,Store,59,PayPal
+13820,29/08/2024,Manjari Rastogi,Phoenix,Online,,Apple Pay
+13821,21/07/2024,Umang Gupta,New York City,Store,59,Credit Card
+13822,18/07/2024,Sahil Bera,Los Angeles,Online,,PayPal
+13823,18/10/2024,Darshit Gera,Los Angeles,Store,1,Credit Card
+13824,13/03/2024,Sara Raval,Phoenix,Online,,Apple Pay
+13825,30/11/2024,Ivana Baral,San Diego,Online,,Debit Card
+13827,26/03/2024,Vivaan Setty,Los Angeles,Online,,Credit Card
+13828,10/10/2024,Divij Loyal,Chicago,Online,,Apple Pay
+13831,16/09/2024,Faiyaz Apte,Dallas,Online,,Credit Card
+13836,20/12/2024,Aaryahi Bal,Houston,Store,28,Apple Pay
+13838,17/01/2024,Myra Bawa,Atlanta,Online,,Debit Card
+13839,29/05/2024,Dhanush Mand,Chicago,Online,,Debit Card
+13841,18/10/2024,Yakshit Raman,Atlanta,Online,,Apple Pay
+13843,04/09/2024,Purab Sarraf,New York City,Store,59,PayPal
+13844,11/07/2024,Kanav Luthra,Boston,Store,63,Debit Card
+13848,15/04/2024,Azad Khurana,Chicago,Store,76,Debit Card
+13852,21/03/2024,Vivaan Kala,Houston,Online,,Credit Card
+13857,15/10/2024,Vidur Suri,Columbus,Online,,Debit Card
+13858,13/03/2024,Anay Comar,Dallas,Online,,Debit Card
+13862,29/07/2024,Badal Sachdeva,Columbus,Store,78,Credit Card
+13867,19/10/2024,Heer Sathe,San Diego,Store,2,Apple Pay
+13868,20/01/2024,Fateh Bahl,Los Angeles,Online,,PayPal
+13871,11/04/2024,Aarna Kunda,Columbus,Online,,PayPal
+13872,01/02/2024,Khushi Seth,Miami,Online,,Debit Card
+13873,03/06/2024,Nakul Singh,Miami,Online,,Debit Card
+13874,09/12/2024,Azad Sathe,Boston,Online,,Credit Card
+13876,16/11/2024,Abram Khurana,Los Angeles,Online,,Debit Card
+13877,25/03/2024,Tanya Mander,Dallas,Store,29,Debit Card
+13878,18/11/2024,Misha Bava,Houston,Online,,Apple Pay
+13879,02/10/2024,Rasha Dixit,Phoenix,Store,17,Cash
+13881,30/08/2024,Kabir Deep,Phoenix,Store,17,PayPal
+13882,11/10/2024,Keya Tandon,San Diego,Online,,Debit Card
+13888,05/05/2024,Pihu Wason,San Diego,Store,2,Credit Card
+13891,14/09/2024,Aaina Maharaj,Boston,Online,,Debit Card
+13895,02/03/2024,Badal Rao,Houston,Online,,Credit Card
+13896,26/02/2024,Nitara Randhawa,Seattle,Online,,PayPal
+13898,19/08/2024,Mehul Roy,Seattle,Store,10,Apple Pay
+13900,23/01/2024,Rania Jhaveri,San Diego,Online,,PayPal
+13902,08/08/2024,Tanya Taneja,San Diego,Online,,Apple Pay
+13908,22/11/2024,Tanya Barad,Columbus,Store,78,PayPal
+13913,14/11/2024,Jayant Joshi,Phoenix,Online,,Debit Card
+13915,31/08/2024,Samar Edwin,Miami,Store,35,Debit Card
+13916,16/07/2024,Romil Saha,San Diego,Online,,Apple Pay
+13918,12/09/2024,Zain Kota,Boston,Online,,Debit Card
+13919,23/07/2024,Mohanlal Jayaraman,Seattle,Online,,Apple Pay
+13921,27/02/2024,Badal Desai,Phoenix,Online,,PayPal
+13923,12/09/2024,Khushi Iyer,New York City,Store,59,Debit Card
+13925,12/08/2024,Veer Hari,Boston,Store,63,Debit Card
+13926,08/09/2024,Jivika Saxena,Seattle,Online,,Credit Card
+13929,29/06/2024,Rhea Balay,Houston,Online,,Apple Pay
+13930,09/10/2024,Uthkarsh Madan,Miami,Store,35,Credit Card
+13932,01/04/2024,Divit Hora,Houston,Online,,Debit Card
+13933,01/05/2024,Madhav Rama,Phoenix,Online,,Credit Card
+13934,19/12/2024,Hansh Balakrishnan,Miami,Store,35,Credit Card
+13938,18/04/2024,Samaira Ramakrishnan,Chicago,Store,76,Cash
+13939,27/10/2024,Hunar Sachdeva,Miami,Online,,Debit Card
+13941,01/09/2024,Urvi Upadhyay,New York City,Store,59,PayPal
+13944,17/10/2024,Nakul Zacharia,Chicago,Online,,PayPal
+13945,31/12/2024,Tushar Dua,Atlanta,Store,40,PayPal
+13946,14/01/2024,Mannat Iyer,Houston,Online,,Credit Card
+13947,07/04/2024,Mehul Toor,Phoenix,Online,,Debit Card
+13948,12/10/2024,Ranbir Ben,Seattle,Online,,Apple Pay
+13949,25/08/2024,Alia Salvi,Columbus,Online,,Apple Pay
+13957,13/05/2024,Vaibhav Bava,Miami,Online,,PayPal
+13960,15/01/2024,Jhanvi Bal,Miami,Store,35,Credit Card
+13961,12/12/2024,Amani Rastogi,Seattle,Store,10,Cash
+13962,21/08/2024,Ryan Lanka,Atlanta,Online,,Credit Card
+13963,29/12/2024,Drishya Chana,Boston,Online,,Apple Pay
+13965,28/11/2024,Navya Taneja,Chicago,Online,,PayPal
+13967,16/04/2024,Bhavin Ganesan,New York City,Store,59,Credit Card
+13970,04/07/2024,Mishti Manne,Dallas,Online,,Debit Card
+13971,15/04/2024,Umang Roy,Boston,Store,63,Cash
+13972,17/01/2024,Uthkarsh Viswanathan,Boston,Store,63,PayPal
+13973,09/08/2024,Biju Dugar,Miami,Store,35,Credit Card
+13974,10/11/2024,Krish Ram,Phoenix,Store,17,Debit Card
+13976,14/01/2024,Piya Magar,Miami,Online,,Credit Card
+13978,21/06/2024,Riaan Yohannan,Atlanta,Online,,Apple Pay
+13979,02/08/2024,Prerak Sawhney,Seattle,Online,,Credit Card
+13980,05/04/2024,Abram Lata,Phoenix,Store,17,PayPal
+13983,27/01/2024,Aayush Tak,Miami,Online,,Debit Card
+13985,22/03/2024,Aaina Sagar,Columbus,Store,78,Debit Card
+13986,18/06/2024,Kashvi Tiwari,Phoenix,Online,,Credit Card
+13987,09/10/2024,Adira Bansal,Chicago,Store,76,Cash
+13988,17/01/2024,Neelofar Dhawan,Phoenix,Store,17,Debit Card
+13989,21/10/2024,Nirvaan Master,Los Angeles,Store,1,Cash
+13990,27/07/2024,Umang Chahal,Phoenix,Store,17,Debit Card
+13991,05/01/2024,Kimaya Gera,Los Angeles,Online,,Credit Card
+13992,28/05/2024,Rati Banerjee,Phoenix,Online,,Apple Pay
+13993,11/10/2024,Dhanush Tara,Chicago,Store,76,Credit Card
+13994,27/10/2024,Nehmat Kannan,Boston,Online,,Debit Card
+13995,19/01/2024,Anahi Choudhry,San Diego,Store,2,Debit Card
+13996,04/08/2024,Hiran Kala,Boston,Online,,Credit Card
+14001,23/04/2024,Jayant Mallick,Phoenix,Store,17,Apple Pay
+14002,22/05/2024,Madhav Barad,Atlanta,Online,,Apple Pay
+14004,23/07/2024,Kiaan Gala,Chicago,Store,76,Cash
+14005,27/02/2024,Kartik Bhandari,New York City,Store,59,Apple Pay
+14007,17/11/2024,Dhanuk Saxena,Miami,Online,,PayPal
+14008,28/04/2024,Damini Barman,Houston,Online,,Debit Card
+14012,23/06/2024,Yasmin Chahal,Atlanta,Online,,Debit Card
+14016,19/01/2024,Eva Bhandari,Los Angeles,Store,1,Apple Pay
+14017,10/09/2024,Jivin Sangha,Chicago,Store,76,Credit Card
+14018,11/02/2024,Alia Rau,New York City,Store,59,Debit Card
+14019,28/12/2024,Siya Sangha,Chicago,Online,,Credit Card
+14022,04/05/2024,Azad Anand,Boston,Online,,Apple Pay
+14025,21/06/2024,Ishita Chowdhury,Chicago,Online,,Credit Card
+14026,05/04/2024,Vardaniya Kale,Columbus,Online,,Apple Pay
+14034,04/03/2024,Veer Rout,Houston,Store,28,Credit Card
+14035,10/07/2024,Jayan Shenoy,Dallas,Online,,Apple Pay
+14036,06/06/2024,Vedika Ganguly,Columbus,Store,78,Debit Card
+14039,30/09/2024,Prerak Shere,Boston,Online,,PayPal
+14040,30/08/2024,Indranil Ramesh,Los Angeles,Online,,Apple Pay
+14043,14/06/2024,Elakshi Mann,Miami,Store,35,Credit Card
+14044,15/09/2024,Fateh Gola,Miami,Online,,Apple Pay
+14045,20/09/2024,Nishith Ram,Miami,Online,,Apple Pay
+14048,20/11/2024,Neelofar Borde,Los Angeles,Online,,PayPal
+14049,13/02/2024,Myra Divan,Seattle,Store,10,Cash
+14053,26/10/2024,Kavya Goel,Atlanta,Store,40,Debit Card
+14057,03/04/2024,Trisha Bansal,San Diego,Online,,Debit Card
+14059,31/12/2024,Kashvi Bedi,Chicago,Online,,PayPal
+14063,19/05/2024,Reyansh Aurora,Dallas,Online,,PayPal
+14064,22/07/2024,Adah Gopal,Chicago,Online,,Credit Card
+14065,02/04/2024,Dharmajan Kakar,Columbus,Online,,Credit Card
+14067,17/04/2024,Saksham Srivastava,Boston,Online,,Credit Card
+14069,18/04/2024,Ryan Sha,Houston,Store,28,PayPal
+14071,05/08/2024,Saksham Datta,San Diego,Store,2,Debit Card
+14073,06/11/2024,Shray Gaba,San Diego,Online,,Debit Card
+14074,30/11/2024,Chirag Kothari,Columbus,Store,78,Cash
+14075,11/01/2024,Jayesh Ratti,Houston,Store,28,Debit Card
+14078,08/10/2024,Pihu Balan,Boston,Store,63,Debit Card
+14080,27/09/2024,Rasha Ram,Columbus,Online,,Apple Pay
+14084,22/12/2024,Heer Johal,Seattle,Online,,Apple Pay
+14085,01/07/2024,Gokul Karnik,Chicago,Online,,PayPal
+14087,14/01/2024,Ira Lad,Seattle,Online,,Debit Card
+14089,25/05/2024,Kismat Ramesh,Miami,Store,35,Credit Card
+14094,13/07/2024,Samarth Sura,Houston,Online,,Debit Card
+14099,01/09/2024,Krish Sinha,Houston,Store,28,Credit Card
+14100,25/08/2024,Trisha Goswami,Boston,Store,63,Cash
+14101,08/11/2024,Yasmin Badami,Boston,Online,,PayPal
+14102,21/05/2024,Vihaan Bhatti,Los Angeles,Store,1,PayPal
+14105,03/12/2024,Himmat Sandhu,San Diego,Store,2,Apple Pay
+14109,29/03/2024,Vardaniya Vora,Los Angeles,Online,,Credit Card
+14111,08/11/2024,Eshani Ganguly,Boston,Online,,Debit Card
+14112,15/04/2024,Chirag Master,Boston,Online,,Debit Card
+14114,05/06/2024,Mehul Sarraf,Dallas,Online,,PayPal
+14118,03/05/2024,Nitya Bobal,Columbus,Store,78,Credit Card
+14119,19/07/2024,Nakul Kade,Columbus,Online,,PayPal
+14125,08/09/2024,Anaya Char,Phoenix,Online,,Apple Pay
+14126,12/06/2024,Suhana Tank,Dallas,Store,29,Apple Pay
+14127,24/10/2024,Indranil Bhardwaj,Seattle,Online,,Debit Card
+14129,28/09/2024,Shlok Kamdar,Los Angeles,Online,,Debit Card
+14130,12/04/2024,Arnav Agate,Boston,Online,,PayPal
+14132,22/12/2024,Shayak Mahajan,New York City,Online,,Credit Card
+14133,30/04/2024,Lavanya Loke,Phoenix,Online,,Apple Pay
+14137,12/10/2024,Baiju Ben,Los Angeles,Store,1,Credit Card
+14140,29/07/2024,Arhaan Char,Atlanta,Online,,Apple Pay
+14142,19/08/2024,Samiha Mandal,Houston,Online,,PayPal
+14145,15/06/2024,Nayantara Kohli,Atlanta,Online,,Apple Pay
+14149,23/10/2024,Shray Chakrabarti,San Diego,Online,,Credit Card
+14150,21/08/2024,Samiha Gupta,Boston,Online,,PayPal
+14151,16/06/2024,Jhanvi Sami,New York City,Online,,Apple Pay
+14152,17/09/2024,Dishani Lad,Los Angeles,Store,1,Credit Card
+14154,26/03/2024,Anika Bumb,Atlanta,Online,,Credit Card
+14155,06/08/2024,Kiara Balay,Miami,Online,,Apple Pay
+14156,15/12/2024,Anya Ranganathan,Columbus,Store,78,Cash
+14158,28/08/2024,Aaina Shenoy,Columbus,Online,,Debit Card
+14161,05/01/2024,Reyansh Agrawal,Columbus,Online,,Apple Pay
+14162,14/04/2024,Aniruddh Batra,Dallas,Online,,Debit Card
+14164,01/05/2024,Raghav Bhat,Chicago,Store,76,Cash
+14165,17/11/2024,Samaira Hegde,Columbus,Store,78,Debit Card
+14166,21/01/2024,Ehsaan Date,New York City,Online,,Credit Card
+14168,09/07/2024,Charvi Dua,Atlanta,Online,,Debit Card
+14170,07/05/2024,Zoya Ranganathan,Atlanta,Online,,PayPal
+14172,25/05/2024,Jayesh Sachdeva,Los Angeles,Store,1,Debit Card
+14176,22/09/2024,Saira Contractor,Phoenix,Store,17,Debit Card
+14178,02/06/2024,Aaina Deshmukh,Miami,Online,,Debit Card
+14184,28/05/2024,Yakshit Gola,Seattle,Store,10,PayPal
+14185,08/06/2024,Kashvi Thakkar,Houston,Store,28,Credit Card
+14190,06/11/2024,Dhanush Edwin,Dallas,Online,,Credit Card
+14191,28/08/2024,Elakshi Kashyap,Columbus,Store,78,PayPal
+14193,10/08/2024,Madhup Mannan,Dallas,Online,,Debit Card
+14197,11/07/2024,Tanya Master,Miami,Online,,Apple Pay
+14200,03/08/2024,Neysa Sachdeva,Atlanta,Online,,Debit Card
+14202,27/03/2024,Kashvi Garde,New York City,Online,,Debit Card
+14204,27/10/2024,Keya D’Alia,Dallas,Online,,Apple Pay
+14206,25/03/2024,Prisha Bassi,Boston,Online,,Apple Pay
+14207,04/01/2024,Darshit Chaudhry,Houston,Online,,Credit Card
+14208,04/12/2024,Faiyaz Thaman,Dallas,Store,29,Credit Card
+14209,19/08/2024,Vedika Mani,Dallas,Online,,Credit Card
+14210,18/06/2024,Amani Hegde,Boston,Online,,PayPal
+14211,15/02/2024,Miraan Gupta,Phoenix,Online,,Apple Pay
+14212,14/06/2024,Tiya Hans,Atlanta,Store,40,Apple Pay
+14216,19/12/2024,Samiha Aurora,New York City,Online,,Debit Card
+14218,21/08/2024,Samarth Wali,Chicago,Store,76,PayPal
+14221,18/10/2024,Anay Ramachandran,Atlanta,Store,40,Credit Card
+14223,15/06/2024,Oorja Virk,Columbus,Store,78,Debit Card
+14224,27/02/2024,Kiaan Ben,San Diego,Online,,Debit Card
+14229,02/08/2024,Kanav Vohra,Houston,Store,28,Credit Card
+14231,13/09/2024,Sana Shenoy,Seattle,Online,,Credit Card
+14232,31/08/2024,Bhamini Tata,Atlanta,Store,40,PayPal
+14233,06/05/2024,Shlok Gandhi,Boston,Store,63,PayPal
+14236,17/09/2024,Shayak Rana,New York City,Online,,Debit Card
+14237,21/02/2024,Darshit Gupta,Chicago,Online,,PayPal
+14239,25/10/2024,Indranil Kalla,Phoenix,Online,,Debit Card
+14243,25/02/2024,Dhanuk D’Alia,Columbus,Online,,Credit Card
+14246,23/08/2024,Alia Wable,Chicago,Store,76,Credit Card
+14247,05/04/2024,Yakshit Biswas,New York City,Store,59,Debit Card
+14251,21/01/2024,Ryan Bedi,Dallas,Online,,Debit Card
+14252,27/09/2024,Inaaya  Mani,Chicago,Store,76,PayPal
+14253,04/01/2024,Piya Ganesan,Phoenix,Online,,Debit Card
+14254,19/02/2024,Romil Saxena,Chicago,Online,,PayPal
+14256,13/12/2024,Seher Brar,Columbus,Online,,Debit Card
+14257,03/06/2024,Inaaya  Seth,San Diego,Store,2,Credit Card
+14259,04/06/2024,Purab Raju,Boston,Store,63,Credit Card
+14260,24/11/2024,Lavanya Chandran,Atlanta,Online,,Credit Card
+14261,24/08/2024,Madhav Sahni,Miami,Online,,Debit Card
+14262,13/10/2024,Anvi Madan,Columbus,Online,,Apple Pay
+14264,07/02/2024,Madhup Kunda,Los Angeles,Online,,Apple Pay
+14265,30/03/2024,Ayesha Bhasin,Columbus,Online,,Credit Card
+14268,27/07/2024,Aarna Borra,Chicago,Online,,Credit Card
+14270,29/08/2024,Zaina Bath,Dallas,Online,,PayPal
+14273,27/06/2024,Zaina Ben,Boston,Online,,Apple Pay
+14274,18/11/2024,Nakul Jani,San Diego,Online,,Apple Pay
+14275,06/06/2024,Miraya Kara,Columbus,Online,,Credit Card
+14276,28/10/2024,Nishith Thaker,Los Angeles,Store,1,Credit Card
+14278,17/10/2024,Amani Deol,Los Angeles,Store,1,PayPal
+14281,24/05/2024,Khushi Batta,San Diego,Store,2,PayPal
+14282,29/01/2024,Ayesha Reddy,San Diego,Online,,Apple Pay
+14283,29/07/2024,Zain Baria,New York City,Store,59,Apple Pay
+14284,28/11/2024,Kartik Garg,Seattle,Online,,Debit Card
+14285,02/10/2024,Ehsaan Babu,Los Angeles,Store,1,Apple Pay
+14288,04/08/2024,Advika Bora,Columbus,Online,,Debit Card
+14292,24/06/2024,Lakshay Lata,New York City,Online,,Credit Card
+14294,25/08/2024,Yuvaan Kumer,Columbus,Store,78,Credit Card
+14298,21/12/2024,Tiya Dutta,Los Angeles,Store,1,Credit Card
+14300,04/05/2024,Amani Andra,Dallas,Store,29,Cash
+14301,11/11/2024,Ela Koshy,Boston,Online,,PayPal
+14305,09/12/2024,Dishani Das,Miami,Online,,Apple Pay
+14307,24/07/2024,Misha Kota,Boston,Store,63,Debit Card
+14308,07/01/2024,Sana Dua,Seattle,Store,10,Apple Pay
+14309,12/09/2024,Trisha Mani,Atlanta,Store,40,PayPal
+14310,10/01/2024,Uthkarsh Shetty,Dallas,Online,,PayPal
+14312,07/06/2024,Shayak Vora,Columbus,Online,,Credit Card
+14316,13/04/2024,Lagan Chahal,Boston,Online,,Credit Card
+14318,25/11/2024,Shanaya Jaggi,Houston,Online,,Credit Card
+14319,09/08/2024,Rania Sachar,Boston,Online,,PayPal
+14324,19/04/2024,Kismat Rao,Dallas,Store,29,PayPal
+14326,06/04/2024,Zaina Sengupta,Columbus,Online,,Credit Card
+14327,19/07/2024,Pranay Ravel,Miami,Online,,Debit Card
+14330,15/05/2024,Elakshi Kulkarni,Dallas,Online,,Credit Card
+14332,08/06/2024,Prerak Koshy,Houston,Online,,PayPal
+14335,09/04/2024,Rasha Samra,Chicago,Online,,Apple Pay
+14336,05/03/2024,Darshit Contractor,Phoenix,Online,,Apple Pay
+14339,20/02/2024,Mahika Banerjee,Boston,Store,63,Credit Card
+14343,30/07/2024,Mehul Bali,Atlanta,Store,40,Credit Card
+14344,28/04/2024,Adah Bath,Dallas,Online,,PayPal
+14347,08/01/2024,Himmat Choudhary,Dallas,Online,,PayPal
+14348,19/12/2024,Samiha Kar,New York City,Store,59,Cash
+14349,30/05/2024,Divij Doctor,Los Angeles,Online,,Debit Card
+14350,12/09/2024,Pari Thaker,Phoenix,Online,,Credit Card
+14351,14/10/2024,Indrajit Buch,Miami,Online,,PayPal
+14352,26/10/2024,Vanya Vohra,Seattle,Store,10,Credit Card
+14354,15/06/2024,Mishti Sangha,Columbus,Store,78,Cash
+14355,04/09/2024,Anay Sandhu,Atlanta,Online,,Debit Card
+14358,28/08/2024,Shlok Rau,Houston,Online,,Debit Card
+14359,07/07/2024,Oorja Khare,Los Angeles,Store,1,Cash
+14361,19/05/2024,Kimaya Agate,Seattle,Online,,Apple Pay
+14363,16/08/2024,Vanya Magar,Los Angeles,Online,,Debit Card
+14364,11/04/2024,Elakshi Mann,Miami,Online,,PayPal
+14365,04/12/2024,Jayesh Lall,Houston,Store,28,Credit Card
+14369,31/01/2024,Urvi Chada,Boston,Store,63,Apple Pay
+14372,01/11/2024,Siya Dhillon,San Diego,Online,,Debit Card
+14374,07/12/2024,Onkar Bhasin,Columbus,Store,78,Apple Pay
+14375,14/07/2024,Dhanush Cheema,Phoenix,Store,17,Debit Card
+14380,22/10/2024,Diya Jha,Atlanta,Store,40,Debit Card
+14381,31/08/2024,Neelofar Goyal,Chicago,Store,76,Apple Pay
+14382,20/08/2024,Ehsaan Gokhale,Atlanta,Online,,Apple Pay
+14383,13/01/2024,Damini Rout,Chicago,Store,76,Debit Card
+14384,06/12/2024,Neelofar Warrior,Houston,Store,28,Debit Card
+14385,24/05/2024,Azad Sawhney,Boston,Online,,Apple Pay
+14387,08/06/2024,Riaan Vala,Houston,Store,28,Apple Pay
+14388,21/11/2024,Gatik Banerjee,Chicago,Online,,PayPal
+14389,11/11/2024,Nirvaan Bhardwaj,Atlanta,Online,,PayPal
+14393,06/12/2024,Zoya Joshi,Phoenix,Online,,Credit Card
+14394,16/03/2024,Jivin Chanda,Chicago,Online,,Apple Pay
+14396,12/08/2024,Hansh Rajagopal,Boston,Store,63,Credit Card
+14397,29/04/2024,Nirvaan Arora,Seattle,Store,10,Cash
+14398,26/12/2024,Oorja Varma,Miami,Store,35,Debit Card
+14399,26/04/2024,Abram Rout,Dallas,Store,29,Apple Pay
+14401,24/04/2024,Madhav Mand,Houston,Online,,Credit Card
+14406,13/03/2024,Nitya Dora,Los Angeles,Online,,Credit Card
+14407,31/01/2024,Pari Sangha,New York City,Online,,Apple Pay
+14409,08/03/2024,Hazel Bawa,New York City,Online,,Apple Pay
+14412,25/10/2024,Kiara Saraf,San Diego,Online,,PayPal
+14413,25/09/2024,Taran Chaudhary,Miami,Online,,Debit Card
+14414,05/12/2024,Aniruddh Varghese,Boston,Online,,Credit Card
+14415,20/05/2024,Biju Edwin,Atlanta,Store,40,Credit Card
+14416,11/06/2024,Jhanvi Solanki,Miami,Online,,PayPal
+14421,18/02/2024,Ivan Vig,Phoenix,Online,,Credit Card
+14422,06/10/2024,Vardaniya Hegde,Columbus,Online,,Credit Card
+14424,13/01/2024,Divit Swaminathan,Miami,Online,,PayPal
+14425,15/10/2024,Urvi Babu,Atlanta,Store,40,Cash
+14427,08/09/2024,Abram Aggarwal,Houston,Online,,PayPal
+14428,08/12/2024,Tejas Bora,Los Angeles,Online,,Credit Card
+14432,19/01/2024,Tejas Amble,Dallas,Online,,Apple Pay
+14437,01/05/2024,Anvi Reddy,Houston,Store,28,Apple Pay
+14439,18/06/2024,Alisha Bail,Boston,Online,,Credit Card
+14440,29/07/2024,Samaira Gokhale,Dallas,Online,,Debit Card
+14441,05/10/2024,Ivan Mane,Seattle,Online,,Debit Card
+14442,10/03/2024,Adira Dutta,New York City,Store,59,Cash
+14443,13/03/2024,Raghav Wali,Atlanta,Online,,Apple Pay
+14446,19/05/2024,Anay Sharaf,Atlanta,Online,,Debit Card
+14448,28/01/2024,Akarsh Sastry,Boston,Online,,Debit Card
+14449,26/11/2024,Himmat Rout,Houston,Online,,Apple Pay
+14450,16/01/2024,Miraya Amble,San Diego,Online,,Credit Card
+14452,12/12/2024,Vihaan Choudhry,Phoenix,Online,,Debit Card
+14453,19/07/2024,Riaan Dutt,Seattle,Store,10,Debit Card
+14454,06/04/2024,Zaina Bora,Dallas,Online,,Debit Card
+14457,17/08/2024,Pihu Karpe,Miami,Online,,Debit Card
+14459,22/05/2024,Aayush Sur,San Diego,Store,2,Cash
+14461,01/04/2024,Ehsaan Bhattacharyya,New York City,Online,,Debit Card
+14462,05/06/2024,Stuvan Dutt,San Diego,Online,,PayPal
+14463,17/06/2024,Jivin Sani,Phoenix,Store,17,Cash
+14464,27/07/2024,Oorja Hegde,Miami,Online,,PayPal
+14465,01/03/2024,Yuvaan Sarraf,Dallas,Online,,Debit Card
+14467,20/04/2024,Saira Dubey,Los Angeles,Online,,PayPal
+14468,22/01/2024,Indranil Guha,Houston,Online,,Debit Card
+14469,29/12/2024,Dhanush Yogi,Columbus,Online,,Credit Card
+14470,03/05/2024,Kaira Dass,San Diego,Online,,Credit Card
+14473,07/12/2024,Elakshi Sama,San Diego,Online,,PayPal
+14474,02/10/2024,Oorja Kunda,Chicago,Online,,Apple Pay
+14476,24/06/2024,Keya Kalla,San Diego,Online,,PayPal
+14477,01/09/2024,Anaya Chahal,New York City,Store,59,Cash
+14480,18/10/2024,Tara Kala,Miami,Online,,Apple Pay
+14481,04/04/2024,Mehul Roy,Seattle,Online,,Apple Pay
+14482,05/06/2024,Shamik Vyas,Seattle,Online,,Apple Pay
+14483,29/06/2024,Kiaan Venkataraman,San Diego,Online,,PayPal
+14484,02/11/2024,Adah Gokhale,Los Angeles,Store,1,Debit Card
+14485,21/12/2024,Shalv Bhattacharyya,Atlanta,Online,,Debit Card
+14488,08/02/2024,Himmat Zachariah,Chicago,Online,,Apple Pay
+14489,03/03/2024,Bhamini Sane,Los Angeles,Online,,Debit Card
+14493,25/04/2024,Mannat Sodhi,Chicago,Store,76,Apple Pay
+14494,25/02/2024,Hunar Deo,Chicago,Store,76,Cash
+14496,11/12/2024,Vivaan Sheth,Boston,Online,,PayPal
+14500,18/08/2024,Nirvaan Lad,Seattle,Store,10,Debit Card
+14501,25/11/2024,Himmat Bhagat,Dallas,Store,29,PayPal
+14502,16/06/2024,Damini Acharya,Boston,Online,,Credit Card
+14503,04/03/2024,Kimaya Ganguly,Seattle,Online,,PayPal
+14504,15/12/2024,Fateh Brahmbhatt,Seattle,Online,,PayPal
+14507,23/04/2024,Nirvaan Bhattacharyya,Seattle,Store,10,Apple Pay
+14509,19/06/2024,Aarush Kalla,Phoenix,Store,17,Apple Pay
+14512,03/09/2024,Vaibhav Gokhale,Houston,Online,,Credit Card
+14516,03/06/2024,Himmat Mannan,Phoenix,Online,,PayPal
+14518,09/08/2024,Samar Ghosh,New York City,Store,59,Credit Card
+14521,31/07/2024,Yuvaan Din,Seattle,Store,10,Debit Card
+14522,07/05/2024,Kiaan Virk,San Diego,Online,,PayPal
+14524,15/02/2024,Vaibhav Ratta,Dallas,Online,,Apple Pay
+14527,21/01/2024,Aarna Doshi,Los Angeles,Online,,PayPal
+14528,22/02/2024,Jayan Dayal,Chicago,Store,76,Debit Card
+14532,14/04/2024,Ritvik Sandhu,Chicago,Store,76,PayPal
+14535,27/09/2024,Trisha Srivastava,Seattle,Online,,PayPal
+14536,12/07/2024,Biju Gupta,Atlanta,Store,40,Cash
+14539,10/12/2024,Dhruv Kata,Phoenix,Store,17,Credit Card
+14541,19/06/2024,Alisha Doctor,San Diego,Store,2,Apple Pay
+14542,09/12/2024,Keya Walia,Houston,Store,28,Credit Card
+14543,12/01/2024,Yashvi Brahmbhatt,New York City,Online,,Debit Card
+14544,15/08/2024,Nirvaan Talwar,New York City,Store,59,PayPal
+14545,26/01/2024,Aaryahi Lata,San Diego,Online,,Apple Pay
+14547,21/05/2024,Aarush Mandal,Dallas,Online,,Apple Pay
+14548,11/07/2024,Arnav Buch,Columbus,Online,,Debit Card
+14549,31/10/2024,Dhanuk Bhardwaj,Atlanta,Online,,Debit Card
+14550,17/04/2024,Myra Randhawa,Miami,Store,35,Debit Card
+14553,27/11/2024,Eshani Mann,Phoenix,Store,17,Credit Card
+14560,05/08/2024,Alisha Walla,Chicago,Online,,Apple Pay
+14562,10/09/2024,Myra Dalal,Columbus,Store,78,Debit Card
+14563,13/05/2024,Shayak Bandi,Columbus,Store,78,Credit Card
+14568,28/08/2024,Jayant Yohannan,Atlanta,Store,40,Credit Card
+14569,09/08/2024,Gatik Jayaraman,Houston,Store,28,Apple Pay
+14570,14/05/2024,Charvi Lala,Chicago,Online,,PayPal
+14572,04/01/2024,Ojas Uppal,Chicago,Online,,Debit Card
+14573,18/06/2024,Jivika Raja,Seattle,Online,,Apple Pay
+14574,26/05/2024,Ehsaan Das,Seattle,Online,,PayPal
+14576,10/02/2024,Nirvi Bhasin,Phoenix,Store,17,Debit Card
+14579,02/09/2024,Seher Shetty,Boston,Online,,Debit Card
+14581,20/08/2024,Aniruddh Bhavsar,Phoenix,Online,,PayPal
+14582,17/05/2024,Ranbir Sehgal,Miami,Online,,PayPal
+14583,13/04/2024,Myra Gopal,Dallas,Online,,Debit Card
+14585,25/11/2024,Alia Brahmbhatt,Phoenix,Online,,Debit Card
+14587,08/08/2024,Saanvi Dugar,New York City,Online,,Debit Card
+14588,02/03/2024,Mamooty Kaul,San Diego,Online,,Credit Card
+14591,26/01/2024,Yuvraj  Roy,Chicago,Online,,Debit Card
+14592,02/03/2024,Faiyaz Tiwari,Columbus,Store,78,PayPal
+14594,16/01/2024,Tarini Bandi,San Diego,Online,,PayPal
+14596,12/09/2024,Damini Rau,San Diego,Store,2,Cash
+14598,08/02/2024,Saira Cherian,Los Angeles,Online,,Credit Card
+14600,24/01/2024,Dhanuk Yadav,Houston,Online,,PayPal
+14606,19/01/2024,Jivika Agrawal,Dallas,Online,,Debit Card
+14607,16/09/2024,Ritvik Venkatesh,Columbus,Store,78,Credit Card
+14608,06/09/2024,Rania Bhavsar,San Diego,Store,2,Credit Card
+14609,16/02/2024,Advika Thaman,Chicago,Online,,Credit Card
+14612,07/05/2024,Hansh Tak,New York City,Online,,Debit Card
+14614,05/11/2024,Renee Ratta,Los Angeles,Online,,Debit Card
+14615,12/09/2024,Anvi Keer,Chicago,Store,76,Apple Pay
+14616,12/05/2024,Riaan Loyal,Houston,Online,,Debit Card
+14617,18/07/2024,Anay Bala,Boston,Store,63,Apple Pay
+14618,10/12/2024,Ishita Keer,Columbus,Store,78,Debit Card
+14620,20/01/2024,Veer D’Alia,Los Angeles,Online,,Credit Card
+14621,04/01/2024,Onkar Borah,San Diego,Online,,Debit Card
+14622,04/04/2024,Nayantara Mammen,Houston,Store,28,Cash
+14624,19/01/2024,Sana Ram,San Diego,Store,2,Credit Card
+14625,05/08/2024,Arhaan Dasgupta,Phoenix,Online,,PayPal
+14627,05/07/2024,Dhruv Joshi,Seattle,Online,,PayPal
+14628,07/01/2024,Uthkarsh Bail,Boston,Online,,Credit Card
+14631,22/08/2024,Manikya Sibal,San Diego,Online,,Apple Pay
+14632,13/07/2024,Lakshay Malhotra,Miami,Online,,Credit Card
+14635,12/06/2024,Saksham Chad,Boston,Online,,Apple Pay
+14637,28/01/2024,Oorja Bora,Miami,Online,,PayPal
+14638,10/06/2024,Advika Tiwari,Boston,Store,63,Debit Card
+14640,14/04/2024,Jayant Agate,Chicago,Online,,Apple Pay
+14641,24/06/2024,Aradhya Kothari,Seattle,Online,,Credit Card
+14645,03/09/2024,Uthkarsh Bhardwaj,Atlanta,Store,40,PayPal
+14646,12/06/2024,Aarna Karnik,Miami,Store,35,Apple Pay
+14649,22/05/2024,Ela Ghose,Seattle,Online,,Debit Card
+14651,15/11/2024,Riya Ben,Boston,Online,,Credit Card
+14652,04/05/2024,Faiyaz Mand,Houston,Online,,Credit Card
+14653,05/02/2024,Advika Brahmbhatt,New York City,Online,,Apple Pay
+14655,02/10/2024,Ishita Arya,Miami,Online,,Debit Card
+14656,02/03/2024,Ehsaan Khurana,New York City,Online,,Credit Card
+14657,29/09/2024,Ojas Bali,Dallas,Store,29,Credit Card
+14658,08/10/2024,Trisha Sodhi,Atlanta,Store,40,Cash
+14661,29/07/2024,Anahi Bhagat,Atlanta,Online,,Debit Card
+14662,09/12/2024,Tarini Behl,Chicago,Online,,Debit Card
+14669,26/09/2024,Tejas Bal,San Diego,Online,,PayPal
+14673,19/05/2024,Riya Sant,Dallas,Online,,Credit Card
+14674,22/06/2024,Seher Setty,Seattle,Online,,PayPal
+14676,03/07/2024,Nirvaan Karan,Dallas,Store,29,Credit Card
+14677,11/11/2024,Samarth Wagle,Dallas,Store,29,PayPal
+14678,23/12/2024,Divij Ramesh,Phoenix,Online,,Debit Card
+14679,16/04/2024,Alisha Manne,Atlanta,Store,40,Cash
+14680,01/06/2024,Indrajit Shukla,Dallas,Store,29,Apple Pay
+14682,22/01/2024,Aayush Dutt,Phoenix,Online,,Debit Card
+14684,07/12/2024,Zoya Sami,Miami,Online,,Apple Pay
+14685,18/10/2024,Prisha Sachar,Seattle,Online,,PayPal
+14687,27/06/2024,Yuvaan Ganguly,Seattle,Online,,Apple Pay
+14691,17/07/2024,Aradhya Bobal,Los Angeles,Online,,Debit Card
+14693,16/09/2024,Kiara Gara,Phoenix,Online,,Debit Card
+14694,13/03/2024,Lavanya Buch,Dallas,Online,,Credit Card
+14696,25/10/2024,Armaan Thakkar,Columbus,Online,,Credit Card
+14698,05/12/2024,Dhruv Guha,Seattle,Online,,Apple Pay
+14701,02/11/2024,Riaan Kumar,Chicago,Store,76,Debit Card
+14704,19/03/2024,Yasmin Samra,Dallas,Online,,Credit Card
+14705,12/06/2024,Jivika Babu,Columbus,Online,,Credit Card
+14706,02/07/2024,Mishti Sunder,Chicago,Online,,Debit Card
+14707,08/09/2024,Diya Chauhan,Boston,Online,,Credit Card
+14708,29/06/2024,Anvi Sarma,Houston,Store,28,PayPal
+14711,25/08/2024,Abram Basak,Houston,Online,,Debit Card
+14712,30/05/2024,Manjari Lall,Phoenix,Online,,PayPal
+14713,21/07/2024,Vedika Lalla,Houston,Store,28,Debit Card
+14714,04/03/2024,Madhav Ramesh,San Diego,Online,,PayPal
+14716,11/11/2024,Manjari Srivastava,Boston,Online,,Debit Card
+14717,16/10/2024,Alisha Rattan,New York City,Store,59,PayPal
+14718,06/10/2024,Saira Sengupta,Los Angeles,Store,1,Debit Card
+14719,17/12/2024,Samiha Ray,Chicago,Online,,Debit Card
+14721,20/09/2024,Jivin Grover,Atlanta,Online,,PayPal
+14722,20/04/2024,Vihaan Maharaj,San Diego,Online,,Credit Card
+14723,01/03/2024,Lakshit Das,Atlanta,Online,,Apple Pay
+14724,03/11/2024,Romil Sinha,New York City,Online,,Apple Pay
+14726,01/08/2024,Neelofar Jhaveri,Seattle,Store,10,Credit Card
+14727,22/08/2024,Riya Ray,Atlanta,Online,,Credit Card
+14730,15/02/2024,Nitya Bandi,New York City,Online,,Credit Card
+14732,19/04/2024,Advik Chakrabarti,Columbus,Store,78,Credit Card
+14733,24/06/2024,Vedika Chokshi,Dallas,Store,29,Credit Card
+14734,21/04/2024,Riaan Kapadia,Atlanta,Online,,Debit Card
+14739,04/09/2024,Saira Roy,Dallas,Store,29,Credit Card
+14741,12/12/2024,Vritika Iyer,Seattle,Online,,Debit Card
+14742,20/03/2024,Kabir Sundaram,Los Angeles,Online,,Debit Card
+14743,06/11/2024,Priyansh Venkatesh,Atlanta,Online,,Debit Card
+14744,28/09/2024,Veer Bassi,Chicago,Online,,Credit Card
+14745,16/12/2024,Charvi Chana,Phoenix,Online,,PayPal
+14746,23/01/2024,Ela Chad,Columbus,Store,78,PayPal
+14748,27/01/2024,Jayant Vala,Miami,Online,,PayPal
+14750,06/01/2024,Jiya Zacharia,Boston,Store,63,Cash
+14751,05/01/2024,Kiaan Aggarwal,Houston,Online,,Apple Pay
+14752,06/09/2024,Ira Batra,New York City,Online,,Apple Pay
+14753,06/02/2024,Lakshay Sahota,Los Angeles,Store,1,Debit Card
+14754,12/01/2024,Indrajit Solanki,Los Angeles,Store,1,Cash
+14755,07/03/2024,Tiya Shroff,Columbus,Online,,Debit Card
+14756,25/03/2024,Kismat Buch,Phoenix,Store,17,Credit Card
+14757,01/06/2024,Badal Rao,Houston,Online,,PayPal
+14759,13/05/2024,Anvi Sarna,Houston,Store,28,Apple Pay
+14760,05/03/2024,Hrishita Kadakia,Chicago,Store,76,Apple Pay
+14762,22/08/2024,Armaan Rana,Columbus,Online,,Debit Card
+14763,15/06/2024,Mahika Chaudhari,Miami,Store,35,PayPal
+14766,17/12/2024,Aaryahi Sagar,Houston,Online,,Debit Card
+14767,03/04/2024,Anya Ranganathan,Columbus,Online,,Credit Card
+14769,23/01/2024,Emir Kanda,Boston,Online,,Apple Pay
+14770,10/02/2024,Romil Raman,San Diego,Online,,Apple Pay
+14771,07/06/2024,Inaaya  Chandran,Houston,Online,,Debit Card
+14773,11/03/2024,Aarna Borde,Chicago,Online,,Credit Card
+14775,10/11/2024,Khushi Bawa,Phoenix,Online,,Credit Card
+14777,28/08/2024,Akarsh Mann,Atlanta,Store,40,PayPal
+14781,04/01/2024,Faiyaz Sarraf,Columbus,Store,78,Apple Pay
+14782,29/04/2024,Baiju Gola,Houston,Online,,Credit Card
+14783,08/12/2024,Zoya Bakshi,Boston,Online,,Credit Card
+14784,11/12/2024,Madhup Dhaliwal,San Diego,Store,2,PayPal
+14785,17/09/2024,Vedika Desai,Chicago,Store,76,Credit Card
+14786,08/01/2024,Lakshay Tara,San Diego,Online,,Apple Pay
+14787,22/05/2024,Divit Subramaniam,Atlanta,Online,,Debit Card
+14790,28/10/2024,Drishya Brar,Phoenix,Online,,Debit Card
+14791,23/02/2024,Kashvi Choudhury,New York City,Online,,Credit Card
+14792,13/04/2024,Ehsaan Bumb,Miami,Store,35,Credit Card
+14794,30/08/2024,Veer Babu,Chicago,Online,,Credit Card
+14799,04/03/2024,Hiran Halder,Seattle,Store,10,Cash
+14800,25/04/2024,Fateh Bakshi,San Diego,Online,,PayPal
+14802,11/02/2024,Tarini Shere,San Diego,Online,,PayPal
+14804,05/01/2024,Anay Divan,Chicago,Online,,Credit Card
+14805,03/08/2024,Riaan Mall,New York City,Store,59,Apple Pay
+14807,16/09/2024,Mahika Sabharwal,Houston,Store,28,PayPal
+14808,07/07/2024,Shlok Barman,Seattle,Online,,Apple Pay
+14812,27/12/2024,Amani Rajan,Boston,Online,,Credit Card
+14813,10/06/2024,Divyansh Din,San Diego,Online,,Apple Pay
+14815,11/01/2024,Kiaan Magar,Houston,Online,,Debit Card
+14821,04/11/2024,Tiya Banerjee,Columbus,Online,,Credit Card
+14823,23/08/2024,Azad Sarkar,Seattle,Store,10,PayPal
+14824,17/02/2024,Yashvi Grover,Seattle,Store,10,PayPal
+14827,06/06/2024,Mamooty Deshmukh,Houston,Store,28,Credit Card
+14828,19/10/2024,Nakul Setty,Seattle,Online,,Debit Card
+14829,19/11/2024,Onkar Guha,Miami,Store,35,Cash
+14830,02/01/2024,Urvi Kaul,Chicago,Online,,PayPal
+14834,15/09/2024,Zara Lad,Dallas,Store,29,Debit Card
+14835,08/04/2024,Aaryahi Hegde,Phoenix,Store,17,Debit Card
+14837,27/02/2024,Umang Sankar,Dallas,Online,,Debit Card
+14839,14/12/2024,Manikya Trivedi,Phoenix,Store,17,Apple Pay
+14841,18/02/2024,Yakshit Kurian,Chicago,Online,,Apple Pay
+14843,12/09/2024,Samiha Sarna,Seattle,Online,,Credit Card
+14845,04/10/2024,Arnav Gara,Columbus,Store,78,PayPal
+14846,21/04/2024,Riaan Deep,Columbus,Online,,Apple Pay
+14848,07/12/2024,Nirvi Walla,Houston,Store,28,Credit Card
+14849,18/09/2024,Samar Barad,San Diego,Online,,Debit Card
+14850,01/06/2024,Indranil Bath,Chicago,Store,76,Debit Card
+14853,29/08/2024,Darshit Chakrabarti,Miami,Online,,PayPal
+14855,04/01/2024,Aarush Trivedi,Miami,Store,35,PayPal
+14857,15/09/2024,Shayak Tara,Houston,Online,,Apple Pay
+14858,11/02/2024,Shlok Mander,Seattle,Online,,PayPal
+14860,11/07/2024,Ehsaan Dhillon,Phoenix,Online,,Apple Pay
+14863,21/02/2024,Tushar Dube,Dallas,Store,29,Cash
+14865,06/06/2024,Prisha Khurana,Columbus,Store,78,Credit Card
+14867,24/07/2024,Zeeshan Tailor,New York City,Store,59,Credit Card
+14868,23/01/2024,Lakshit Rajagopalan,Phoenix,Online,,Credit Card
+14870,22/11/2024,Suhana Ratti,Phoenix,Online,,Credit Card
+14872,04/04/2024,Ira Mane,Miami,Online,,Apple Pay
+14873,28/06/2024,Ranbir Kale,Houston,Store,28,Apple Pay
+14874,21/08/2024,Shalv Rege,Chicago,Store,76,Debit Card
+14876,18/05/2024,Shalv Tank,Seattle,Store,10,Credit Card
+14878,14/02/2024,Renee Bhat,Miami,Online,,PayPal
+14879,16/06/2024,Ishita Kaur,Houston,Online,,PayPal
+14882,31/10/2024,Anya Varughese,Seattle,Online,,PayPal
+14883,21/10/2024,Vihaan Jayaraman,Dallas,Online,,Apple Pay
+14884,13/08/2024,Nitara Vyas,Atlanta,Online,,Apple Pay
+14890,20/07/2024,Arhaan Sehgal,Atlanta,Store,40,Credit Card
+14892,30/09/2024,Vaibhav Lad,New York City,Store,59,Credit Card
+14893,17/02/2024,Priyansh Kar,San Diego,Online,,Credit Card
+14895,17/05/2024,Divij Lad,Dallas,Online,,PayPal
+14896,07/10/2024,Divij Kurian,Columbus,Online,,Debit Card
+14898,23/06/2024,Chirag Ram,Houston,Store,28,PayPal
+14899,25/01/2024,Vivaan Varma,Miami,Store,35,Debit Card
+14904,30/03/2024,Vihaan Barad,San Diego,Store,2,Cash
+14905,03/10/2024,Anvi Dhawan,Dallas,Store,29,Credit Card
+14906,28/11/2024,Drishya Bawa,Atlanta,Online,,Debit Card
+14911,31/01/2024,Dhruv Sagar,Chicago,Online,,Credit Card
+14914,13/09/2024,Ahana  Basu,San Diego,Store,2,Cash
+14915,01/05/2024,Hridaan Suresh,Columbus,Online,,Debit Card
+14916,01/02/2024,Pihu Saraf,New York City,Store,59,Credit Card
+14919,10/08/2024,Anahi Anne,Atlanta,Online,,PayPal
+14922,09/08/2024,Neysa Sathe,Atlanta,Store,40,Debit Card
+14925,12/09/2024,Ishita Lala,Houston,Online,,Credit Card
+14926,17/04/2024,Taran Ratta,Miami,Online,,Debit Card
+14927,26/04/2024,Suhana Jayaraman,San Diego,Store,2,Debit Card
+14930,27/09/2024,Sahil Dalal,Boston,Store,63,PayPal
+14932,12/10/2024,Arhaan Ghose,New York City,Online,,Apple Pay
+14935,25/11/2024,Sana Gour,Dallas,Store,29,Cash
+14937,28/12/2024,Urvi Rout,Columbus,Online,,PayPal
+14941,15/07/2024,Yakshit Cheema,Dallas,Online,,Credit Card
+14942,01/06/2024,Nitara Choudhry,Houston,Online,,Apple Pay
+14945,29/11/2024,Veer Bhakta,Seattle,Store,10,PayPal
+14946,28/05/2024,Inaaya  Sood,Atlanta,Online,,PayPal
+14947,02/03/2024,Dhruv Iyengar,Dallas,Online,,Apple Pay
+14949,28/10/2024,Yakshit Das,Miami,Store,35,Debit Card
+14951,18/08/2024,Tejas Bobal,Dallas,Store,29,Cash
+14952,26/05/2024,Neysa Kota,Chicago,Store,76,PayPal
+14954,24/10/2024,Lakshay Savant,Phoenix,Online,,Debit Card
+14955,29/12/2024,Vihaan Bir,Chicago,Online,,Apple Pay
+14956,17/01/2024,Vidur Din,Phoenix,Online,,Debit Card
+14957,04/11/2024,Aarna Jhaveri,Seattle,Online,,Credit Card
+14959,29/12/2024,Madhup Ganesan,Houston,Online,,Credit Card
+14961,22/10/2024,Shlok Rege,Seattle,Store,10,Debit Card
+14962,24/04/2024,Urvi Mammen,Phoenix,Online,,Credit Card
+14963,04/11/2024,Pihu Krishnamurthy,Boston,Store,63,Cash
+14965,05/09/2024,Uthkarsh Soman,Dallas,Online,,Credit Card
+14967,27/10/2024,Pari Anand,Columbus,Online,,Debit Card
+14971,20/02/2024,Kiaan Sur,Boston,Store,63,Credit Card
+14972,21/06/2024,Rania Sura,Miami,Store,35,Apple Pay
+14973,09/01/2024,Manikya Mann,Miami,Store,35,Credit Card
+14975,24/10/2024,Lakshay Bandi,Dallas,Online,,Debit Card
+14977,30/07/2024,Anahita Dugal,Seattle,Store,10,PayPal
+14980,07/09/2024,Oorja Borde,Boston,Store,63,Debit Card
+14981,09/08/2024,Hunar Borra,Dallas,Online,,Credit Card
+14982,23/03/2024,Ishita Subramaniam,San Diego,Store,2,Credit Card
+14983,08/03/2024,Saksham Sur,Houston,Store,28,Credit Card
+14989,19/05/2024,Fateh Apte,Chicago,Online,,Debit Card
+14990,11/01/2024,Alisha Lalla,Boston,Store,63,PayPal
+14992,06/09/2024,Alisha Malhotra,Atlanta,Online,,Credit Card
+14996,25/06/2024,Nishith Kulkarni,Columbus,Online,,Debit Card
+14997,22/12/2024,Aaina Chander,Phoenix,Online,,Credit Card
+14999,08/07/2024,Divyansh Malhotra,New York City,Store,59,Cash
+15000,04/02/2024,Aarush Walla,Atlanta,Online,,Apple Pay

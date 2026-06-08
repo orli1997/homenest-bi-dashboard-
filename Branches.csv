@@ -1,0 +1,81 @@
+BranchID,BranchName,State,City
+1,Store California - Los Angeles,California,Los Angeles
+2,Store California - San Diego,California,San Diego
+3,Store California - San Jose,California,San Jose
+4,Store California - San Francisco,California,San Francisco
+5,Store California - Sacramento,California,Sacramento
+6,Store California - Fresno,California,Fresno
+7,Store California - Oakland,California,Oakland
+8,Store California - Long Beach,California,Long Beach
+9,Store California - Bakersfield,California,Bakersfield
+10,Store Washington - Seattle,Washington,Seattle
+11,Store Washington - Spokane,Washington,Spokane
+12,Store Washington - Tacoma,Washington,Tacoma
+13,Store Oregon - Portland,Oregon,Portland
+14,Store Oregon - Eugene,Oregon,Eugene
+15,Store Nevada - Las Vegas,Nevada,Las Vegas
+16,Store Nevada - Reno,Nevada,Reno
+17,Store Arizona - Phoenix,Arizona,Phoenix
+18,Store Arizona - Tucson,Arizona,Tucson
+19,Store Colorado - Denver,Colorado,Denver
+20,Store Colorado - Colorado Springs,Colorado,Colorado Springs
+21,Store Utah - Salt Lake City,Utah,Salt Lake City
+22,Store New Mexico - Albuquerque,New Mexico,Albuquerque
+23,Store Idaho - Boise,Idaho,Boise
+24,Store Montana - Billings,Montana,Billings
+25,Store Wyoming - Cheyenne,Wyoming,Cheyenne
+26,Store Hawaii - Honolulu,Hawaii,Honolulu
+27,Store Alaska - Anchorage,Alaska,Anchorage
+28,Store Texas - Houston,Texas,Houston
+29,Store Texas - Dallas,Texas,Dallas
+30,Store Texas - Austin,Texas,Austin
+31,Store Texas - San Antonio,Texas,San Antonio
+32,Store Texas - El Paso,Texas,El Paso
+33,Store Texas - Fort Worth,Texas,Fort Worth
+34,Store Texas - Arlington,Texas,Arlington
+35,Store Florida - Miami,Florida,Miami
+36,Store Florida - Orlando,Florida,Orlando
+37,Store Florida - Tampa,Florida,Tampa
+38,Store Florida - Jacksonville,Florida,Jacksonville
+39,Store Florida - St. Petersburg,Florida,St. Petersburg
+40,Store Georgia - Atlanta,Georgia,Atlanta
+41,Store Georgia - Savannah,Georgia,Savannah
+42,Store North Carolina - Charlotte,North Carolina,Charlotte
+43,Store North Carolina - Raleigh,North Carolina,Raleigh
+44,Store Tennessee - Nashville,Tennessee,Nashville
+45,Store Tennessee - Memphis,Tennessee,Memphis
+46,Store Louisiana - New Orleans,Louisiana,New Orleans
+47,Store Louisiana - Baton Rouge,Louisiana,Baton Rouge
+48,Store Alabama - Birmingham,Alabama,Birmingham
+49,Store Mississippi - Jackson,Mississippi,Jackson
+50,Store Arkansas - Little Rock,Arkansas,Little Rock
+51,Store Virginia - Richmond,Virginia,Richmond
+52,Store Virginia - Norfolk,Virginia,Norfolk
+53,Store South Carolina - Charleston,South Carolina,Charleston
+54,Store Kentucky - Louisville,Kentucky,Louisville
+55,Store Oklahoma - Oklahoma City,Oklahoma,Oklahoma City
+56,Store Oklahoma - Tulsa,Oklahoma,Tulsa
+57,Store Kansas - Wichita,Kansas,Wichita
+58,Store Utah - Provo,Utah,Provo
+59,Store New York - New York City,New York,New York City
+60,Store New York - Buffalo,New York,Buffalo
+61,Store New York - Rochester,New York,Rochester
+62,Store New York - Albany,New York,Albany
+63,Store Massachusetts - Boston,Massachusetts,Boston
+64,Store Massachusetts - Worcester,Massachusetts,Worcester
+65,Store Pennsylvania - Philadelphia,Pennsylvania,Philadelphia
+66,Store Pennsylvania - Pittsburgh,Pennsylvania,Pittsburgh
+67,Store New Jersey - Newark,New Jersey,Newark
+68,Store Connecticut - Hartford,Connecticut,Hartford
+69,Store Rhode Island - Providence,Rhode Island,Providence
+70,Store Maine - Portland,Maine,Portland
+71,Store New Hampshire - Manchester,New Hampshire,Manchester
+72,Store Vermont - Burlington,Vermont,Burlington
+73,Store Delaware - Wilmington,Delaware,Wilmington
+74,Store Maryland - Baltimore,Maryland,Baltimore
+75,Store District of Columbia - Washington,District of Columbia,Washington
+76,Store Illinois - Chicago,Illinois,Chicago
+77,Store Illinois - Springfield,Illinois,Springfield
+78,Store Ohio - Columbus,Ohio,Columbus
+79,Store Ohio - Cleveland,Ohio,Cleveland
+80,Store Ohio - Cincinnati,Ohio,Cincinnati
